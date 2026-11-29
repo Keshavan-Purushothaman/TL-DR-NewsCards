@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T07:20:43+00:00",
- "seconds": 5.6,
- "fetched": 207,
- "past_rules": 199,
- "past_triage": 148,
+ "at": "2026-11-29T09:03:45+00:00",
+ "seconds": 15.7,
+ "fetched": 206,
+ "past_rules": 197,
+ "past_triage": 141,
  "feeds": {
   "The Hindu/National": 25,
   "The Hindu/International": 25,
   "The Hindu/Business": 25,
   "BBC/India": 25,
-  "BBC/World": 22,
+  "BBC/World": 21,
   "Al Jazeera/All": 25,
   "The Hindu/Sport": 25,
   "MIT Technology Review/AI": 10,
@@ -17,28 +17,28 @@
   "The Hindu/Science": 15
  },
  "triage": {
-  "total": 199,
-  "cached": 197,
+  "total": 197,
+  "cached": 177,
   "api_calls": 1,
   "untriaged": 0
  },
  "extract": {
-  "ok": 135,
-  "video_only": 13
+  "ok": 132,
+  "video_only": 9
  },
  "summarize": {
-  "candidates": 2,
-  "sent": 2,
+  "candidates": 11,
+  "sent": 11,
   "deferred": 0,
-  "api_calls": 1,
-  "got": 2,
+  "api_calls": 3,
+  "got": 11,
   "long": 0,
   "model": "gemini-3.5-flash-lite"
  },
- "feed_cards": 609,
+ "feed_cards": 597,
  "feed_kinds": {
-  "summary": 551,
-  "video": 53,
-  "preview": 5
+  "summary": 542,
+  "video": 52,
+  "preview": 3
  }
 }
