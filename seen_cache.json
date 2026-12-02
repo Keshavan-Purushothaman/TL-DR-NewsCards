@@ -1,1221 +1,4 @@
 {
- "a7c71e76deac": {
-  "first_seen": "2026-11-17T17:07:05+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T17:07:05+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "video_only",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1794930526.jpg?resize=1920%2C1080&amp;quality=80",
-  "video_url": null,
-  "word_count": 51,
-  "format": "video",
-  "card": {
-   "id": "a7c71e76deac",
-   "kind": "video",
-   "headline": "Jerusalem Daily: Deadly settler pogroms persist",
-   "title": "Jerusalem Daily: Deadly settler pogroms persist",
-   "summary": null,
-   "description": "A Palestinian woman was killed in a settler shooting near Jericho, while Arab MPs in Israel seek Netanyahu probe.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1794930526.jpg?resize=1920%2C1080&amp;quality=80",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/17/jerusalem-daily-deadly-settler-pogroms-persist?traffic_source=rss",
-   "published_at": "2026-11-17T15:49:11+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "72f271525225": {
-  "first_seen": "2026-11-17T17:07:05+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T17:07:05+00:00"
-  },
-  "updated_at": "2026-11-17T17:07:05+00:00"
- },
- "1fdc4cb69d21": {
-  "first_seen": "2026-11-17T17:07:05+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T17:07:05+00:00"
-  },
-  "updated_at": "2026-11-18T11:04:33+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/ta3pdo/article71713061.ece/alternates/LANDSCAPE_1200/TH18-VYSAHLI.jpg",
-  "video_url": null,
-  "word_count": 328,
-  "format": "article",
-  "summary": {
-   "headline": "R Vaishali uses tournament matches to prepare for world championship",
-   "summary": "Grandmaster R Vaishali is utilizing the Total Chess World Championship Tour Pilot in Budapest as preparation for her upcoming world title match against reigning champion Ju Wenjun of China. Vaishali secured her challenger position by winning the Women's Candidates in Cyprus in April. During Sunday's matches, she defeated Arjun Erigaisi with the white pieces in their second Fast Classic game after capitalizing on a late error by her opponent.",
-   "words": 69,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T17:07:55+00:00"
-  },
-  "card": {
-   "id": "1fdc4cb69d21",
-   "kind": "summary",
-   "headline": "R Vaishali uses tournament matches to prepare for world championship",
-   "title": "Hard grind a preparation for the World title match: Vaishali",
-   "summary": "Grandmaster R Vaishali is utilizing the Total Chess World Championship Tour Pilot in Budapest as preparation for her upcoming world title match against reigning champion Ju Wenjun of China. Vaishali secured her challenger position by winning the Women's Candidates in Cyprus in April. During Sunday's matches, she defeated Arjun Erigaisi with the white pieces in their second Fast Classic game after capitalizing on a late error by her opponent.",
-   "description": "",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/ta3pdo/article71713061.ece/alternates/LANDSCAPE_1200/TH18-VYSAHLI.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "Sport",
-   "category": "Sports",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/sport/hard-grind-a-preparation-for-the-world-title-match-vaishali/article71713070.ece",
-   "published_at": "2026-11-17T17:24:49+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "cb8293f821d9": {
-  "first_seen": "2026-11-17T17:07:05+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "Tech",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T17:07:05+00:00"
-  },
-  "updated_at": "2026-11-18T17:17:03+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25461724/STK432_Government__CVirginia_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
-  "video_url": null,
-  "word_count": 395,
-  "format": "article",
-  "summary": {
-   "headline": "US Justice and Commerce departments confirm investigation into Megaspeed",
-   "summary": "The US Department of Justice and Department of Commerce confirmed they are investigating Singapore-based data center firm Megaspeed for potential export control violations. The probe follows reports of suspicious semiconductor diversion and links to former Nvidia CEO Jensen Huang. Authorities stated they will pursue legal action if criminal conduct is identified during the ongoing federal investigation.",
-   "words": 56,
-   "long": false,
-   "model": "gemini-3.1-flash-lite",
-   "at": "2026-11-17T17:07:41+00:00"
-  },
-  "card": {
-   "id": "cb8293f821d9",
-   "kind": "summary",
-   "headline": "US Justice and Commerce departments confirm investigation into Megaspeed",
-   "title": "The DOJ says it’s investigating Megaspeed",
-   "summary": "The US Department of Justice and Department of Commerce confirmed they are investigating Singapore-based data center firm Megaspeed for potential export control violations. The probe follows reports of suspicious semiconductor diversion and links to former Nvidia CEO Jensen Huang. Authorities stated they will pursue legal action if criminal conduct is identified during the ongoing federal investigation.",
-   "description": "The Justice and Commerce Departments said that they are investigating Megaspeed, the Singapore-based data center company intertwined with the resignation of Nvidia CEO Jensen Huang, after reporting suggested an investigation had been halted last year. \"While we don't typically comment on ongoing investigations, it is in the public interest to provide the facts and address […]",
-   "long": false,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25461724/STK432_Government__CVirginia_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
-   "video_url": null,
-   "source": "The Verge",
-   "section": "AI",
-   "category": "Tech",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
-   "published_at": "2026-11-17T16:19:03+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "e0185595ee6e": {
-  "first_seen": "2026-11-17T17:07:05+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "Tech",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T17:07:05+00:00"
-  },
-  "updated_at": "2026-11-18T17:17:03+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;strip=all&amp;crop=0%2C11.076427579259%2C100%2C77.847144841482&amp;w=1200",
-  "video_url": null,
-  "word_count": 580,
-  "format": "article",
-  "summary": {
-   "headline": "Jensen Huang says he is open to returning as Nvidia CEO",
-   "summary": "Former Nvidia CEO Jensen Huang announced he would be honored to return to his role if the board of directors requests it. Huang resigned last week following reports of personal affairs. While over 193,000 people signed a petition for his return, CNN reported that the board is not currently considering reinstating him as chief executive.",
-   "words": 55,
-   "long": false,
-   "model": "gemini-3.1-flash-lite",
-   "at": "2026-11-17T17:07:41+00:00"
-  },
-  "card": {
-   "id": "e0185595ee6e",
-   "kind": "summary",
-   "headline": "Jensen Huang says he is open to returning as Nvidia CEO",
-   "title": "Jensen Huang says he’s willing to return as Nvidia CEO",
-   "summary": "Former Nvidia CEO Jensen Huang announced he would be honored to return to his role if the board of directors requests it. Huang resigned last week following reports of personal affairs. While over 193,000 people signed a petition for his return, CNN reported that the board is not currently considering reinstating him as chief executive.",
-   "description": "Jensen Huang, who resigned as Nvidia's CEO last week, would be willing to return as CEO if the company's board of directors wanted it, he said in a statement reported on by The Wall Street Journal. \"Since my departure, I've seen an outpouring of calls from Nvidia's employees, investors, business partners, and customers for me […]",
-   "long": false,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&amp;strip=all&amp;crop=0%2C11.076427579259%2C100%2C77.847144841482&amp;w=1200",
-   "video_url": null,
-   "source": "The Verge",
-   "section": "AI",
-   "category": "Tech",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.theverge.com/tech/1035420/jensen-huang-nvidia-return-as-ceo-statement",
-   "published_at": "2026-11-17T16:09:57+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "25219d095540": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-18T13:05:56+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/27mglo/article71713430.ece/alternates/LANDSCAPE_1200/Contributions-tGLPF48TKR.3.jpg.jpg",
-  "video_url": null,
-  "word_count": 303,
-  "format": "article",
-  "summary": {
-   "headline": "DMK president M.K. Stalin declines phone call from Congress leader Rahul Gandhi",
-   "summary": "DMK president M.K. Stalin avoided a call from Congress leader Rahul Gandhi regarding an invitation to Sonia Gandhi's book launch in New Delhi. Sources indicate the relationship between the two leaders has strained since the Congress party joined the TVK-led government six months ago. Stalin sent a congratulatory message for the book release instead of speaking.",
-   "words": 56,
-   "long": false,
-   "model": "gemini-3.1-flash-lite",
-   "at": "2026-11-17T19:04:39+00:00"
-  },
-  "card": {
-   "id": "25219d095540",
-   "kind": "summary",
-   "headline": "DMK president M.K. Stalin declines phone call from Congress leader Rahul Gandhi",
-   "title": "DMK leader Stalin avoids Rahul Gandhi’s phone call, greets Sonia on her memoir",
-   "summary": "DMK president M.K. Stalin avoided a call from Congress leader Rahul Gandhi regarding an invitation to Sonia Gandhi's book launch in New Delhi. Sources indicate the relationship between the two leaders has strained since the Congress party joined the TVK-led government six months ago. Stalin sent a congratulatory message for the book release instead of speaking.",
-   "description": "Sources say DMK chief didn’t wish to engage with Congress leader following strains in their ‘brotherly’ bond in the run-up to the last Assembly election and the Congress jumping ship after the results",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/27mglo/article71713430.ece/alternates/LANDSCAPE_1200/Contributions-tGLPF48TKR.3.jpg.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-avoids-rahuls-phone-call-greets-sonia-on-her-book/article71713431.ece",
-   "published_at": "2026-11-18T12:14:05+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "0db9b86af907": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/mbl033/article71713410.ece/alternates/LANDSCAPE_1200/2085_19_9_2026_13_26_46_4_DSC_9359.JPG",
-  "video_url": null,
-  "word_count": 429,
-  "format": "article",
-  "summary": {
-   "headline": "Madras High Court judge highlights lack of regulatory mechanism for arbitrators",
-   "summary": "Madras High Court judge N. Anand Venkatesh stated that no formal framework exists to evaluate arbitrator competence or hold them accountable. Speaking at an online dispute resolution event on November 18, 2026, he emphasized the necessity for courts to accredit arbitrators to safeguard the process. Former judges and officials also proposed standardized dispute resolution protocols and evidence-based legal reforms.",
-   "words": 59,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:50+00:00"
-  },
-  "card": {
-   "id": "0db9b86af907",
-   "kind": "summary",
-   "headline": "Madras High Court judge highlights lack of regulatory mechanism for arbitrators",
-   "title": "No mechanism to check if arbitrator is fit enough, says Madras HC judge Anand Venkatesh",
-   "summary": "Madras High Court judge N. Anand Venkatesh stated that no formal framework exists to evaluate arbitrator competence or hold them accountable. Speaking at an online dispute resolution event on November 18, 2026, he emphasized the necessity for courts to accredit arbitrators to safeguard the process. Former judges and officials also proposed standardized dispute resolution protocols and evidence-based legal reforms.",
-   "description": "",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/mbl033/article71713410.ece/alternates/LANDSCAPE_1200/2085_19_9_2026_13_26_46_4_DSC_9359.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/no-mechanism-to-check-if-arbitrator-is-fit-enough-says-madras-hc-judge-anand-venkatesh/article71713355.ece",
-   "published_at": "2026-11-17T18:33:22+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "e07f326767ba": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/ud2j93/article71713308.ece/alternates/LANDSCAPE_1200/11908_17_11_2026_20_44_17_1_DSC_2129.JPEG",
-  "video_url": null,
-  "word_count": 630,
-  "format": "article",
-  "summary": {
-   "headline": "Prince William praises young people as torchbearers of global change in Mumbai",
-   "summary": "Britain's Prince William praised young people as leaders of environmental innovation during the Earthshot Prize Awards ceremony in Mumbai on November 17, 2026. The event honored initiatives including Bhutan, Mahindra Last Mile Mobility, Niue Ocean Wide Trust, PFAS-Free France, and Orsed. The ceremony featured prominent global figures from entertainment, sports, and politics supporting worldwide sustainability efforts.",
-   "words": 56,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:50+00:00"
-  },
-  "card": {
-   "id": "e07f326767ba",
-   "kind": "summary",
-   "headline": "Prince William praises young people as torchbearers of global change in Mumbai",
-   "title": "Prince William says Gen Z is the torchbearer of the global movement for change",
-   "summary": "Britain's Prince William praised young people as leaders of environmental innovation during the Earthshot Prize Awards ceremony in Mumbai on November 17, 2026. The event honored initiatives including Bhutan, Mahindra Last Mile Mobility, Niue Ocean Wide Trust, PFAS-Free France, and Orsed. The ceremony featured prominent global figures from entertainment, sports, and politics supporting worldwide sustainability efforts.",
-   "description": "Himalayan Kingdom of Bhutan, Mahindra Last Mile Mobility among the five winners of Earthshot Prize",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/ud2j93/article71713308.ece/alternates/LANDSCAPE_1200/11908_17_11_2026_20_44_17_1_DSC_2129.JPEG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/maharashtra/prince-william-says-gen-z-is-the-torchbearer-of-the-global-movement-for-change/article71713218.ece",
-   "published_at": "2026-11-17T18:32:26+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "b12bfd6f96ec": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:34+00:00"
- },
- "0e3367481236": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:34+00:00"
- },
- "8f564a68a4bd": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:34+00:00"
- },
- "ea634d577a79": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-18T03:03:42+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/ec1ofm/article71713333.ece/alternates/LANDSCAPE_1200/20261116640L.jpg",
-  "video_url": null,
-  "word_count": 271,
-  "format": "article",
-  "summary": {
-   "headline": "Rahul Gandhi defends controversial parents remark by invoking Hindu temple sculpture",
-   "summary": "Congress leader Rahul Gandhi defended his recent comments about his parents during an event on November 17, 2026, by referencing a temple sculpture depicting Hindu deities Shiva and Parvati. Assam Chief Minister Himanta Biswa Sarma and other Bharatiya Janata Party leaders previously criticized the remarks. The Congress party supported Gandhi, stating the discussion highlighted equality and affection in relationships.",
-   "words": 59,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:50+00:00"
-  },
-  "card": {
-   "id": "ea634d577a79",
-   "kind": "summary",
-   "headline": "Rahul Gandhi defends controversial parents remark by invoking Hindu temple sculpture",
-   "title": "Rahul Gandhi invokes Hindu faith to defend his ‘Mama sitting on Papa’s lap’ remark",
-   "summary": "Congress leader Rahul Gandhi defended his recent comments about his parents during an event on November 17, 2026, by referencing a temple sculpture depicting Hindu deities Shiva and Parvati. Assam Chief Minister Himanta Biswa Sarma and other Bharatiya Janata Party leaders previously criticized the remarks. The Congress party supported Gandhi, stating the discussion highlighted equality and affection in relationships.",
-   "description": "Responding to the BJP’s criticism of his remarks, Mr. Gandhi shares artwork depicting Goddess Parvati perched on Lord Shiva’s lap; says “love need not be hidden, affection is not a weakness, and equality begins with treating your partner as an equal.”",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/ec1ofm/article71713333.ece/alternates/LANDSCAPE_1200/20261116640L.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/rahul-gandhi-invokes-hindu-faith-to-defend-his-mama-sitting-on-papas-lap-remark/article71713190.ece",
-   "published_at": "2026-11-18T01:27:40+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "ba617f4b4bd8": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/oy0h9r/article71713320.ece/alternates/LANDSCAPE_1200/Satheesan04.jpg",
-  "video_url": null,
-  "word_count": 370,
-  "format": "article",
-  "summary": {
-   "headline": "Kerala leaders clash over performance of Congress-led government after six months",
-   "summary": "Kerala Chief Minister V.D. Satheesan praised his government's six-month performance on November 17, 2026, highlighting increased tax revenue, welfare schemes, and maritime development projects. In contrast, opposition leader Pinarayi Vijayan criticized the administration as a betrayal of the public. Vijayan accused the government of enabling corruption, environmental exploitation, and questionable power agreements.",
-   "words": 52,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:50+00:00"
-  },
-  "card": {
-   "id": "ba617f4b4bd8",
-   "kind": "summary",
-   "headline": "Kerala leaders clash over performance of Congress-led government after six months",
-   "title": "A period of good governance, says CM; a betrayal of people says Pinarayi",
-   "summary": "Kerala Chief Minister V.D. Satheesan praised his government's six-month performance on November 17, 2026, highlighting increased tax revenue, welfare schemes, and maritime development projects. In contrast, opposition leader Pinarayi Vijayan criticized the administration as a betrayal of the public. Vijayan accused the government of enabling corruption, environmental exploitation, and questionable power agreements.",
-   "description": "While Satheesan sought to paint a rosy picture of good governance, development, welfare, and fulfilled promises, Pinarayi Vijayan was scathingly critical of the UDF government",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/oy0h9r/article71713320.ece/alternates/LANDSCAPE_1200/Satheesan04.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/kerala/a-period-of-good-governance-says-cm-a-betrayal-of-people-says-pinarayi/article71713172.ece",
-   "published_at": "2026-11-17T18:05:48+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "cb3f9fbe9803": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:34+00:00"
- },
- "7f35bf957c89": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/s6l4mr/article71713279.ece/alternates/LANDSCAPE_1200/PTI11_17_2026_000164B.jpg",
-  "video_url": null,
-  "word_count": 697,
-  "format": "article",
-  "summary": {
-   "headline": "Supreme Court pulls up Sanjay Raut over remarks regarding Chief Justice",
-   "summary": "The Supreme Court admonished Shiv Sena leader Sanjay Raut and journalist Nikhil Wagle during a contempt hearing regarding social media posts about the judiciary. Justices Aravind Kumar and Vipul M. Pancholi emphasized that experienced politicians must exercise restraint. The Bench adjourned the matter to December 6, directing both respondents to file additional affidavits and appear in person.",
-   "words": 57,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:10+00:00"
-  },
-  "card": {
-   "id": "7f35bf957c89",
-   "kind": "summary",
-   "headline": "Supreme Court pulls up Sanjay Raut over remarks regarding Chief Justice",
-   "title": "SC pulls up MP Sanjay Raut over remarks on CJI, says ‘seasoned politician’ should know restraint",
-   "summary": "The Supreme Court admonished Shiv Sena leader Sanjay Raut and journalist Nikhil Wagle during a contempt hearing regarding social media posts about the judiciary. Justices Aravind Kumar and Vipul M. Pancholi emphasized that experienced politicians must exercise restraint. The Bench adjourned the matter to December 6, directing both respondents to file additional affidavits and appear in person.",
-   "description": "Court was hearing criminal contempt petition filed by the Supreme Court Bar Association against Raut and journalist Nikhil Wagle over ‘objectionable’ social media posts about the CJI and the judiciary",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/s6l4mr/article71713279.ece/alternates/LANDSCAPE_1200/PTI11_17_2026_000164B.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/national/sc-pulls-up-mp-sanjay-raut-over-remarks-on-cji-says-seasoned-politician-should-know-restraint/article71713195.ece",
-   "published_at": "2026-11-17T17:55:19+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "83b243b97d5c": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T21:04:59+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/fmyq4i/article71713357.ece/alternates/LANDSCAPE_1200/PH1.jpg",
-  "video_url": null,
-  "word_count": 308,
-  "format": "article",
-  "summary": {
-   "headline": "Tension erupts outside Vanchiyoor court after Mannanthala Ranjith murder verdict",
-   "summary": "Clashes broke out outside the Vanchiyoor District Court complex between Bharatiya Janata Party and Communist Party of India (Marxist) workers following the verdict in the Mannanthala Ranjith murder case. Police faced resistance and scuffled with protesters while escorting 11 convicts, leading to traffic disruption and several political activists being taken into custody.",
-   "words": 52,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:05:06+00:00"
-  },
-  "card": {
-   "id": "83b243b97d5c",
-   "kind": "summary",
-   "headline": "Tension erupts outside Vanchiyoor court after Mannanthala Ranjith murder verdict",
-   "title": "Tension erupts outside Vanchiyoor court after verdict in Ranjith murder case",
-   "summary": "Clashes broke out outside the Vanchiyoor District Court complex between Bharatiya Janata Party and Communist Party of India (Marxist) workers following the verdict in the Mannanthala Ranjith murder case. Police faced resistance and scuffled with protesters while escorting 11 convicts, leading to traffic disruption and several political activists being taken into custody.",
-   "description": "BJP and CPI(M) workers confronted each other, while police personnel also faced resistance from protesters as the convicts were escorted out of the Vanchiyoor District Court premises",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/fmyq4i/article71713357.ece/alternates/LANDSCAPE_1200/PH1.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/tension-erupts-outside-vanchiyoor-court-after-verdict-in-ranjith-murder-case/article71712043.ece",
-   "published_at": "2026-11-17T19:15:30+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "711095730185": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:34+00:00"
- },
- "7bc6fdf44d51": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/gzs29s/article71713280.ece/alternates/LANDSCAPE_1200/Karnataka-HealtGI8GLJIB4.5.jpg.jpg",
-  "video_url": null,
-  "word_count": 316,
-  "format": "article",
-  "summary": {
-   "headline": "ASHA workers in Karnataka launch indefinite protest demanding higher honorarium",
-   "summary": "Members of the Karnataka Rajya Samyuktha ASHA Karyakarteyara Sangha started an indefinite day-and-night agitation at Freedom Park in Bangalore on November 17, demanding a monthly honorarium of 15,000 rupees and pending dues. The workers rejected an appeal by Health Minister U.T. Khader to withdraw the protest, vowing to continue until their demands are fulfilled.",
-   "words": 54,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:05:06+00:00"
-  },
-  "card": {
-   "id": "7bc6fdf44d51",
-   "kind": "summary",
-   "headline": "ASHA workers in Karnataka launch indefinite protest demanding higher honorarium",
-   "title": "ASHA workers launch indefinite protest; refuse to withdraw despite Health Minister’s assurance",
-   "summary": "Members of the Karnataka Rajya Samyuktha ASHA Karyakarteyara Sangha started an indefinite day-and-night agitation at Freedom Park in Bangalore on November 17, demanding a monthly honorarium of 15,000 rupees and pending dues. The workers rejected an appeal by Health Minister U.T. Khader to withdraw the protest, vowing to continue until their demands are fulfilled.",
-   "description": "Mr. Khader said he would take up the demand for an increase in the monthly honorarium to ₹15,000 with the Chief Minister at the Cabinet meeting scheduled for November 19.",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/gzs29s/article71713280.ece/alternates/LANDSCAPE_1200/Karnataka-HealtGI8GLJIB4.5.jpg.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/karnataka/asha-workers-launch-indefinite-protest-refuse-to-withdraw-despite-health-ministers-assurance/article71712945.ece",
-   "published_at": "2026-11-17T17:50:05+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "1737fbea3330": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:34+00:00"
- },
- "3264baee5fae": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-18T03:03:42+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/s64x8/article71713233.ece/alternates/LANDSCAPE_1200/20261109175L.jpg",
-  "video_url": null,
-  "word_count": 211,
-  "format": "article",
-  "summary": {
-   "headline": "Bharatiya Janata Party accuses Congress of double standards over electoral roll revision",
-   "summary": "The Bharatiya Janata Party criticized the Congress party on November 17 for supporting the Special Intensive Revision of electoral rolls in the Andaman and Nicobar Islands and southern states while opposing it in northern regions. BJP spokesperson Gaurav Bhatia challenged Congress leaders Rahul Gandhi and Mallikarjun Kharge to explain these contradictory positions.",
-   "words": 52,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:05:06+00:00"
-  },
-  "card": {
-   "id": "3264baee5fae",
-   "kind": "summary",
-   "headline": "Bharatiya Janata Party accuses Congress of double standards over electoral roll revision",
-   "title": "Congress approves of SIR in Andamans and South but opposes it elsewhere: BJP",
-   "summary": "The Bharatiya Janata Party criticized the Congress party on November 17 for supporting the Special Intensive Revision of electoral rolls in the Andaman and Nicobar Islands and southern states while opposing it in northern regions. BJP spokesperson Gaurav Bhatia challenged Congress leaders Rahul Gandhi and Mallikarjun Kharge to explain these contradictory positions.",
-   "description": "Kerala Chief Minister V.D. Satheesan described SIR as good, while Karnataka Minister Satish Jarkiholi called it constitutional. Why then is Rahul Gandhi opposing it, asked Gaurav Bhatia",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/s64x8/article71713233.ece/alternates/LANDSCAPE_1200/20261109175L.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/congress-approves-of-sir-in-andamans-and-south-but-opposes-it-elsewhere-bjp/article71712762.ece",
-   "published_at": "2026-11-18T01:28:58+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "c9680fce0725": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/mimfuo/article71713226.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-17%20at%2016.51.31.JPEG",
-  "video_url": null,
-  "word_count": 267,
-  "format": "article",
-  "summary": {
-   "headline": "Karnataka plans new road grid system and infrastructure projects in Bengaluru",
-   "summary": "The Karnataka government is developing a new road grid system and clearing stormwater drain encroachments in Bengaluru to address urban planning shortcomings. Chief Minister D.K. Shivakumar announced the initiative during a foundation stone laying ceremony for a ₹2,000 crore flood-mitigation project funded by the World Bank. The administration is also rerouting a planned Hosakote-Nandagudi road to 45 metres to preserve thousands of buildings and reduce government compensation burdens, alongside nearly ₹20,000 crore in ongoing infrastructure works.",
-   "words": 76,
-   "long": true,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:05:10+00:00"
-  },
-  "card": {
-   "id": "c9680fce0725",
-   "kind": "summary",
-   "headline": "Karnataka plans new road grid system and infrastructure projects in Bengaluru",
-   "title": "Karnataka Chief Minister: State govt. plans to establish new road grid system for Bengaluru",
-   "summary": "The Karnataka government is developing a new road grid system and clearing stormwater drain encroachments in Bengaluru to address urban planning shortcomings. Chief Minister D.K. Shivakumar announced the initiative during a foundation stone laying ceremony for a ₹2,000 crore flood-mitigation project funded by the World Bank. The administration is also rerouting a planned Hosakote-Nandagudi road to 45 metres to preserve thousands of buildings and reduce government compensation burdens, alongside nearly ₹20,000 crore in ongoing infrastructure works.",
-   "description": "",
-   "long": true,
-   "image": "https://th-i.thgim.com/public/incoming/mimfuo/article71713226.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-17%20at%2016.51.31.JPEG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-state-govt-plans-to-establish-new-road-grid-system-for-bengaluru/article71713173.ece",
-   "published_at": "2026-11-17T17:38:55+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "354b9a5bbccc": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:34+00:00"
- },
- "b427aa6b3869": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 5,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-18T03:03:42+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/gs28v/article71713207.ece/alternates/LANDSCAPE_1200/20261117310L.jpg",
-  "video_url": null,
-  "word_count": 741,
-  "format": "article",
-  "summary": {
-   "headline": "Modi attends regional summits in Manila and proposes maritime and trade initiatives",
-   "summary": "Prime Minister Narendra Modi attended the ASEAN-India Summit, the East Asia Summit, and the Quad Leaders’ Summit in Manila, Philippines. During the meetings, he proposed a seafarers’ safety initiative and free e-visas for ASEAN tourists while calling for global peace and stability. Hosted by U.S. President Donald Trump, the Quad leaders issued a joint statement opposing maritime coercion and announced the upcoming Quad Business Forum in Mumbai.",
-   "words": 67,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:46+00:00"
-  },
-  "card": {
-   "id": "b427aa6b3869",
-   "kind": "summary",
-   "headline": "Modi attends regional summits in Manila and proposes maritime and trade initiatives",
-   "title": "World needs peace, stability, predictability: Modi in Manila",
-   "summary": "Prime Minister Narendra Modi attended the ASEAN-India Summit, the East Asia Summit, and the Quad Leaders’ Summit in Manila, Philippines. During the meetings, he proposed a seafarers’ safety initiative and free e-visas for ASEAN tourists while calling for global peace and stability. Hosted by U.S. President Donald Trump, the Quad leaders issued a joint statement opposing maritime coercion and announced the upcoming Quad Business Forum in Mumbai.",
-   "description": "Quad leaders issue joint statement opposing economic and maritime 'coercion' in Indo-Pacific; Modi proposes seafarers’ safety initiative at East Asia Summit, also attends meeting with ASEAN leaders",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/gs28v/article71713207.ece/alternates/LANDSCAPE_1200/20261117310L.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "World",
-   "type": "news",
-   "significance": 5,
-   "url": "https://www.thehindu.com/news/national/world-needs-peace-stability-predictability-modi-in-manila/article71712862.ece",
-   "published_at": "2026-11-18T01:28:22+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "e7b73b2aed80": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/nhmmjp/article71713212.ece/alternates/LANDSCAPE_1200/PTI11_16_2026_000192B.jpg",
-  "video_url": null,
-  "word_count": 541,
-  "format": "article",
-  "summary": {
-   "headline": "Allahabad High Court grants interim bail to Mohammad Azam Khan",
-   "summary": "The Allahabad High Court granted interim bail to Samajwadi Party leader Mohammad Azam Khan after ruling that his arrest by the Enforcement Directorate was motivated and mala fide. Justices Rajiv Gupta and Devendra Singh noted that the agency failed to follow mandatory procedures regarding written grounds for arrest. The relief remains in force until the next hearing on December 10, 2026.",
-   "words": 61,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:10+00:00"
-  },
-  "card": {
-   "id": "e7b73b2aed80",
-   "kind": "summary",
-   "headline": "Allahabad High Court grants interim bail to Mohammad Azam Khan",
-   "title": "Allahabad High Court grants interim bail to Azam Khan, terms arrest by ED as ‘motivated and mala fide’",
-   "summary": "The Allahabad High Court granted interim bail to Samajwadi Party leader Mohammad Azam Khan after ruling that his arrest by the Enforcement Directorate was motivated and mala fide. Justices Rajiv Gupta and Devendra Singh noted that the agency failed to follow mandatory procedures regarding written grounds for arrest. The relief remains in force until the next hearing on December 10, 2026.",
-   "description": "The ED had apparently not provided the petitioner with written grounds of arrest; he was also taken into custody in the case moments after he was physically released from jail in another case, the court says",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/nhmmjp/article71713212.ece/alternates/LANDSCAPE_1200/PTI11_16_2026_000192B.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-grants-interim-bail-to-azam-khan-terms-arrest-by-ed-as-motivated-and-mala-fide/article71713082.ece",
-   "published_at": "2026-11-17T17:35:00+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "0005740768de": {
-  "first_seen": "2026-11-17T19:03:34+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:34+00:00"
-  },
-  "updated_at": "2026-11-17T19:05:11+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/h2k97g/article71713167.ece/alternates/LANDSCAPE_1200/BVR_3767_01.JPG",
-  "video_url": null,
-  "word_count": 233,
-  "format": "article",
-  "summary": {
-   "headline": "Regional Meteorological Centre forecasts moderate rainfall for Chennai amid Cyclone Akvan",
-   "summary": "The Regional Meteorological Centre in Chennai forecasted moderate rainfall at isolated places in Chennai, Tiruvallur, and Chengalpattu districts on Wednesday due to Cyclone Akvan. The cyclone was located about 610 kilometres east of Chennai at 8.30 a.m. on Tuesday and is expected to intensify into a severe cyclonic storm. According to forecasters, the system will likely cross the Andhra Pradesh and Yanam coasts between Nellore and Tuni on Thursday with maximum sustained winds of 120 to 130 kmph.",
-   "words": 78,
-   "long": true,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:05:10+00:00"
-  },
-  "card": {
-   "id": "0005740768de",
-   "kind": "summary",
-   "headline": "Regional Meteorological Centre forecasts moderate rainfall for Chennai amid Cyclone Akvan",
-   "title": "Cyclone Akvan: RMC forecasts moderate rainfall for Chennai on Wednesday",
-   "summary": "The Regional Meteorological Centre in Chennai forecasted moderate rainfall at isolated places in Chennai, Tiruvallur, and Chengalpattu districts on Wednesday due to Cyclone Akvan. The cyclone was located about 610 kilometres east of Chennai at 8.30 a.m. on Tuesday and is expected to intensify into a severe cyclonic storm. According to forecasters, the system will likely cross the Andhra Pradesh and Yanam coasts between Nellore and Tuni on Thursday with maximum sustained winds of 120 to 130 kmph.",
-   "description": "The RMC has forecast moderate rainfall at isolated places in Chennai, Tiruvallur and Chengalpattu districts on Wednesday",
-   "long": true,
-   "image": "https://th-i.thgim.com/public/incoming/h2k97g/article71713167.ece/alternates/LANDSCAPE_1200/BVR_3767_01.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/cities/chennai/cyclone-akvan-rmc-forecasts-moderate-rainfall-for-chennai-on-wednesday/article71712804.ece",
-   "published_at": "2026-11-17T17:29:48+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "f2579ef4879e": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "Tech",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-18T09:03:53+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/62ck9x/article71713362.ece/alternates/LANDSCAPE_1200/2026-11-16T161231Z_1668403843_RC29TNAQ5GL0_RTRMADP_3_NVIDIA-CEO.JPG",
-  "video_url": null,
-  "word_count": 586,
-  "format": "article",
-  "summary": {
-   "headline": "Former Nvidia CEO Jensen Huang signals willingness to return following resignation",
-   "summary": "Former Nvidia Chief Executive Officer Jensen Huang stated he would be honoured to return to the artificial intelligence chip company if requested by the board of directors. Huang resigned last week after admitting to an extramarital affair with a businesswoman linked to a firm suspected of diverting restricted chips to China. Meanwhile, key United States House lawmakers announced that Huang and General Counsel Tim Teter have agreed to participate in transcribed congressional interviews scheduled for December.",
-   "words": 76,
-   "long": true,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:46+00:00"
-  },
-  "card": {
-   "id": "f2579ef4879e",
-   "kind": "summary",
-   "headline": "Former Nvidia CEO Jensen Huang signals willingness to return following resignation",
-   "title": "Ex-Nvidia CEO Jensen Huang acknowledges ‘mistakes,’ signals interest in return if company chooses",
-   "summary": "Former Nvidia Chief Executive Officer Jensen Huang stated he would be honoured to return to the artificial intelligence chip company if requested by the board of directors. Huang resigned last week after admitting to an extramarital affair with a businesswoman linked to a firm suspected of diverting restricted chips to China. Meanwhile, key United States House lawmakers announced that Huang and General Counsel Tim Teter have agreed to participate in transcribed congressional interviews scheduled for December.",
-   "description": "The statement comes after an online petition to reinstate Huang gathered more than 1,90,000 signatures, including from tech industry figures like SpaceX and Tesla CEO Elon Musk",
-   "long": true,
-   "image": "https://th-i.thgim.com/public/incoming/62ck9x/article71713362.ece/alternates/LANDSCAPE_1200/2026-11-16T161231Z_1668403843_RC29TNAQ5GL0_RTRMADP_3_NVIDIA-CEO.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "Tech",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/international/ex-nvidia-ceo-jensen-huang-acknowledges-mistakes-signals-interest-in-return-if-company-chooses/article71713348.ece",
-   "published_at": "2026-11-18T00:33:57+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "17a6b40935bf": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-18T07:22:52+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/i2pk0f/article71713372.ece/alternates/LANDSCAPE_1200/Britain-Israel_39851.jpg",
-  "video_url": null,
-  "word_count": 580,
-  "format": "article",
-  "summary": {
-   "headline": "United Kingdom sanctions Israeli companies for West Bank settlement expansion",
-   "summary": "The United Kingdom has imposed sanctions on eight property development firms and an activist movement for supporting Israeli settlements in the West Bank. Foreign Secretary Ed Miliband stated that the measures aim to preserve the possibility of a two-state solution. The targeted entities face asset freezes, while associated individuals are barred from serving as directors of British companies.",
-   "words": 58,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:10+00:00"
-  },
-  "card": {
-   "id": "17a6b40935bf",
-   "kind": "summary",
-   "headline": "United Kingdom sanctions Israeli companies for West Bank settlement expansion",
-   "title": "U.K. sanctions Israeli companies building West Bank settlements",
-   "summary": "The United Kingdom has imposed sanctions on eight property development firms and an activist movement for supporting Israeli settlements in the West Bank. Foreign Secretary Ed Miliband stated that the measures aim to preserve the possibility of a two-state solution. The targeted entities face asset freezes, while associated individuals are barred from serving as directors of British companies.",
-   "description": "The long-discussed E1 project would effectively cut off eastern Jerusalem from Palestinian population centres in the occupied West Bank, harming the prospects for a viable independent Palestinian state, Britain says",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/i2pk0f/article71713372.ece/alternates/LANDSCAPE_1200/Britain-Israel_39851.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/international/uk-sanctions-israeli-companies-building-west-bank-settlements/article71713186.ece",
-   "published_at": "2026-11-17T18:11:03+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "302cc0920204": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-18T07:22:52+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/8j6w6u/article71713325.ece/alternates/LANDSCAPE_1200/2026-11-17T170236Z_1321651141_RC2RPOAT219V_RTRMADP_3_UKRAINE-CRISIS-NATO.JPG",
-  "video_url": null,
-  "word_count": 454,
-  "format": "article",
-  "summary": {
-   "headline": "NATO allies plan to discuss United States troop levels with Pentagon",
-   "summary": "German Defence Minister Boris Pistorius stated that NATO allies will consult with Pentagon policy chief Elbridge Colby regarding Washington's review of American troop levels in Europe. The discussions take place in Brussels alongside talks on supplying additional Patriot air defence missiles to Ukraine to counter Russian strikes and enhance European security.",
-   "words": 51,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:05:06+00:00"
-  },
-  "card": {
-   "id": "302cc0920204",
-   "kind": "summary",
-   "headline": "NATO allies plan to discuss United States troop levels with Pentagon",
-   "title": "NATO allies to discuss U.S. troop levels with Pentagon strategy chief",
-   "summary": "German Defence Minister Boris Pistorius stated that NATO allies will consult with Pentagon policy chief Elbridge Colby regarding Washington's review of American troop levels in Europe. The discussions take place in Brussels alongside talks on supplying additional Patriot air defence missiles to Ukraine to counter Russian strikes and enhance European security.",
-   "description": "U.S. Defense Secretary Pete Hegseth unveiled the six-month review in June and threatened to withhold some ‌U.S. dues to NATO if “free riding” allies fell short of defence spending commitments",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/8j6w6u/article71713325.ece/alternates/LANDSCAPE_1200/2026-11-17T170236Z_1321651141_RC2RPOAT219V_RTRMADP_3_UKRAINE-CRISIS-NATO.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/international/nato-allies-to-discuss-us-troop-levels-with-pentagon-strategy-chief/article71713184.ece",
-   "published_at": "2026-11-17T18:03:29+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "df65ece606bd": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:38+00:00"
- },
- "eec5f88df959": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-18T07:22:52+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/tj7g64/article71713259.ece/alternates/LANDSCAPE_1200/AFP_D7PJ9J2.jpg",
-  "video_url": null,
-  "word_count": 730,
-  "format": "article",
-  "summary": {
-   "headline": "Iran launches drone attack against Bahrain and dismisses dirty-bomb report",
-   "summary": "Iran launched a drone attack targeting a radar system in Bahrain while dismissing United States media reports alleging a dirty-bomb plot against American officials. Qatari mediators urged all parties to exercise restraint amidst rising hostilities. The escalation coincides with the deployment of additional United States aircraft carriers to the region ahead of a trilateral summit.",
-   "words": 55,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:10+00:00"
-  },
-  "card": {
-   "id": "eec5f88df959",
-   "kind": "summary",
-   "headline": "Iran launches drone attack against Bahrain and dismisses dirty-bomb report",
-   "title": "Iran targets Bahrain, slams 'fabricated' dirty-bomb report",
-   "summary": "Iran launched a drone attack targeting a radar system in Bahrain while dismissing United States media reports alleging a dirty-bomb plot against American officials. Qatari mediators urged all parties to exercise restraint amidst rising hostilities. The escalation coincides with the deployment of additional United States aircraft carriers to the region ahead of a trilateral summit.",
-   "description": "Mediator Qatar urged \"all parties\" to show restraint following an uptick in hostilities, with Bahrain targeted three times in five days after a lull in Iranian attacks on Gulf countries since September",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/tj7g64/article71713259.ece/alternates/LANDSCAPE_1200/AFP_D7PJ9J2.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/international/iran-targets-bahrain-slams-fabricated-dirty-bomb-report/article71713177.ece",
-   "published_at": "2026-11-17T17:46:56+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "70192f6d7112": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-18T07:22:52+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/ar9z3j/article71713249.ece/alternates/LANDSCAPE_1200/Iran_Nuclear_Energy_1428_.jpg",
-  "video_url": null,
-  "word_count": 258,
-  "format": "article",
-  "summary": {
-   "headline": "Bangladesh connects first nuclear power plant at Rooppur to grid",
-   "summary": "The Rooppur nuclear power plant in Bangladesh began trial electricity supply to the national grid on November 17. Science and Technology Minister Fakir Mahbub Anam announced that the facility makes Bangladesh the 33rd country to generate nuclear power, helping offset a severe fuel crisis by eventually meeting over 10 percent of national electricity demand.",
-   "words": 54,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:05:06+00:00"
-  },
-  "card": {
-   "id": "70192f6d7112",
-   "kind": "summary",
-   "headline": "Bangladesh connects first nuclear power plant at Rooppur to grid",
-   "title": "Bangladesh connects first nuclear power plant to national grid",
-   "summary": "The Rooppur nuclear power plant in Bangladesh began trial electricity supply to the national grid on November 17. Science and Technology Minister Fakir Mahbub Anam announced that the facility makes Bangladesh the 33rd country to generate nuclear power, helping offset a severe fuel crisis by eventually meeting over 10 percent of national electricity demand.",
-   "description": "The development comes as the South Asian nation of 170 million people grapples with a fuel crisis triggered by the conflict in West Asia",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/ar9z3j/article71713249.ece/alternates/LANDSCAPE_1200/Iran_Nuclear_Energy_1428_.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/international/bangladesh-connects-first-nuclear-power-plant-to-national-grid/article71713171.ece",
-   "published_at": "2026-11-17T17:44:23+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "d455409e0bf3": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-18T09:03:53+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/mh8zhx/article71713269.ece/alternates/LANDSCAPE_1200/2026-11-17T132708Z_373589621_RC2PPOA5FXQR_RTRMADP_3_UKRAINE-CRISIS-ATTACK-CRIMEA-SBU.JPG",
-  "video_url": null,
-  "word_count": 955,
-  "format": "article",
-  "summary": {
-   "headline": "Ukraine strikes Kerch Bridge as Russia escalates aerial attacks on Kyiv",
-   "summary": "Ukrainian forces damaged the Kerch Bridge linking Russia to Crimea using drones and missiles on November 17, 2026. President Volodymyr Zelenskyy described the operation as a masterstroke. Simultaneously, Russia launched ballistic missiles at Kyiv, hitting two bridges and killing two people. Both nations continue to exchange heavy fire while awaiting upcoming international talks regarding the war.",
-   "words": 56,
-   "long": false,
-   "model": "gemini-3.1-flash-lite",
-   "at": "2026-11-17T19:04:39+00:00"
-  },
-  "card": {
-   "id": "d455409e0bf3",
-   "kind": "summary",
-   "headline": "Ukraine strikes Kerch Bridge as Russia escalates aerial attacks on Kyiv",
-   "title": "Ukraine strikes Russia’s Crimean bridge with drones and missiles as aerial attacks escalate",
-   "summary": "Ukrainian forces damaged the Kerch Bridge linking Russia to Crimea using drones and missiles on November 17, 2026. President Volodymyr Zelenskyy described the operation as a masterstroke. Simultaneously, Russia launched ballistic missiles at Kyiv, hitting two bridges and killing two people. Both nations continue to exchange heavy fire while awaiting upcoming international talks regarding the war.",
-   "description": "The Kerch Bridge is a crucial link in moving military and civilian supplies from Russia to Crimea and to support troops on the front line",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/mh8zhx/article71713269.ece/alternates/LANDSCAPE_1200/2026-11-17T132708Z_373589621_RC2PPOA5FXQR_RTRMADP_3_UKRAINE-CRISIS-ATTACK-CRIMEA-SBU.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/international/ukraine-strikes-major-russian-bridge-with-drones-and-missiles-as-aerial-attacks-escalate/article71713178.ece",
-   "published_at": "2026-11-18T03:57:22+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "5042a0561660": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:38+00:00"
- },
- "7cd0aa2add43": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-17T19:03:38+00:00"
- },
- "1c5870c9c9a7": {
-  "first_seen": "2026-11-17T19:03:38+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:03:38+00:00"
-  },
-  "updated_at": "2026-11-18T17:07:24+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/mqudyf/article71713347.ece/alternates/LANDSCAPE_1200/2026-11-12T074421Z_1297896161_RC27MOANVRM7_RTRMADP_3_RELIANCE-INDUSTRIES-INVESTMENT.JPG",
-  "video_url": null,
-  "word_count": 216,
-  "format": "article",
-  "summary": {
-   "headline": "Reliance Industries plans major investment in compressed biogas plants by 2030",
-   "summary": "Reliance Industries plans to invest approximately 150 billion rupees to establish around 100 compressed biogas plants by 2030, according to Bio Energy Business chief financial officer Vikas Rathi. The conglomerate aims to produce five million cubic metres of gas daily using agricultural residue. This expansion supports India's broader target to increase natural gas usage in its energy mix.",
-   "words": 58,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-11-17T19:04:50+00:00"
-  },
-  "card": {
-   "id": "1c5870c9c9a7",
-   "kind": "summary",
-   "headline": "Reliance Industries plans major investment in compressed biogas plants by 2030",
-   "title": "Reliance plans $1.6 billion investment in 100 compressed biogas plants by 2030",
-   "summary": "Reliance Industries plans to invest approximately 150 billion rupees to establish around 100 compressed biogas plants by 2030, according to Bio Energy Business chief financial officer Vikas Rathi. The conglomerate aims to produce five million cubic metres of gas daily using agricultural residue. This expansion supports India's broader target to increase natural gas usage in its energy mix.",
-   "description": "The company aims to produce five million cubic metres of biogas daily using agricultural residue, as India seeks to increase gas’s share in its energy mix",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/mqudyf/article71713347.ece/alternates/LANDSCAPE_1200/2026-11-12T074421Z_1297896161_RC27MOANVRM7_RTRMADP_3_RELIANCE-INDUSTRIES-INVESTMENT.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "Business",
-   "category": "Business",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/business/reliance-plans-16-billion-investment-in-100-compressed-biogas-plants-by-2030/article71713310.ece",
-   "published_at": "2026-11-17T18:08:09+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
  "e727fe8723c5": {
   "first_seen": "2026-11-17T19:03:38+00:00",
   "triage": {
@@ -16542,7 +15325,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-19T03:03:25+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde6/live/889408a0-e250-11f1-ad39-a14279638f62.jpg",
@@ -25700,7 +24483,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-19T20:32:09+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/891f/live/5dbe2290-d932-11f1-93e1-3b657b665bcf.jpg",
@@ -63374,7 +62157,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-23T19:05:20+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/simulacra2a.jpg?resize=1200,600",
@@ -77166,7 +75949,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-25T02:22:42+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e93a/live/237a32d0-e7d4-11f1-939f-471cde339c0e.jpg",
@@ -82208,7 +80991,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-25T11:03:34+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/loc-sales2a.jpg?resize=1200,600",
@@ -84848,7 +83631,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-25T19:04:23+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d424/live/bb3e8330-dbf6-11f1-8471-ffe15ac7c066.jpg",
@@ -88748,7 +87531,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-26T05:03:24+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a10f/live/ec975ef0-dd88-11f1-994d-0d0f033add01.png",
@@ -97418,7 +96201,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-26T18:24:28+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fa1/live/e95162f0-cdf6-11f1-9a39-31b474234113.jpg",
@@ -99301,7 +98084,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-27T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e530/live/10b39120-de8b-11f1-a701-fddedf244c16.jpg",
@@ -100115,7 +98898,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-27T02:50:44+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe82/live/56152150-e9af-11f1-a094-5fdc692f3e33.jpg",
@@ -102124,7 +100907,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-27T09:03:28+00:00"
   },
-  "updated_at": "2026-11-27T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/2c3pqb/article71749576.ece/alternates/LANDSCAPE_1200/2085_16_10_2026_16_54_50_2_DSC_2762.JPG",
@@ -102155,7 +100938,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-refuses-to-reject-election-petition-filed-against-cm-vijays-victory-from-perambur/article71749399.ece",
-   "published_at": "2026-11-27T08:50:37+00:00",
+   "published_at": "2026-12-02T09:29:25+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -108952,7 +107735,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-27T19:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83eb/live/3d4d12b0-d37d-11f1-bf63-739fb2907d03.jpg",
@@ -111006,7 +109789,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-28T01:03:26+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbd/live/d9f6b7b0-e97b-11f1-acd8-af22a7ebb474.jpg",
@@ -118030,7 +116813,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-28T17:03:28+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ca7/live/511b1870-df1a-11f1-8440-dbadd0414f54.jpg",
@@ -129862,7 +128645,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T03:03:25+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg",
@@ -133872,7 +132655,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T11:03:37+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600",
@@ -135301,7 +134084,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T15:03:35+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/fth9o2/article71761960.ece/alternates/LANDSCAPE_1200/2026-11-25T161623Z_1224336500_RC2B6OAOYGSD_RTRMADP_3_USA-ECONOMY.JPG",
@@ -135927,7 +134710,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T15:03:37+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=1200,600",
@@ -137104,7 +135887,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T17:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
@@ -138798,7 +137581,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T19:03:35+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
@@ -139035,7 +137818,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T21:03:26+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc56/live/ce11ba80-de59-11f1-9b47-0919bf7329d1.jpg",
@@ -139414,7 +138197,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T21:03:28+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/p58t1h/article71762725.ece/alternates/LANDSCAPE_1200/AFP_D93H6WF.jpg",
@@ -139460,7 +138243,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T21:03:28+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
@@ -139506,7 +138289,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-11-30T21:03:28+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
@@ -140657,7 +139440,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T01:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.9676601489831%2C100%2C80.064679702034&amp;w=1200",
@@ -141332,7 +140115,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T03:03:28+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713d/live/10019cf0-ec86-11f1-a094-5fdc692f3e33.jpg",
@@ -141967,7 +140750,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T05:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/c2iqd2/article71763774.ece/alternates/LANDSCAPE_1200/iStock-2213882595.jpg",
@@ -142265,7 +141048,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T05:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/8s77r8/article71763740.ece/alternates/LANDSCAPE_1200/PTI10_26_2026_000259B.jpg",
@@ -143171,7 +141954,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T07:03:30+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18fb/live/36cfa290-ece1-11f1-bea7-dbdff43ac2cf.jpg",
@@ -143542,7 +142325,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T07:03:30+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/xvhfu8/article71762322.ece/alternates/LANDSCAPE_1200/iStock-1316574146.jpg",
@@ -144066,7 +142849,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T09:03:28+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg",
@@ -144158,7 +142941,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T09:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6732/live/9fd22530-ecf8-11f1-99b6-a35a62fa4264.jpg",
@@ -144234,7 +143017,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T09:03:31+00:00"
   },
-  "updated_at": "2026-12-02T07:03:57+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
@@ -144524,7 +143307,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T10:51:10+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/wbufu/article71764810.ece/alternates/LANDSCAPE_1200/iStock-2278523926.jpg",
@@ -144842,7 +143625,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T10:51:10+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/aql563/article71764778.ece/alternates/LANDSCAPE_1200/2026-11-27T104627Z_98676053_RC2SBDARBF4Q_RTRMADP_3_BRAZIL-ECONOMY-FINANCE-MINISTER.JPG",
@@ -144888,7 +143671,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T10:51:10+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6ohb9c/article71764734.ece/alternates/LANDSCAPE_1200/IMG_FILE_PHOTO__People_w_2_1_U3CHQEN1.jpg",
@@ -145289,7 +144072,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T10:51:12+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
@@ -145335,7 +144118,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T10:51:12+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3q1mv2/article71764633.ece/alternates/LANDSCAPE_1200/IMG_IMG_FILES-RUSSIA-ARC_2_1_7DB10TPD.jpg",
@@ -145903,7 +144686,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T13:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/afrw9d/article71764961.ece/alternates/LANDSCAPE_1200/iStock-1028826792.jpg",
@@ -145949,7 +144732,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T13:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg",
@@ -146594,7 +145377,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T13:04:50+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/o4d7x2/article71765084.ece/alternates/LANDSCAPE_1200/20261201314L.jpg",
@@ -146625,7 +145408,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/sport/cricket/gambhir-backs-shubman-gill-as-captain-despite-disappointments-in-england-and-new-zealand/article71765093.ece",
-   "published_at": "2026-12-01T11:59:56+00:00",
+   "published_at": "2026-12-02T07:51:52+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -146662,7 +145445,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T13:04:50+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -147058,7 +145841,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:41+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/hb3mzf/article71765986.ece/alternates/LANDSCAPE_1200/Tata-Steel-boarGBFGS6RLB.4.jpg.jpg",
@@ -147104,7 +145887,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:41+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gumpgm/article71765390.ece/alternates/LANDSCAPE_1200/PTI11_11_2026_000109B.jpg",
@@ -147150,7 +145933,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:41+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/7f2cq5/article71765707.ece/alternates/LANDSCAPE_1200/SEBI-plans-furtGKHGQU60V.4.jpg.jpg",
@@ -147196,7 +145979,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:41+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db1d/live/7a32e1e0-ed69-11f1-ae3c-8f16736f1535.jpg",
@@ -147692,7 +146475,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:41+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/wokcy1/article71766025.ece/alternates/LANDSCAPE_1200/th26-hock-tirkeGT1GJ28NC.3.jpg.jpg",
@@ -147738,7 +146521,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:44+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -147784,7 +146567,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:44+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/w592vg/article71765887.ece/alternates/LANDSCAPE_1200/AFP_D93H4KE.jpg",
@@ -147830,7 +146613,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:44+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/1too39/article71765455.ece/alternates/LANDSCAPE_1200/IPL%202025%2003%2005%20DHARAMSHALA%2024.JPG",
@@ -147876,7 +146659,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:44+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/xhqhbu/article71765738.ece/alternates/LANDSCAPE_1200/PTI11_26_2026_000283B.jpg",
@@ -147933,7 +146716,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T15:03:44+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -148330,7 +147113,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T17:03:47+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/z0dk8p/article71766492.ece/alternates/LANDSCAPE_1200/2026-12-01T145749Z_1264020067_RC22UOACC6EL_RTRMADP_3_AIR-INDIA-FUNDRAISING-SINGAPORE-AIR.JPG",
@@ -148637,7 +147420,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T17:03:50+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3gi661/article71766536.ece/alternates/LANDSCAPE_1200/iStock-1327269399.jpg",
@@ -148738,7 +147521,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T17:03:50+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ab/live/bb0da200-ed77-11f1-85fa-2f5ea19ff05f.jpg",
@@ -148784,7 +147567,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T17:03:50+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg",
@@ -148876,7 +147659,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T17:03:50+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg",
@@ -149310,7 +148093,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T17:03:53+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1200,600",
@@ -149356,7 +148139,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T17:03:53+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.749469186438%2C100%2C78.501061627125&amp;w=1200",
@@ -150033,7 +148816,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T19:03:36+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ux3vnf/article71766618.ece/alternates/LANDSCAPE_1200/2026-11-29T123226Z_1077884198_RC2CQOAVLBS5_RTRMADP_3_HEALTH-EBOLA-CONGO.JPG",
@@ -150171,7 +148954,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T19:03:36+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gddika/article71766662.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000311B.jpg",
@@ -150217,7 +149000,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T19:03:39+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/886f/live/a4a715f0-c892-11f1-b0a4-81e564f1cfaa.jpg",
@@ -150263,7 +149046,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T19:03:39+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
@@ -151009,7 +149792,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T19:03:42+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -151237,7 +150020,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T21:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/a6hlzt/article71766723.ece/alternates/LANDSCAPE_1200/af8caf7e-016b-4c52-9a98-3d358993f4f3.jpg",
@@ -151961,7 +150744,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T21:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -152141,7 +150924,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T23:03:30+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/bfretl/article71766956.ece/alternates/LANDSCAPE_1200/2026-12-01T133517Z_1553880880_RC2OPOATB90N_RTRMADP_3_ISRAEL-POLITICS.JPG",
@@ -152187,7 +150970,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T23:03:30+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg",
@@ -152607,7 +151390,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T23:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -152653,7 +151436,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-01T23:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -152894,7 +151677,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/umbc3b/article71767640.ece/alternates/LANDSCAPE_1200/2026-12-01T150122Z_1926841141_RC22ZOA3IT25_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV.JPG",
@@ -152940,7 +151723,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ajbln2/article71767634.ece/alternates/LANDSCAPE_1200/Canada_Carney_747_9.jpg",
@@ -152986,7 +151769,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/zgoblg/article71766971.ece/alternates/LANDSCAPE_1200/US_Philanthropy_Warren_Buffett_23753.jpg",
@@ -153032,7 +151815,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/278pwb/article71766967.ece/alternates/LANDSCAPE_1200/Congress_Epstein_9479_.jpg",
@@ -153078,7 +151861,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6j471c/article71766963.ece/alternates/LANDSCAPE_1200/AFP_D97Q6UB.jpg",
@@ -153124,7 +151907,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/9iqtr0/article71766961.ece/alternates/LANDSCAPE_1200/2026-12-01T223008Z_1149482383_RC2AZOA261TR_RTRMADP_3_CHINA-NORTHKOREA.JPG",
@@ -153170,7 +151953,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T01:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/28cs3k/article71766749.ece/alternates/LANDSCAPE_1200/2026-12-01T162453Z_175687174_RC2AJIAHTV2X_RTRMADP_3_CHINA-SPACE-ARMS.JPG",
@@ -153201,7 +151984,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
-   "published_at": "2026-12-01T19:53:15+00:00",
+   "published_at": "2026-12-02T08:05:49+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -153522,7 +152305,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T03:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/jl6b9w/article71767701.ece/alternates/LANDSCAPE_1200/2026-12-02T022514Z_548976354_RC2EZOACK63O_RTRMADP_3_NVIDIA-CEO-CONGRESS-HUANG.JPG",
@@ -153553,7 +152336,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
-   "published_at": "2026-12-02T02:47:33+00:00",
+   "published_at": "2026-12-02T08:02:05+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -153568,7 +152351,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T03:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/baxdvz/article71767707.ece/alternates/LANDSCAPE_1200/2026-11-24T191651Z_637102741_RC2JUOAC1D5Z_RTRMADP_3_USA-TRUMP.JPG",
@@ -153614,7 +152397,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T03:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6w9qwk/article71767687.ece/alternates/LANDSCAPE_1200/Lebanon_Hezbollah__4626.jpg",
@@ -153645,7 +152428,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece",
-   "published_at": "2026-12-02T02:18:04+00:00",
+   "published_at": "2026-12-02T08:15:11+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -153660,7 +152443,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T03:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/yy09a/article71767677.ece/alternates/LANDSCAPE_1200/2026-12-01T232319Z_919321280_RC2BZOANLL73_RTRMADP_3_PEOPLE-WARREN-BUFFETT.JPG",
@@ -153706,7 +152489,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T03:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg",
@@ -154091,7 +152874,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T03:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/uisba2/article71767714.ece/alternates/LANDSCAPE_1200/af8caf7e-016b-4c52-9a98-3d358993f4f3.jpg",
@@ -154137,7 +152920,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T03:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/pseqo2/article71764475.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-01%20at%2014-03-46%20Neutron-star.jpg%20JPEG%20Image%201672%20%C3%97%20941%20pixels%20%E2%80%94%20Scaled%2081.png",
@@ -154400,7 +153183,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T05:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/w22cm9/article71767778.ece/alternates/LANDSCAPE_1200/Stalin.jpg",
@@ -154419,7 +153202,7 @@
    "id": "d96749db0fcb",
    "kind": "summary",
    "headline": "Stalin defends DMK support for Delimitation Bill to protect Tamil Nadu seats",
-   "title": "Vote for the Delimitation Bill is not to settle scores with the Congress, says Stalin",
+   "title": "Vote for delimitation Bill is not to settle scores with Congress: Stalin",
    "summary": "Dravida Munnetra Kazhagam president M.K. Stalin stated on December 2, 2026, that his party backed the Delimitation Bill to safeguard Tamil Nadu from losing Lok Sabha seats. Responding to criticism from the Congress and other opposition parties, he argued that opposing the legislation would have reduced the state's representation from 39 to 28, whereas the current bill ensures an increase to 59 seats.",
    "description": "Stalin says DMK will oppose any attempt to manipulate delimitation for BJP’s benefit",
    "long": false,
@@ -154431,7 +153214,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-video-message-on-the-passage-of-delimitation-bills/article71767767.ece",
-   "published_at": "2026-12-02T08:17:40+00:00",
+   "published_at": "2026-12-02T09:57:33+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -154468,7 +153251,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T05:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ce0403/article71767842.ece/alternates/LANDSCAPE_1200/2026-07-02T115057Z_1326133511_RC2OFKAY4WTB_RTRMADP_3_RUSSIA-OIL-TAX.JPG",
@@ -154514,7 +153297,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T05:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/technology/ou4ign/article71767773.ece/alternates/LANDSCAPE_1200/AFP__20250430__442X4WF__v1__HighRes__UaeEcoCryptoConference.jpg",
@@ -154560,7 +153343,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T05:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/iqa9fw/article71767876.ece/alternates/LANDSCAPE_1200/BIZ-LD-STOCKS_GG7KGRUK9E.4.jpg.jpg",
@@ -154606,7 +153389,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T05:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/business/markets/wsf03i/article71767823.ece/alternates/LANDSCAPE_1200/IndianRupee.jpg",
@@ -154652,7 +153435,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T05:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/7r1ito/article71767739.ece/alternates/LANDSCAPE_1200/2026-10-27T103746Z_158210146_RC2B6OAYI5WA_RTRMADP_3_AI-SAFETY-DEEPSEEK.JPG",
@@ -154709,7 +153492,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T05:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796186131.jpg?resize=1920%2C1080&amp;quality=80",
@@ -155385,7 +154168,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/cxbk5i/article71768058.ece/alternates/LANDSCAPE_1200/2026-11-30T161910Z_2063679425_RC2EYOATD5Y1_RTRMADP_3_IRAN-CRISIS-YEMEN-HOUTHIS.JPG",
@@ -155431,7 +154214,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/szlfvg/article71768016.ece/alternates/LANDSCAPE_1200/2026-12-01T174721Z_153674523_RC25ZOAZSEEK_RTRMADP_3_RUSSIA-PAKISTAN.JPG",
@@ -155462,7 +154245,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/news/international/pakistan-seeks-to-deepen-economic-cooperation-with-russia-as-shehbaz-sharif-meets-vladimir-putin-in-moscow/article71768006.ece",
-   "published_at": "2026-12-02T06:02:38+00:00",
+   "published_at": "2026-12-02T07:11:28+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -155477,7 +154260,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:27+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/m1qz16/article71768032.ece/alternates/LANDSCAPE_1200/2026-05-19T184426Z_328822591_RC2ACLAIA9I2_RTRMADP_3_IRAN-CRISIS-ISRAEL-LEBANON.JPG",
@@ -155523,7 +154306,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3agsg4/article71767915.ece/alternates/LANDSCAPE_1200/Supreme_Court_Weapons_Ban_9_175.jpg",
@@ -155569,7 +154352,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/international/22cecu/article71768010.ece/alternates/LANDSCAPE_1200/Kim-Xi.jpg",
@@ -155600,7 +154383,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
-   "published_at": "2026-12-02T05:47:33+00:00",
+   "published_at": "2026-12-02T07:05:57+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -155615,7 +154398,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/business/nzx4a5/article71767918.ece/alternates/LANDSCAPE_1200/GPU.jpg",
@@ -155661,7 +154444,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
@@ -155680,9 +154463,9 @@
    "id": "b7ccf5ce94ff",
    "kind": "summary",
    "headline": "Republican lawmakers criticize Nvidia chief executive Jensen Huang over Chinese spy inquiry",
-   "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
    "summary": "Republican congressional leaders stated that Nvidia Chief Executive Officer Jensen Huang was evasive during a nearly twelve-hour closed-door hearing on December 2, 2026, regarding his ties to a suspected Chinese spy. Mr. Huang denied sharing sensitive company information or knowing the individual was an operative, while acknowledging serious personal mistakes regarding marital infidelity during the Capitol Hill testimony.",
-   "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+   "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
    "long": false,
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
    "video_url": null,
@@ -155707,7 +154490,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
@@ -155753,7 +154536,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
@@ -155799,7 +154582,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
@@ -155856,7 +154639,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e1a/live/1bd32770-ee0b-11f1-99a1-253766e7ad8b.jpg",
@@ -155894,7 +154677,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
@@ -155943,7 +154726,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg",
@@ -155981,7 +154764,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T091145Z_1288687140_RC2TYOAS7X2E_RTRMADP_3_ISRAEL-PALESTINIANS-SETTLERS-CHURCH-ATTACK-1796190827.jpg?resize=1920%2C1440",
@@ -156027,7 +154810,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T231537Z_1268654720_RC29ZOAF1IM1_RTRMADP_3_CHINA-NORTHKOREA-1796191579.jpg?resize=1920%2C1440",
@@ -156073,7 +154856,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0ed13d-1796133181.jpg?resize=1920%2C1440",
@@ -156119,7 +154902,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Trash-piles-up-in-front-of-shops-and-homes-due-to-the-closure-of-the-Beit-Anan-landfill.-Photo-by-Mohamad-Turkman-1796151352.jpeg?resize=1920%2C1080&amp;quality=80",
@@ -156165,7 +154948,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-1166338266-1796189320.jpg?resize=1920%2C1440",
@@ -156211,7 +154994,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-27T184650Z_1305935053_RC29LNA09PU6_RTRMADP_3_APPLE-OPENAI-LAWSUIT-1796177997_d3c512-1796183976.jpg?resize=1200%2C630&amp;quality=80",
@@ -156257,7 +155040,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20191123__1MI28T__v1__HighRes__PngPoliticsBougainvilleReferendum-1796187351.jpg?resize=1920%2C1440",
@@ -156303,7 +155086,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:31+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
@@ -156349,7 +155132,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=1920%2C1440",
@@ -156406,7 +155189,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T07:03:33+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sport/cricket/8h0mee/article71767957.ece/alternates/LANDSCAPE_1200/BGT.jpg",
@@ -156913,7 +155696,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/y8e7bq/article71768417.ece/alternates/LANDSCAPE_1200/Warren_Buffett_61963.jpg",
@@ -156959,7 +155742,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70ed/live/39e7bed0-d676-11f1-a806-e976ee8757a1.jpg",
@@ -157005,7 +155788,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca81/live/4659b100-ed91-11f1-99a1-253766e7ad8b.jpg",
@@ -157043,7 +155826,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/368bd160-ee16-11f1-83d7-ad6ae28802fd.jpg",
@@ -157074,7 +155857,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-02T07:54:45+00:00",
+   "published_at": "2026-12-02T09:25:26+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -157089,7 +155872,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e62/live/0e5e6df0-ee2b-11f1-91b4-2768c76e3792.jpg",
@@ -157135,7 +155918,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:29+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
@@ -157181,7 +155964,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796200421.jpg?resize=1918%2C1080&amp;quality=80",
@@ -157219,7 +156002,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0fc790efa1-1796196240.jpg?resize=1920%2C1440",
@@ -157265,7 +156048,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T043647Z_461318758_RC2EZOAUNK1J_RTRMADP_3_THAILAND-POLITICS-1796192654.jpg?resize=1920%2C1440",
@@ -157311,7 +156094,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AJ-Sudan-X2-1796160509.jpg?resize=1920%2C1440",
@@ -157357,7 +156140,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f9a65-1796184677.jpg?resize=1920%2C1440",
@@ -157436,7 +156219,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-02T09:03:32+00:00"
   },
-  "updated_at": "2026-12-02T09:03:47+00:00",
+  "updated_at": "2026-12-02T10:48:28+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/okda32/article71768283.ece/alternates/LANDSCAPE_1200/K%20VijayRaghavan%20credit%20Royal%20Society.jpg",
@@ -157472,5 +156255,1206 @@
    "cluster_id": null,
    "cluster_size": 1
   }
+ },
+ "d8d02eb6de0a": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "a1d4638e84a8": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/news/national/jfh72c/article66157024.ece/alternates/LANDSCAPE_1200/vbk-stock-Enforcement%20Directorate%20thmni",
+  "video_url": null,
+  "word_count": 314,
+  "format": "article",
+  "summary": {
+   "headline": "Enforcement Directorate attaches land parcels worth ₹203 crore in Revanta case",
+   "summary": "The Enforcement Directorate provisionally attached 23 land parcels spanning 24.26 acres and valued at ₹203.74 crore in connection with Revanta Multi State Cooperative Group Housing Society Limited. According to the agency, the accused collected about ₹490 crore from over 4,100 homebuyers for unregistered housing projects in Delhi. Investigators alleged that funds were siphoned off through inflated land deals and commissions paid to related entities between 2013 and 2019.",
+   "words": 68,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:22+00:00"
+  },
+  "card": {
+   "id": "a1d4638e84a8",
+   "kind": "summary",
+   "headline": "Enforcement Directorate attaches land parcels worth ₹203 crore in Revanta case",
+   "title": "ED attaches 23 land parcels worth ₹203 crore in Revanta realty case",
+   "summary": "The Enforcement Directorate provisionally attached 23 land parcels spanning 24.26 acres and valued at ₹203.74 crore in connection with Revanta Multi State Cooperative Group Housing Society Limited. According to the agency, the accused collected about ₹490 crore from over 4,100 homebuyers for unregistered housing projects in Delhi. Investigators alleged that funds were siphoned off through inflated land deals and commissions paid to related entities between 2013 and 2019.",
+   "description": "The ED’s investigation revealed that the homebuyers’ money was allegedly siphoned off through two sets of entities controlled by the office-bearers of Revanta CGHS",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/news/national/jfh72c/article66157024.ece/alternates/LANDSCAPE_1200/vbk-stock-Enforcement%20Directorate%20thmni",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/ed-attaches-23-land-parcels-worth-203-crore-in-revanta-realty-case/article71768113.ece",
+   "published_at": "2026-12-02T10:32:16+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "42abe5da8705": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "54d0b1befe29": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "opinion",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "c06433bf46d9": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "3dcd3b857afd": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/izw6v1/article71768728.ece/alternates/LANDSCAPE_1200/20261130565L.jpg",
+  "video_url": null,
+  "word_count": 422,
+  "format": "article",
+  "summary": {
+   "headline": "IAF chief Ashutosh Dixit addresses combat capabilities at conclave",
+   "summary": "Indian Air Force chief Air Chief Marshal Ashutosh Dixit stated on Wednesday that modern battlefields face outward and inward pressures from drones and sensors. Speaking at the India Defence Conclave in New Delhi, he emphasized that military practitioners must build adaptable combat capabilities to outpace adversaries and enhance multi-domain operations.",
+   "words": 50,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:02+00:00"
+  },
+  "card": {
+   "id": "3dcd3b857afd",
+   "kind": "summary",
+   "headline": "IAF chief Ashutosh Dixit addresses combat capabilities at conclave",
+   "title": "Today's battlespace being pulled in two directions, need to build combat capabilities: IAF chief Ashutosh Dixit",
+   "summary": "Indian Air Force chief Air Chief Marshal Ashutosh Dixit stated on Wednesday that modern battlefields face outward and inward pressures from drones and sensors. Speaking at the India Defence Conclave in New Delhi, he emphasized that military practitioners must build adaptable combat capabilities to outpace adversaries and enhance multi-domain operations.",
+   "description": "Air Chief Marshal Dixit, addressing the India Defence Conclave hosted by Bharat Shakti, also said that “no one can predict the future battlefield with certainty, yet, as military practitioners, one must prepare for it”",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/izw6v1/article71768728.ece/alternates/LANDSCAPE_1200/20261130565L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/national/todays-battlespace-being-pulled-in-two-directions-need-to-build-combat-capabilities-iaf-chief-ashutosh-dixit/article71768698.ece",
+   "published_at": "2026-12-02T10:25:16+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "72f5272e7398": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/8i8x4u/article71768733.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-02%20at%203.50.05%E2%80%AFPM.png",
+  "video_url": null,
+  "word_count": 48,
+  "format": "video",
+  "card": {
+   "id": "72f5272e7398",
+   "kind": "video",
+   "headline": "AISA’s Neha Bora announces protest march from Ramlila Maidan to Parliament against delimitation",
+   "title": "AISA’s Neha Bora announces protest march from Ramlila Maidan to Parliament against delimitation",
+   "summary": null,
+   "description": "A day after the Lok Sabha passed the delimitation Bill, the All India Students’ Association, or AISA, has called for a protest march in Delhi against the proposed delimitation exercise and the Special Intensive Revision of electoral rolls, or SIR.",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/8i8x4u/article71768733.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-02%20at%203.50.05%E2%80%AFPM.png",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/videos/aisas-neha-bora-announces-protest-march-from-ramlila-maidan-to-parliament-against-delimitation/article71768740.ece",
+   "published_at": "2026-12-02T10:22:02+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "9331254e72d8": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/kuwl50/article71768627.ece/alternates/LANDSCAPE_1200/IMG_IMG_Madras_High_Cour_1_1_STE3G5EP.jpg",
+  "video_url": null,
+  "word_count": 457,
+  "format": "article",
+  "summary": {
+   "headline": "Madras High Court urges supportive lodging environment for child abuse survivors",
+   "summary": "Justice V. Lakshminarayanan of the Madras High Court stressed the necessity of providing effective environments for child sexual assault survivors during a December 2, 2026 hearing. The case involved a Bangladeshi child trafficking victim whose guardian sought to prevent premature repatriation before evidence recording. The judge asked the Child Welfare Committee to consider guidelines for suitable institutional lodging and rehabilitation facilities to aid recovery from trauma.",
+   "words": 66,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:22+00:00"
+  },
+  "card": {
+   "id": "9331254e72d8",
+   "kind": "summary",
+   "headline": "Madras High Court urges supportive lodging environment for child abuse survivors",
+   "title": "Madras High Court stresses need for procedure to lodge child sexual abuse survivors in comforting environment",
+   "summary": "Justice V. Lakshminarayanan of the Madras High Court stressed the necessity of providing effective environments for child sexual assault survivors during a December 2, 2026 hearing. The case involved a Bangladeshi child trafficking victim whose guardian sought to prevent premature repatriation before evidence recording. The judge asked the Child Welfare Committee to consider guidelines for suitable institutional lodging and rehabilitation facilities to aid recovery from trauma.",
+   "description": "Justice V. Lakshminarayanan says, it is disturbing to come across cases of children as young as nine and 13 years being subjected to aggravated sexual assault",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/kuwl50/article71768627.ece/alternates/LANDSCAPE_1200/IMG_IMG_Madras_High_Cour_1_1_STE3G5EP.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-stresses-need-for-procedure-to-lodge-child-sexual-abuse-survivors-in-comforting-environment/article71768078.ece",
+   "published_at": "2026-12-02T10:17:50+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "b7f9e00559ed": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "9b25fb8e4ac4": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "19a2f4ded130": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/8658no/article71768601.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000065A.jpg",
+  "video_url": null,
+  "word_count": 251,
+  "format": "article",
+  "summary": {
+   "headline": "Indian Navy plans expansion to 230 warships and 500 aircraft",
+   "summary": "The Indian Navy aims to expand into a maritime force comprising 230 warships and more than 500 aircraft, according to Chief of the Naval Staff Admiral Krishna Swaminathan on Wednesday. Speaking ahead of Navy Day, he highlighted operational deployments in the Indian Ocean Region and security escorts provided to hundreds of merchant vessels.",
+   "words": 53,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:02+00:00"
+  },
+  "card": {
+   "id": "19a2f4ded130",
+   "kind": "summary",
+   "headline": "Indian Navy plans expansion to 230 warships and 500 aircraft",
+   "title": "Planning to have 230-ship Navy: Chief of the Naval Staff Admiral Krishna Swaminathan",
+   "summary": "The Indian Navy aims to expand into a maritime force comprising 230 warships and more than 500 aircraft, according to Chief of the Naval Staff Admiral Krishna Swaminathan on Wednesday. Speaking ahead of Navy Day, he highlighted operational deployments in the Indian Ocean Region and security escorts provided to hundreds of merchant vessels.",
+   "description": "Navy Chief outlines a multi-decade, capability-driven expansion to 230 ships and 500 aircraft, reinforcing maritime security amid growing regional and global challenges",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/8658no/article71768601.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000065A.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/national/planning-to-have-230-ship-navy-chief-of-the-naval-staff-admiral-krishna-swaminathan/article71768588.ece",
+   "published_at": "2026-12-02T10:10:25+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "ad0e5f9935b7": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/oua4b2/article71768666.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000157B.jpg",
+  "video_url": null,
+  "word_count": 298,
+  "format": "article",
+  "summary": {
+   "headline": "Meghwal tables three bills on women’s reservation and delimitation",
+   "summary": "Law Minister Arjun Ram Meghwal introduced three specific legislative measures concerning female parliamentary representation and constituency redefinition in the Rajya Sabha on December 2, 2026. Describing the initiative as a historic development, Mr. Meghwal urged legislators to approve the measures unanimously, noting that local government bodies currently feature more than fourteen lakh elected female representatives serving nationwide.",
+   "words": 57,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:12+00:00"
+  },
+  "card": {
+   "id": "ad0e5f9935b7",
+   "kind": "summary",
+   "headline": "Meghwal tables three bills on women’s reservation and delimitation",
+   "title": "Meghwal tables three bills on women’s reservation and delimitation in Rajya Sabha",
+   "summary": "Law Minister Arjun Ram Meghwal introduced three specific legislative measures concerning female parliamentary representation and constituency redefinition in the Rajya Sabha on December 2, 2026. Describing the initiative as a historic development, Mr. Meghwal urged legislators to approve the measures unanimously, noting that local government bodies currently feature more than fourteen lakh elected female representatives serving nationwide.",
+   "description": "Law Minister urges members to pass the legislation by consensus, describing women’s reservation as a historic step towards political justice",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/oua4b2/article71768666.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000157B.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+   "published_at": "2026-12-02T10:09:00+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "7d53e9ec07e0": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "analysis",
+   "significance": 4,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/61sa61/article71768621.ece/alternates/LANDSCAPE_1200/20261201180L.jpg",
+  "video_url": null,
+  "word_count": 462,
+  "format": "article",
+  "summary": {
+   "headline": "Lok Sabha passes delimitation bill locking in southern seat shares",
+   "summary": "The Lok Sabha approved the Constitution Amendment Bill by a vote of 363 to 166 on December 1, 2026, securing the proportion of legislative seats for southern administrative regions until 2051. While the legislation increases every state assembly and Lok Sabha delegation by a uniform fifty percent, critics and political parties have expressed concerns regarding the broader implications and the timeline of the federal delimitation process.",
+   "words": 66,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:12+00:00"
+  },
+  "card": {
+   "id": "7d53e9ec07e0",
+   "kind": "summary",
+   "headline": "Lok Sabha passes delimitation bill locking in southern seat shares",
+   "title": "An imperfect delimitation deal that benefits the South",
+   "summary": "The Lok Sabha approved the Constitution Amendment Bill by a vote of 363 to 166 on December 1, 2026, securing the proportion of legislative seats for southern administrative regions until 2051. While the legislation increases every state assembly and Lok Sabha delegation by a uniform fifty percent, critics and political parties have expressed concerns regarding the broader implications and the timeline of the federal delimitation process.",
+   "description": "Had the Bill failed, the freeze on delimitation would have lapsed with the publication of the Census 2027 figures, and seats could have been reallocated by population through an ordinary law",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/61sa61/article71768621.ece/alternates/LANDSCAPE_1200/20261201180L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "analysis",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/national/an-imperfect-delimitation-deal-that-benefits-the-south/article71768518.ece",
+   "published_at": "2026-12-02T10:02:05+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "8062d5dc7c1b": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/7ff2qz/article71768572.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000021A.jpg",
+  "video_url": null,
+  "word_count": 270,
+  "format": "article",
+  "summary": {
+   "headline": "Ruling BJP wins Tripura civic elections across 16 bodies",
+   "summary": "The Bharatiya Janata Party secured a landslide victory in Tripura by winning 323 wards across 16 urban local bodies on December 2, 2026. According to State Election Commission data, the opposition parties and independents managed only nine wards combined after elections were held for 345 seats on November 27 with an 81 percent voter turnout, drawing praise from Chief Minister Manik Saha.",
+   "words": 62,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:25+00:00"
+  },
+  "card": {
+   "id": "8062d5dc7c1b",
+   "kind": "summary",
+   "headline": "Ruling BJP wins Tripura civic elections across 16 bodies",
+   "title": "BJP sweeps Tripura civic polls, wins 323 wards; Opposition fails to cross single-digit mark",
+   "summary": "The Bharatiya Janata Party secured a landslide victory in Tripura by winning 323 wards across 16 urban local bodies on December 2, 2026. According to State Election Commission data, the opposition parties and independents managed only nine wards combined after elections were held for 345 seats on November 27 with an 81 percent voter turnout, drawing praise from Chief Minister Manik Saha.",
+   "description": "The BJP won control of all 16 civic bodies, including the Agartala Municipal Corporation, as the CPI(M), Congress, Tipra Motha Party and independents together won nine wards, according to State Election Commission data",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/7ff2qz/article71768572.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000021A.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/tripura/bjp-sweeps-tripura-civic-polls-wins-323-wards-opposition-fails-to-cross-single-digit-mark/article71768532.ece",
+   "published_at": "2026-12-02T09:59:40+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "fbae4859857c": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/news/national/kerala/a7bzqh/article71768440.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-02%20at%2014.01.38.jpeg",
+  "video_url": null,
+  "word_count": 553,
+  "format": "article",
+  "summary": {
+   "headline": "Keralam government announces lifelong disability care mission",
+   "summary": "Keralam Chief Minister V.D. Satheesan announced the launch of the CM Kaaval Mission on December 2, 2026, to provide lifelong individual care for persons with disabilities through a data-driven approach. The state aims to issue Unique Disability ID cards to all estimated 8.73 lakh affected individuals, establish a rehabilitation university, and create multi-level community support structures across the state.",
+   "words": 59,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:25+00:00"
+  },
+  "card": {
+   "id": "fbae4859857c",
+   "kind": "summary",
+   "headline": "Keralam government announces lifelong disability care mission",
+   "title": "Keralam CM announces mission for lifelong care for persons with disabilities",
+   "summary": "Keralam Chief Minister V.D. Satheesan announced the launch of the CM Kaaval Mission on December 2, 2026, to provide lifelong individual care for persons with disabilities through a data-driven approach. The state aims to issue Unique Disability ID cards to all estimated 8.73 lakh affected individuals, establish a rehabilitation university, and create multi-level community support structures across the state.",
+   "description": "Named CM Kaaval Mission, it is based on a ‘one person, one record, one care plan’ approach. UDID cardholders will be entitled to free travel in KSRTC Priyadarshini buses",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/news/national/kerala/a7bzqh/article71768440.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-02%20at%2014.01.38.jpeg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-announces-mission-for-lifelong-personalised-care-for-persons-with-disabilities/article71768399.ece",
+   "published_at": "2026-12-02T09:57:58+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "1570a0f9a058": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "7790b02d87f2": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/bq9hwg/article71252773.ece/alternates/LANDSCAPE_1200/PTI07_14_2026_000084B.jpg",
+  "video_url": null,
+  "word_count": 136,
+  "format": "article",
+  "summary": {
+   "headline": "Madras High Court reviews election petition against Chief Minister",
+   "summary": "Justice V. Lakshminarayanan of the Madras High Court remarked on October 7, 2026, that Supreme Court judgments cited by the petitioner transformed the texture of the election case against Chief Minister C. Joseph Vijay. The hearing focused on whether alleged asset discrepancies exceeding 600 crore rupees constituted undue influence or corrupt electoral practices regarding his Perambur constituency victory.",
+   "words": 58,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:25+00:00"
+  },
+  "card": {
+   "id": "7790b02d87f2",
+   "kind": "summary",
+   "headline": "Madras High Court reviews election petition against Chief Minister",
+   "title": "Entire texture of CM Vijay’s election case changed, says Madras High Court Judge",
+   "summary": "Justice V. Lakshminarayanan of the Madras High Court remarked on October 7, 2026, that Supreme Court judgments cited by the petitioner transformed the texture of the election case against Chief Minister C. Joseph Vijay. The hearing focused on whether alleged asset discrepancies exceeding 600 crore rupees constituted undue influence or corrupt electoral practices regarding his Perambur constituency victory.",
+   "description": "Justice V. Lakshminarayanan wants to know how Mr. Vijay would overcome the Supreme Court rulings on the subject",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/bq9hwg/article71252773.ece/alternates/LANDSCAPE_1200/PTI07_14_2026_000084B.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/entire-texture-of-cm-vijays-election-case-changed-says-madras-high-court-judge/article71556542.ece",
+   "published_at": "2026-12-02T09:31:27+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "0952d4a07675": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/loiyux/article71768519.ece/alternates/LANDSCAPE_1200/2085_1_10_2026_12_47_22_2_DSC_1857.JPG",
+  "video_url": null,
+  "word_count": 512,
+  "format": "article",
+  "summary": {
+   "headline": "Tamil Nadu Chief Minister to challenge High Court order",
+   "summary": "Tamil Nadu Chief Minister C. Joseph Vijay informed the Madras High Court on December 2, 2026, that he intends to appeal its November 27 dismissal of his plea to reject an election petition challenging his Perambur constituency victory. During a hearing regarding a separate application to strike out petition paragraphs, Senior Counsel Raju Ramachandran confirmed the planned Supreme Court challenge.",
+   "words": 60,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:25+00:00"
+  },
+  "card": {
+   "id": "0952d4a07675",
+   "kind": "summary",
+   "headline": "Tamil Nadu Chief Minister to challenge High Court order",
+   "title": "CM Vijay to move Supreme Court against order dismissing his plea to reject election petition, Madras HC told",
+   "summary": "Tamil Nadu Chief Minister C. Joseph Vijay informed the Madras High Court on December 2, 2026, that he intends to appeal its November 27 dismissal of his plea to reject an election petition challenging his Perambur constituency victory. During a hearing regarding a separate application to strike out petition paragraphs, Senior Counsel Raju Ramachandran confirmed the planned Supreme Court challenge.",
+   "description": "Justice V. Lakshminarayanan of the Madras High Court records the submission and adjourns a second application filed by the Chief Minister to strike off 49 paragraphs from the election petition",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/loiyux/article71768519.ece/alternates/LANDSCAPE_1200/2085_1_10_2026_12_47_22_2_DSC_1857.JPG",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-to-move-supreme-court-against-order-dismissing-his-plea-to-reject-election-petition-madras-hc-told/article71768216.ece",
+   "published_at": "2026-12-02T09:30:32+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "a9347ff2e060": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/60gn0b/article71559155.ece/alternates/LANDSCAPE_1200/2085_8_10_2026_13_49_52_1_DSC_1847.JPG",
+  "video_url": null,
+  "word_count": 107,
+  "format": "article",
+  "summary": {
+   "headline": "Tamil Nadu Chief Minister submits land sale deed in court",
+   "summary": "Tamil Nadu Chief Minister C. Joseph Vijay presented a 1997 sale deed to the Madras High Court on October 8, 2026, to verify his ownership of 50 cents of land in Vilpatti village. The document was submitted before Justice V. Lakshminarayanan during an election petition filed by voter S. Dinesh, which contests the Chief Minister's Perambur constituency victory over alleged affidavit misdeclarations.",
+   "words": 62,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:25+00:00"
+  },
+  "card": {
+   "id": "a9347ff2e060",
+   "kind": "summary",
+   "headline": "Tamil Nadu Chief Minister submits land sale deed in court",
+   "title": "Election petition: Tamil Nadu CM Vijay produces Kodaikanal land sale deed before Madras High Court",
+   "summary": "Tamil Nadu Chief Minister C. Joseph Vijay presented a 1997 sale deed to the Madras High Court on October 8, 2026, to verify his ownership of 50 cents of land in Vilpatti village. The document was submitted before Justice V. Lakshminarayanan during an election petition filed by voter S. Dinesh, which contests the Chief Minister's Perambur constituency victory over alleged affidavit misdeclarations.",
+   "description": "Justice V. Lakshminarayanan asks whether an election tribunal can decide the title of a property if it is confronted with conflicting documents",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/60gn0b/article71559155.ece/alternates/LANDSCAPE_1200/2085_8_10_2026_13_49_52_1_DSC_1847.JPG",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/election-petition-tamil-nadu-cm-vijay-produces-kodaikanal-land-sale-deed-before-madras-high-court/article71558877.ece",
+   "published_at": "2026-12-02T09:29:56+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "43b58d860f49": {
+  "first_seen": "2026-12-02T10:47:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:48+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:48+00:00"
+ },
+ "59b0d2d4d5db": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/nfkmz5/article71768761.ece/alternates/LANDSCAPE_1200/APTOPIX_Israel_Palestinians_West_Bank_72438.jpg",
+  "video_url": null,
+  "word_count": 251,
+  "format": "article",
+  "summary": {
+   "headline": "Pope Leo condemns racist church attacks in the West Bank",
+   "summary": "Pope Leo denounced racist and anti-Christian attacks on West Bank places of worship during his Vatican general audience on December 2, 2026. The pontiff appealed for guaranteed religious freedom and peaceful living conditions for Palestinians. The remarks followed overnight vandalism at two churches and a monastery, occurring amid rising settler violence in the Israeli-occupied territory where approximately three million Palestinians and 500,000 Israeli settlers reside.",
+   "words": 65,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:22+00:00"
+  },
+  "card": {
+   "id": "59b0d2d4d5db",
+   "kind": "summary",
+   "headline": "Pope Leo condemns racist church attacks in the West Bank",
+   "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+   "summary": "Pope Leo denounced racist and anti-Christian attacks on West Bank places of worship during his Vatican general audience on December 2, 2026. The pontiff appealed for guaranteed religious freedom and peaceful living conditions for Palestinians. The remarks followed overnight vandalism at two churches and a monastery, occurring amid rising settler violence in the Israeli-occupied territory where approximately three million Palestinians and 500,000 Israeli settlers reside.",
+   "description": "Israel said it had dismantled six settler outposts in the West Bank, a day after the attacks on two churches and a monastery",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/nfkmz5/article71768761.ece/alternates/LANDSCAPE_1200/APTOPIX_Israel_Palestinians_West_Bank_72438.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+   "published_at": "2026-12-02T10:33:12+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "d844947ced7d": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/494gpd/article71768602.ece/alternates/LANDSCAPE_1200/Belgium_NATO_Foreign_Ministers_227_4.jpg",
+  "video_url": null,
+  "word_count": 99,
+  "format": "article",
+  "summary": {
+   "headline": "Rubio warns of growing threat of Ukraine war spilling over",
+   "summary": "United States Secretary of State Marco Rubio warned on December 2, 2026, that the risk of the ongoing conflict expanding beyond current borders has intensified significantly over recent months. Speaking in Brussels at the beginning of a North Atlantic Treaty Organisation meeting, Mr. Rubio emphasized that this alarming trend requires immediate attention from member states as allied governments evaluate potential defensive responses.",
+   "words": 62,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:12+00:00"
+  },
+  "card": {
+   "id": "d844947ced7d",
+   "kind": "summary",
+   "headline": "Rubio warns of growing threat of Ukraine war spilling over",
+   "title": "Rubio warns of growing threat of Ukraine war spilling over",
+   "summary": "United States Secretary of State Marco Rubio warned on December 2, 2026, that the risk of the ongoing conflict expanding beyond current borders has intensified significantly over recent months. Speaking in Brussels at the beginning of a North Atlantic Treaty Organisation meeting, Mr. Rubio emphasized that this alarming trend requires immediate attention from member states as allied governments evaluate potential defensive responses.",
+   "description": "The U.S. Secretary of State told NATO foreign ministers in Brussels that the risk of the conflict “metastasizing” has grown in recent weeks and months",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/494gpd/article71768602.ece/alternates/LANDSCAPE_1200/Belgium_NATO_Foreign_Ministers_227_4.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+   "published_at": "2026-12-02T10:10:15+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "6de2da56f591": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "Business",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/62awea/article71222224.ece/alternates/LANDSCAPE_1200/Buffetts_Benevolence__1177.jpg",
+  "video_url": null,
+  "word_count": 977,
+  "format": "article",
+  "summary": {
+   "headline": "Warren Buffett excludes Bill Gates foundation from annual donations amid Epstein disclosures",
+   "summary": "Warren Buffett excluded the foundation run by Microsoft co-founder Bill Gates from his annual charitable donations on July 14, 2026, directing approximately six billion dollars entirely to four family foundations instead. The decision follows disclosures regarding Mr. Gates and convicted sex offender Jeffrey Epstein. Mr. Buffett also stated that all remaining Berkshire Hathaway stock worth over one hundred forty billion dollars will be distributed by December 31, 2034.",
+   "words": 68,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:27+00:00"
+  },
+  "card": {
+   "id": "6de2da56f591",
+   "kind": "summary",
+   "headline": "Warren Buffett excludes Bill Gates foundation from annual donations amid Epstein disclosures",
+   "title": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
+   "summary": "Warren Buffett excluded the foundation run by Microsoft co-founder Bill Gates from his annual charitable donations on July 14, 2026, directing approximately six billion dollars entirely to four family foundations instead. The decision follows disclosures regarding Mr. Gates and convicted sex offender Jeffrey Epstein. Mr. Buffett also stated that all remaining Berkshire Hathaway stock worth over one hundred forty billion dollars will be distributed by December 31, 2034.",
+   "description": "Buffett already said in 2024 that he planned to cut off donations to the Gates Foundation after his death and let his three children decide how to distribute the rest of his fortune",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/62awea/article71222224.ece/alternates/LANDSCAPE_1200/Buffetts_Benevolence__1177.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "Business",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
+   "published_at": "2026-12-02T08:51:24+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "0aa13d5f7bf4": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 5,
+   "category": "Business",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg",
+  "video_url": null,
+  "word_count": 1325,
+  "format": "article",
+  "summary": {
+   "headline": "Former US president Warren Buffett dies at age ninety-six",
+   "summary": "Warren Buffett, the renowned billionaire investor and former chief executive officer of Berkshire Hathaway, passed away peacefully at the age of ninety-six on Tuesday, according to his company. Former US presidents Barack Obama and Bill Clinton led global tributes to his philanthropy and financial legacy. He is survived by his wife and three children.",
+   "words": 54,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:02+00:00"
+  },
+  "card": {
+   "id": "0aa13d5f7bf4",
+   "kind": "summary",
+   "headline": "Former US president Warren Buffett dies at age ninety-six",
+   "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+   "summary": "Warren Buffett, the renowned billionaire investor and former chief executive officer of Berkshire Hathaway, passed away peacefully at the age of ninety-six on Tuesday, according to his company. Former US presidents Barack Obama and Bill Clinton led global tributes to his philanthropy and financial legacy. He is survived by his wife and three children.",
+   "description": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "Business",
+   "type": "news",
+   "significance": 5,
+   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-02T09:37:40+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "362f723583b8": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
+  "video_url": null,
+  "word_count": 931,
+  "format": "article",
+  "summary": {
+   "headline": "US Pentagon considers new Arctic security strategy targeting allies",
+   "summary": "The US Department of Defense is reviewing an aggressive draft Arctic strategy that demands increased defence spending from Canada, the United Kingdom, and Nato allies. The proposed framework aims to counter Russian and Chinese influence while replacing the existing policy established during the administration of former US president Joe Biden.",
+   "words": 50,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:02+00:00"
+  },
+  "card": {
+   "id": "362f723583b8",
+   "kind": "summary",
+   "headline": "US Pentagon considers new Arctic security strategy targeting allies",
+   "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+   "summary": "The US Department of Defense is reviewing an aggressive draft Arctic strategy that demands increased defence spending from Canada, the United Kingdom, and Nato allies. The proposed framework aims to counter Russian and Chinese influence while replacing the existing policy established during the administration of former US president Joe Biden.",
+   "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-02T10:18:44+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "1df9a6ce8a11": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg",
+  "video_url": null,
+  "word_count": 431,
+  "format": "article",
+  "summary": {
+   "headline": "Fire at Central African Republic facility injures US-deported migrants",
+   "summary": "Several individuals suffered injuries after a fire erupted on December 2, 2026, at a residential facility in Bangui, Central African Republic, housing migrants deported from the United States. According to witnesses and the advocacy group AfghanEvac, some residents jumped from windows to escape heavy smoke following a power outage. The incident drew scrutiny regarding US deportation agreements that send migrants to third-party African nations without prior local ties.",
+   "words": 68,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:22+00:00"
+  },
+  "card": {
+   "id": "1df9a6ce8a11",
+   "kind": "summary",
+   "headline": "Fire at Central African Republic facility injures US-deported migrants",
+   "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+   "summary": "Several individuals suffered injuries after a fire erupted on December 2, 2026, at a residential facility in Bangui, Central African Republic, housing migrants deported from the United States. According to witnesses and the advocacy group AfghanEvac, some residents jumped from windows to escape heavy smoke following a power outage. The incident drew scrutiny regarding US deportation agreements that send migrants to third-party African nations without prior local ties.",
+   "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-02T10:12:34+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "f8dd132c1707": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "feature",
+   "significance": 2,
+   "category": "Sports",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:52+00:00"
+ },
+ "d527462d7d8e": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0ff2a00d955-1796207264.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 524,
+  "format": "article",
+  "summary": {
+   "headline": "Severe winter storm floods Gaza displacement camps and risks disease",
+   "summary": "A powerful winter storm battered the Gaza Strip on Tuesday, flooding over twenty thousand tents and threatening thousands of buildings with collapse, according to the Palestinian Civil Defence agency. Medical professionals have warned of a potential meningitis outbreak as damaged drains mix rainwater with sewage amid severe shortages of fuel and supplies.",
+   "words": 52,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:02+00:00"
+  },
+  "card": {
+   "id": "d527462d7d8e",
+   "kind": "summary",
+   "headline": "Severe winter storm floods Gaza displacement camps and risks disease",
+   "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+   "summary": "A powerful winter storm battered the Gaza Strip on Tuesday, flooding over twenty thousand tents and threatening thousands of buildings with collapse, according to the Palestinian Civil Defence agency. Medical professionals have warned of a potential meningitis outbreak as damaged drains mix rainwater with sewage amid severe shortages of fuel and supplies.",
+   "description": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0ff2a00d955-1796207264.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+   "published_at": "2026-12-02T10:10:35+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "cf0dc45c020f": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "feature",
+   "significance": 2,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:52+00:00"
+ },
+ "18578f7bfba1": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "analysis",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/image-1796205222.jpg?resize=1920%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 89,
+  "format": "video",
+  "card": {
+   "id": "18578f7bfba1",
+   "kind": "video",
+   "headline": "The resurgence of Bangladesh’s Jamaat-e-Islami",
+   "title": "The resurgence of Bangladesh’s Jamaat-e-Islami",
+   "summary": null,
+   "description": "Sreenivasan Jain challenges the leader of Bangladesh's Jamaat-e-Islami on the party’s past and vision for the future.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/image-1796205222.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "analysis",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/the-india-report/2026/12/2/the-resurgence-of-bangladeshs-jamaat-e-islami?traffic_source=rss",
+   "published_at": "2026-12-02T10:00:34+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "6e270f9141e8": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "explainer",
+   "significance": 4,
+   "category": "Business",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0fca81c79df-1796196993_ef863b-1796200353.jpg?resize=1200%2C630&amp;quality=80",
+  "video_url": null,
+  "word_count": 911,
+  "format": "article",
+  "summary": {
+   "headline": "Billionaire investor Warren Buffett passes away at age 96",
+   "summary": "The renowned business leader and chairman emeritus of Berkshire Hathaway died at the age of 96, leaving behind an estimated fortune ranging from $150 billion to $160 billion. Although his three adult children will control the distribution of these funds to various charitable foundations rather than inheriting the wealth directly, successor leadership under chief executive Greg Abel and chairman Howard Buffett continues managing the conglomerate.",
+   "words": 65,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:12+00:00"
+  },
+  "card": {
+   "id": "6e270f9141e8",
+   "kind": "summary",
+   "headline": "Billionaire investor Warren Buffett passes away at age 96",
+   "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
+   "summary": "The renowned business leader and chairman emeritus of Berkshire Hathaway died at the age of 96, leaving behind an estimated fortune ranging from $150 billion to $160 billion. Although his three adult children will control the distribution of these funds to various charitable foundations rather than inheriting the wealth directly, successor leadership under chief executive Greg Abel and chairman Howard Buffett continues managing the conglomerate.",
+   "description": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0fca81c79df-1796196993_ef863b-1796200353.jpg?resize=1200%2C630&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "Business",
+   "type": "explainer",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
+   "published_at": "2026-12-02T09:41:06+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "155b22f69c97": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=1920%2C1368",
+  "video_url": null,
+  "word_count": 424,
+  "format": "article",
+  "summary": {
+   "headline": "Russia reports intercepting over 850 Ukrainian drones in massive attacks",
+   "summary": "Russian defense officials stated that military units intercepted more than 850 unmanned aerial vehicles during a large-scale aerial offensive launched by Kyiv that resulted in three fatalities within the Bryansk region. Meanwhile, coordinated retaliatory strikes against Ukrainian energy infrastructure caused widespread electricity outages affecting consumers across eight distinct regions, according to Ukrainian deputy energy minister Artem Nekrasov.",
+   "words": 57,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:12+00:00"
+  },
+  "card": {
+   "id": "155b22f69c97",
+   "kind": "summary",
+   "headline": "Russia reports intercepting over 850 Ukrainian drones in massive attacks",
+   "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
+   "summary": "Russian defense officials stated that military units intercepted more than 850 unmanned aerial vehicles during a large-scale aerial offensive launched by Kyiv that resulted in three fatalities within the Bryansk region. Meanwhile, coordinated retaliatory strikes against Ukrainian energy infrastructure caused widespread electricity outages affecting consumers across eight distinct regions, according to Ukrainian deputy energy minister Artem Nekrasov.",
+   "description": "At least three people died in the overnight strikes, one of Kyiv's biggest assaults in the nearly five-year war.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0fdabb-1796201147.jpg?resize=1920%2C1368",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+   "published_at": "2026-12-02T09:08:20+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "e203860c6150": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 339,
+  "format": "article",
+  "summary": {
+   "headline": "UAE withdraws from the Sudan peace Quad group over policy disagreements",
+   "summary": "The United Arab Emirates announced its immediate withdrawal from the four-country diplomatic Quad on Sudan, citing a lack of consensus on peace priorities with the United States, Saudi Arabia, and Egypt. According to the UAE Foreign Ministry, the decision followed differences over achieving an immediate ceasefire and civilian transition. The Quad previously proposed a truce plan in September 2025 that was rejected by the Sudanese Armed Forces amid ongoing conflict.",
+   "words": 70,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:48:22+00:00"
+  },
+  "card": {
+   "id": "e203860c6150",
+   "kind": "summary",
+   "headline": "UAE withdraws from the Sudan peace Quad group over policy disagreements",
+   "title": "UAE withdraws from Quad group set up to end war in Sudan",
+   "summary": "The United Arab Emirates announced its immediate withdrawal from the four-country diplomatic Quad on Sudan, citing a lack of consensus on peace priorities with the United States, Saudi Arabia, and Egypt. According to the UAE Foreign Ministry, the decision followed differences over achieving an immediate ceasefire and civilian transition. The Quad previously proposed a truce plan in September 2025 that was rejected by the Sudanese Armed Forces amid ongoing conflict.",
+   "description": "The four-country Quad ⁠group set up to end the war in Sudan also included the US, Saudi Arabia, and Egypt.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+   "published_at": "2026-12-02T08:59:25+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "0447cc064963": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:48:28+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2_12_MSV_Tijuana-Cali-floods_WIDE-THUMB-1796201367.jpg?resize=1920%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 42,
+  "format": "video",
+  "card": {
+   "id": "0447cc064963",
+   "kind": "video",
+   "headline": "Deadly floods across southern California and northern Mexico",
+   "title": "Deadly floods across southern California and northern Mexico",
+   "summary": null,
+   "description": "Floods and landslides were triggered in Tijuana, Mexico and parts of southern California.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2_12_MSV_Tijuana-Cali-floods_WIDE-THUMB-1796201367.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
+   "published_at": "2026-12-02T08:49:38+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "cd0202645305": {
+  "first_seen": "2026-12-02T10:47:52+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "Sports",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-02T10:47:52+00:00"
+  },
+  "updated_at": "2026-12-02T10:47:52+00:00"
  }
 }
