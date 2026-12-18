@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18T08:11:39+00:00",
- "seconds": 62.2,
+ "at": "2026-12-18T09:03:44+00:00",
+ "seconds": 16.8,
  "fetched": 207,
  "past_rules": 199,
  "past_triage": 142,
@@ -18,8 +18,8 @@
  },
  "triage": {
   "total": 199,
-  "cached": 162,
-  "api_calls": 2,
+  "cached": 182,
+  "api_calls": 1,
   "untriaged": 0
  },
  "extract": {
@@ -27,19 +27,18 @@
   "video_only": 11
  },
  "summarize": {
-  "candidates": 21,
-  "sent": 21,
+  "candidates": 10,
+  "sent": 10,
   "deferred": 0,
-  "api_calls": 6,
-  "got": 21,
+  "api_calls": 2,
+  "got": 10,
   "long": 0,
-  "model": "gemini-3.5-flash-lite",
-  "fallback_batches": 1
+  "model": "gemini-3.5-flash-lite"
  },
- "feed_cards": 691,
+ "feed_cards": 693,
  "feed_kinds": {
-  "summary": 610,
+  "summary": 613,
   "video": 77,
-  "preview": 4
+  "preview": 3
  }
 }
