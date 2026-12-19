@@ -1,465 +1,4 @@
 {
- "f92d8ad9d2a0": {
-  "first_seen": "2026-12-04T17:04:35+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:35+00:00"
-  },
-  "updated_at": "2026-12-04T17:04:35+00:00"
- },
- "c71a53508459": {
-  "first_seen": "2026-12-04T17:04:35+00:00",
-  "triage": {
-   "type": "explainer",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:35+00:00"
-  },
-  "updated_at": "2026-12-06T17:03:43+00:00",
-  "fetch_status": "video_only",
-  "fetch_attempts": 0,
-  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
-  "video_url": null,
-  "word_count": 77,
-  "format": "video",
-  "card": {
-   "id": "c71a53508459",
-   "kind": "video",
-   "headline": "What we know about deadly accident at Russian nuclear centre",
-   "title": "What we know about deadly accident at Russian nuclear centre",
-   "summary": null,
-   "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-   "long": false,
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
-   "video_url": null,
-   "source": "BBC",
-   "section": "World",
-   "category": "World",
-   "type": "explainer",
-   "significance": 3,
-   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-04T14:19:25+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "3636da8a5d94": {
-  "first_seen": "2026-12-04T17:04:35+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "Tech",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:35+00:00"
-  },
-  "updated_at": "2026-12-04T21:04:14+00:00",
-  "fetch_status": "video_only",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-5-1796402602.png?resize=1920%2C1080&amp;quality=80",
-  "video_url": null,
-  "word_count": 47,
-  "format": "video",
-  "card": {
-   "id": "3636da8a5d94",
-   "kind": "video",
-   "headline": "NSA releases unprecedented alert about cyber security",
-   "title": "NSA releases unprecedented alert about cyber security",
-   "summary": null,
-   "description": "The US NSA has issued a rare warning to national security-linked companies to upgrade their encryption systems NOW.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-5-1796402602.png?resize=1920%2C1080&amp;quality=80",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "Tech",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-   "published_at": "2026-12-04T16:44:09+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "a37121d9b0e6": {
-  "first_seen": "2026-12-04T17:04:35+00:00",
-  "triage": {
-   "type": "analysis",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:35+00:00"
-  },
-  "updated_at": "2026-12-04T21:04:14+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad22d448f-1792159044.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 1048,
-  "format": "article",
-  "summary": {
-   "headline": "Prime Minister Benjamin Netanyahu faces potential loss of power in Israel",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu is facing a likely exit from office as opponent Gadi Eisenkot negotiates to form a new government. Netanyahu faces severe domestic criticism over security lapses during the October 7, 2023, Hamas-led attack and international war crimes accusations regarding Gaza. Observers note that while his political demise has been predicted before, this juncture differs due to his age of 77 and the unprecedented military failures.",
-   "words": 69,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:54+00:00"
-  },
-  "card": {
-   "id": "a37121d9b0e6",
-   "kind": "summary",
-   "headline": "Prime Minister Benjamin Netanyahu faces potential loss of power in Israel",
-   "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu is facing a likely exit from office as opponent Gadi Eisenkot negotiates to form a new government. Netanyahu faces severe domestic criticism over security lapses during the October 7, 2023, Hamas-led attack and international war crimes accusations regarding Gaza. Observers note that while his political demise has been predicted before, this juncture differs due to his age of 77 and the unprecedented military failures.",
-   "description": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad22d448f-1792159044.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "analysis",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-   "published_at": "2026-12-04T16:16:53+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "006a12424929": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T17:04:39+00:00"
- },
- "7e8352d62a49": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T21:04:14+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 662,
-  "format": "article",
-  "summary": {
-   "headline": "Trump declines to commit on signing new Epstein files legislation",
-   "summary": "United States President Donald Trump refrained from stating whether he will sign the Epstein Files Transparency Act II, which would force the Department of Justice to release remaining files. Speaking at the White House on Friday, Trump criticized congressional motives after the legislation passed both the House and Senate, while maintaining he has no connection to Jeffrey Epstein.",
-   "words": 58,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:05:34+00:00"
-  },
-  "card": {
-   "id": "7e8352d62a49",
-   "kind": "summary",
-   "headline": "Trump declines to commit on signing new Epstein files legislation",
-   "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-   "summary": "United States President Donald Trump refrained from stating whether he will sign the Epstein Files Transparency Act II, which would force the Department of Justice to release remaining files. Speaking at the White House on Friday, Trump criticized congressional motives after the legislation passed both the House and Senate, while maintaining he has no connection to Jeffrey Epstein.",
-   "description": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-   "published_at": "2026-12-04T16:13:27+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "0a2335b95496": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T21:04:14+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12d26409-1796395620.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 617,
-  "format": "article",
-  "summary": {
-   "headline": "Eisenkot party demands Netanyahu replacement amid coalition talks",
-   "summary": "The political faction led by Gadi Eisenkot has stated that Israel requires a change in leadership following concessions offered by caretaker Prime Minister Benjamin Netanyahu. Writing on social media on December 4, Netanyahu proposed a state commission of inquiry into the attacks of October 7, 2023, alongside freezing judicial reforms. Meanwhile, Eisenkot held discussions with legislators to establish a new administration ahead of a looming Sunday deadline.",
-   "words": 67,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:05:49+00:00"
-  },
-  "card": {
-   "id": "0a2335b95496",
-   "kind": "summary",
-   "headline": "Eisenkot party demands Netanyahu replacement amid coalition talks",
-   "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-   "summary": "The political faction led by Gadi Eisenkot has stated that Israel requires a change in leadership following concessions offered by caretaker Prime Minister Benjamin Netanyahu. Writing on social media on December 4, Netanyahu proposed a state commission of inquiry into the attacks of October 7, 2023, alongside freezing judicial reforms. Meanwhile, Eisenkot held discussions with legislators to establish a new administration ahead of a looming Sunday deadline.",
-   "description": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b12d26409-1796395620.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-   "published_at": "2026-12-04T15:55:12+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "8a50c2f1b4ed": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Tech",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T21:04:14+00:00",
-  "fetch_status": "video_only",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12dfc5-1796399045.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 49,
-  "format": "video",
-  "card": {
-   "id": "8a50c2f1b4ed",
-   "kind": "video",
-   "headline": "Trump defends Jensen Huang after Senate grilling",
-   "title": "Trump defends Jensen Huang after Senate grilling",
-   "summary": null,
-   "description": "US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the \"Babe Ruth\" of the chip industry.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12dfc5-1796399045.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "Tech",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-   "published_at": "2026-12-04T15:44:36+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "9eb7e2ee9870": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "feature",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T21:04:14+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12973b-1796380475.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 1038,
-  "format": "article",
-  "summary": {
-   "headline": "France returns remains of six Indigenous people to Amazon",
-   "summary": "France has formally transferred the ancestral remains of six Indigenous individuals back to French Guiana following a ceremony at the Museum of Mankind in Paris on December 3. President Emmanuel Macron acknowledged the historical injustice involving victims who were exploited in nineteenth-century human zoos. The repatriation follows legislative changes and tireless campaigning by descendants aiming to restore dignity to the victims after more than a century.",
-   "words": 66,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:05:49+00:00"
-  },
-  "card": {
-   "id": "9eb7e2ee9870",
-   "kind": "summary",
-   "headline": "France returns remains of six Indigenous people to Amazon",
-   "title": "‘Human zoos’: How France took 134 years to return Indigenous people",
-   "summary": "France has formally transferred the ancestral remains of six Indigenous individuals back to French Guiana following a ceremony at the Museum of Mankind in Paris on December 3. President Emmanuel Macron acknowledged the historical injustice involving victims who were exploited in nineteenth-century human zoos. The repatriation follows legislative changes and tireless campaigning by descendants aiming to restore dignity to the victims after more than a century.",
-   "description": "Victims of Paris's 'human zoos' were displayed as 'savages', their remains later stored in museum vaults.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12973b-1796380475.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "feature",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
-   "published_at": "2026-12-04T15:30:58+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "d7cc38254f3a": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T21:04:14+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12cbdfb9a27-1796393951.jpg?resize=1688%2C1080",
-  "video_url": null,
-  "word_count": 444,
-  "format": "article",
-  "summary": {
-   "headline": "United States job market shrinks unexpectedly with loss in November",
-   "summary": "The United States economy unexpectedly shed 6,000 jobs in November, missing economists' forecasts of gains. According to the US Labor Department, the unemployment rate ticked down to 4 percent while job cuts across various sectors increased. Chief economist Gbenga Ajilore noted the data serves as a warning sign ahead of the upcoming Federal Reserve monetary policy meeting.",
-   "words": 57,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:54+00:00"
-  },
-  "card": {
-   "id": "d7cc38254f3a",
-   "kind": "summary",
-   "headline": "United States job market shrinks unexpectedly with loss in November",
-   "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-   "summary": "The United States economy unexpectedly shed 6,000 jobs in November, missing economists' forecasts of gains. According to the US Labor Department, the unemployment rate ticked down to 4 percent while job cuts across various sectors increased. Chief economist Gbenga Ajilore noted the data serves as a warning sign ahead of the upcoming Federal Reserve monetary policy meeting.",
-   "description": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12cbdfb9a27-1796393951.jpg?resize=1688%2C1080",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "Business",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-   "published_at": "2026-12-04T15:30:01+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "06fceda4db26": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T17:04:39+00:00"
- },
- "48e49a3c0564": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "analysis",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T19:04:06+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T085055Z_1111561552_RC28YOA7Z4ET_RTRMADP_3_ISRAEL-PALESTINIANS-1796031162.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 1117,
-  "format": "article",
-  "summary": {
-   "headline": "International stabilization force to deploy 500 soldiers to Gaza by February",
-   "summary": "Beginning in February, a United Nations mandated international task force consisting of 500 soldiers from nations including Kosovo and Egypt will deploy to the Gaza Strip, according to US Major-General Jasper Jeffers. Analysts warn the mission faces severe risks of lacking legitimacy and failing to protect civilians amid an ongoing conflict where Israel maintains extensive control.",
-   "words": 56,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:05:56+00:00"
-  },
-  "card": {
-   "id": "48e49a3c0564",
-   "kind": "summary",
-   "headline": "International stabilization force to deploy 500 soldiers to Gaza by February",
-   "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
-   "summary": "Beginning in February, a United Nations mandated international task force consisting of 500 soldiers from nations including Kosovo and Egypt will deploy to the Gaza Strip, according to US Major-General Jasper Jeffers. Analysts warn the mission faces severe risks of lacking legitimacy and failing to protect civilians amid an ongoing conflict where Israel maintains extensive control.",
-   "description": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T085055Z_1111561552_RC28YOA7Z4ET_RTRMADP_3_ISRAEL-PALESTINIANS-1796031162.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "analysis",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
-   "published_at": "2026-12-04T14:06:02+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "521940c51a47": {
-  "first_seen": "2026-12-04T17:04:39+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-04T17:04:39+00:00"
-  },
-  "updated_at": "2026-12-04T19:04:06+00:00",
-  "fetch_status": "video_only",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796391561.jpg?resize=1620%2C1080&amp;quality=80",
-  "video_url": null,
-  "word_count": 14,
-  "format": "video",
-  "card": {
-   "id": "521940c51a47",
-   "kind": "video",
-   "headline": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-   "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-   "summary": null,
-   "description": "Russia summons UK and French ambassadors over an alleged plot to seize Russian territory that both countries call fake.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796391561.jpg?resize=1620%2C1080&amp;quality=80",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
-   "published_at": "2026-12-04T13:40:23+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
  "29be105d629a": {
   "first_seen": "2026-12-04T17:04:39+00:00",
   "triage": {
@@ -13917,7 +13456,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-06T05:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/213e/live/a73c4f80-ef91-11f1-8334-f50350eb67fe.png",
@@ -21689,7 +21228,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-07T03:12:25+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
@@ -25155,7 +24694,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-07T11:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98cf/live/73635570-f219-11f1-805c-8fbfca3a3de6.jpg",
@@ -31799,7 +31338,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-08T03:03:36+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b62a/live/4fb44900-f240-11f1-9dd6-fbf6818d6ef3.jpg",
@@ -37097,7 +36636,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-08T15:03:40+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0eee/live/d42af7f0-f313-11f1-a094-5fdc692f3e33.jpg",
@@ -49808,7 +49347,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-09T17:04:14+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
@@ -65826,7 +65365,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-11T03:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6465/live/a89fae10-f489-11f1-82ed-d7a9ea026b70.jpg",
@@ -74892,7 +74431,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-11T19:03:27+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
@@ -83196,7 +82735,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-12T17:03:45+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/5iywkk/article71808669.ece/alternates/LANDSCAPE_1200/2026-04-16T171611Z_35965304_RC2BQKAEPF2M_RTRMADP_3_CUBA-ANNIVERSARY.JPG",
@@ -94615,7 +94154,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14T01:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
@@ -98205,7 +97744,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14T11:03:30+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/sckdp5/article71813425.ece/alternates/LANDSCAPE_1200/7bbd3c85-7f8e-4709-a616-1e9a8b97c9a3.jpg",
@@ -99840,7 +99379,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14T11:03:47+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
@@ -104253,7 +103792,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14T19:03:41+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
@@ -106126,7 +105665,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-15T01:03:27+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
@@ -107638,7 +107177,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-15T05:00:55+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/8eelm1/article67115367.ece/alternates/LANDSCAPE_1200/Denmark_UN_Climate_Report.JPEG-03056.jpg",
@@ -108172,7 +107711,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-15T05:00:57+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/18zz1p/article71816533.ece/alternates/LANDSCAPE_1200/d92cabf0-7ca9-4528-a772-84fbf058996d.jpg",
@@ -109323,7 +108862,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-15T07:03:41+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6k0ipz/article71811546.ece/alternates/LANDSCAPE_1200/Astronomers-spoGISF653OG.3.jpg.jpg",
@@ -112042,7 +111581,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-15T13:04:05+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2350/live/0666f9b0-f875-11f1-a177-cdd300155b36.jpg",
@@ -118266,7 +117805,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T02:16:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/85e85b/article70621082.ece/alternates/LANDSCAPE_1200/DSC_3423.JPG",
@@ -118507,7 +118046,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T02:16:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
@@ -118651,7 +118190,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T02:16:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/84lxxy/article71820764.ece/alternates/LANDSCAPE_1200/Tunicate_off_Atauro_island.jpg",
@@ -119250,7 +118789,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T05:03:46+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/y7m6yw/article71820901.ece/alternates/LANDSCAPE_1200/2025-02-13T115710Z_688319326_RC2PHAA18SVW_RTRMADP_3_INDIA-SPACE.jpg",
@@ -120282,7 +119821,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T07:03:38+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac99/live/a44fd170-e2ad-11f1-a094-5fdc692f3e33.jpg",
@@ -122784,7 +122323,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T13:03:58+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/f3rwb7/article71821709.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000144B.jpg",
@@ -123170,7 +122709,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T13:30:13+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4c/live/99976670-f942-11f1-a177-cdd300155b36.jpg",
@@ -125584,7 +125123,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T17:03:46+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
@@ -129183,7 +128722,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T02:21:27+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f4/live/d956aca0-f91d-11f1-82c0-4df17a7fd7e0.jpg",
@@ -129516,7 +129055,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T03:03:38+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca81/live/4659b100-ed91-11f1-99a1-253766e7ad8b.jpg",
@@ -129684,7 +129223,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T03:03:38+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/lexi8x/article71824260.ece/alternates/LANDSCAPE_1200/iStock-2273647770.jpg",
@@ -130028,7 +129567,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T05:03:35+00:00"
   },
-  "updated_at": "2026-12-19T05:03:39+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
@@ -130059,7 +129598,7 @@
    "type": "explainer",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-   "published_at": "2026-12-19T01:19:29+00:00",
+   "published_at": "2026-12-19T07:06:28+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -131286,7 +130825,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T07:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
@@ -132130,7 +131669,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T09:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/international/k5j4kk/article71826340.ece/alternates/LANDSCAPE_1200/AIdatacentre.jpg",
@@ -132463,7 +132002,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T09:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg",
@@ -134236,7 +133775,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T10:56:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
@@ -135277,7 +134816,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T13:03:38+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7882/live/15c92730-fa09-11f1-b462-6bbda1ac84cb.jpg",
@@ -137056,7 +136595,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T15:04:11+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ielq4z/article71827568.ece/alternates/LANDSCAPE_1200/11908_6_12_2026_18_9_12_2_DSC_9672.JPG",
@@ -137102,7 +136641,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T15:04:11+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -139093,7 +138632,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T19:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
@@ -139372,7 +138911,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T19:03:47+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&amp;strip=all&amp;crop=0,14.979948757937,100,70.040102484126",
@@ -140894,7 +140433,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T23:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.737892056687%2C100%2C78.524215886627&amp;w=1200",
@@ -142103,7 +141642,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T03:03:57+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sport/6u2qty/article71828490.ece/alternates/LANDSCAPE_1200/IPL-epaper.jpg",
@@ -142160,7 +141699,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T03:03:57+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -142206,7 +141745,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T03:03:57+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/rm9en3/article71829677.ece/alternates/LANDSCAPE_1200/Biotechnology_systems_biology_artificial_cells_5940428301.jpg",
@@ -142252,7 +141791,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T03:03:58+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/j9x6sg/article71829666.ece/alternates/LANDSCAPE_1200/Kaliningrad_Baltic_Sea_Russia.JPG",
@@ -142686,7 +142225,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T05:03:28+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/lczzgo/article71825519.ece/alternates/LANDSCAPE_1200/banner.jpg",
@@ -143079,7 +142618,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T07:03:30+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/aekrdt/article71830117.ece/alternates/LANDSCAPE_1200/_NGP9434.jpg",
@@ -143377,7 +142916,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T07:03:30+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gnccw1/article71830016.ece/alternates/LANDSCAPE_1200/9865_3_12_2026_14_39_51_1_DSC_5409.JPG",
@@ -143515,7 +143054,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T07:03:30+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/jpkl2f/article71830159.ece/alternates/LANDSCAPE_1200/Europe_TikTok_49372.jpg",
@@ -143859,7 +143398,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T07:03:33+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d387/live/72435fa0-faa2-11f1-adf2-2fe89d6085c8.jpg",
@@ -144179,7 +143718,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T07:03:33+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/1lt2vd/article71829934.ece/alternates/LANDSCAPE_1200/fifa%20logo.jpg",
@@ -144530,7 +144069,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T08:10:45+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gigiif/article71830160.ece/alternates/LANDSCAPE_1200/AP04_14_2025_000515A.jpg",
@@ -144633,7 +144172,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T08:10:45+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6gfyfx/article71830194.ece/alternates/LANDSCAPE_1200/Lebanon_Peacekeeping_Force_91663.jpg",
@@ -144679,7 +144218,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T08:10:45+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/business/Economy/1p7emt/article71830213.ece/alternates/LANDSCAPE_1200/Dredging.jpg",
@@ -144955,7 +144494,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T08:10:48+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97db/live/0fd216a0-fa6a-11f1-83aa-1be806eb3ef7.jpg",
@@ -145698,7 +145237,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T09:03:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/d3pieu/article71830390.ece/alternates/LANDSCAPE_1200/Europe_TikTok_49372.jpg",
@@ -145744,7 +145283,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T09:03:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/anwhzl/article71830369.ece/alternates/LANDSCAPE_1200/2026-12-15T143338Z_879093210_RC2C8PAWEZZA_RTRMADP_3_INDIA-TRADE-DEAL.JPG",
@@ -145790,7 +145329,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T09:03:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
@@ -146031,7 +145570,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T11:03:47+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/dxnhic/article71830728.ece/alternates/LANDSCAPE_1200/iStock-2280523985.jpg",
@@ -146761,7 +146300,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T11:04:06+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/wqijiu/article71830684.ece/alternates/LANDSCAPE_1200/AIdatacentre.jpg",
@@ -146807,7 +146346,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T11:04:06+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3mdz9x/article71830528.ece/alternates/LANDSCAPE_1200/iStock-1257151350.jpg",
@@ -147170,7 +146709,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T13:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6ix5fq/article71831304.ece/alternates/LANDSCAPE_1200/India-has-all-G1NGUF64C.2.jpg.jpg",
@@ -147431,7 +146970,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T13:03:34+00:00"
   },
-  "updated_at": "2026-12-18T13:04:50+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6sgj7/article71830986.ece/alternates/LANDSCAPE_1200/Activists-demanGU7GGDBR2.3.jpg.jpg",
@@ -147450,7 +146989,7 @@
    "id": "46434cfa31bb",
    "kind": "summary",
    "headline": "Telangana BJP urges Chief Minister Revanth Reddy to challenge Almatti dam height increase",
-   "title": "Move SC against proposal forAlmatti dam height increase: BJP Telangana suggests CM Revanth",
+   "title": "Move SC against proposal for Almatti dam height increase: BJP Telangana suggests CM Revanth",
    "summary": "Bharatiya Janata Party Telangana president N. Ramchander Rao urged Chief Minister A. Revanth Reddy on December 18, 2026, to petition the Supreme Court against Karnataka's plan to raise the Almatti dam height. Rao warned that the proposed storage increase threatens Telangana's Krishna water allocation and adversely impacts drought-prone regions. He additionally accused the state government of failing to adequately protect local water and investment interests.",
    "description": "Ramchander Rao expresses concern over Karnataka Assembly’s resolution taken on December 10 to install skin plates on 26 radial crest gates of Almatti dam, raising its water storage level from 519.6 metres to 524.256 metres",
    "long": false,
@@ -147462,7 +147001,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/telangana/move-sc-against-proposal-foralmatti-dam-height-increase-bjp-telangana-suggests-cm-revanth/article71830747.ece",
-   "published_at": "2026-12-18T11:43:11+00:00",
+   "published_at": "2026-12-19T07:09:30+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -147567,7 +147106,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T13:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6ykapf/article71830940.ece/alternates/LANDSCAPE_1200/PTI08_09_2026_000268A.jpg",
@@ -147738,7 +147277,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T13:03:43+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
@@ -148264,7 +147803,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T13:03:43+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/mt17n4/article71831237.ece/alternates/LANDSCAPE_1200/TH18-INSTA-NESSGLGGURD3S.3.jpg.jpg",
@@ -148332,7 +147871,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T13:03:46+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -148959,7 +148498,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T14:59:16+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3qn94w/article71831514.ece/alternates/LANDSCAPE_1200/collage.png",
@@ -149051,7 +148590,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T14:59:16+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/ghcmzc/article71831997.ece/alternates/LANDSCAPE_1200/iStock-1297484042.jpg",
@@ -149097,7 +148636,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T14:59:16+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/e97kuw/article71831732.ece/alternates/LANDSCAPE_1200/TH13-Varghese-IGV6GU6V98.3.jpg.jpg",
@@ -149154,7 +148693,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T14:59:16+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/business/fwrzje/article71831346.ece/alternates/LANDSCAPE_1200/BALCO.jpg",
@@ -149200,7 +148739,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T14:59:16+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/yyf8mx/article71831391.ece/alternates/LANDSCAPE_1200/20261218405L.jpg",
@@ -149534,7 +149073,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T14:59:16+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -149613,7 +149152,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T14:59:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/b8jq2a/article71831440.ece/alternates/LANDSCAPE_1200/10507_18_12_2026_18_9_47_1_VIS_0432.JPG",
@@ -149855,7 +149394,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T17:04:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/uii9wq/article71832487.ece/alternates/LANDSCAPE_1200/Djibouti_Tanker_Sinking_54642.jpg",
@@ -149901,7 +149440,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T17:04:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gu4bke/article71832345.ece/alternates/LANDSCAPE_1200/2026-12-14T145332Z_1215842497_RC2Q7PALMHKY_RTRMADP_3_ISRAEL-POLITICS.JPG",
@@ -149947,7 +149486,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T17:04:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/aveq5f/article71832236.ece/alternates/LANDSCAPE_1200/China_Lancang-Mekong_Cooperation_37133.jpg",
@@ -149993,7 +149532,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T17:04:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/kb50ul/article71832150.ece/alternates/LANDSCAPE_1200/2025-10-27T110748Z_922922498_RC22BHA5JYCR_RTRMADP_3_USA-TRUMP-THIRD-TERM.JPG",
@@ -150039,7 +149578,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T17:04:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/2b3od0/article71832082.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_744_.jpg",
@@ -150096,7 +149635,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T17:04:32+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/business/8fxn5j/article71832164.ece/alternates/LANDSCAPE_1200/Teradyne.jpg",
@@ -151286,7 +150825,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:21+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/hh21v7/article71832677.ece/alternates/LANDSCAPE_1200/juan.jpg",
@@ -151332,7 +150871,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:21+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/idsrxj/article71832613.ece/alternates/LANDSCAPE_1200/20261218535L.jpg",
@@ -151378,7 +150917,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:26+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/qzrwxk/article71832610.ece/alternates/LANDSCAPE_1200/2026-11-16T140103Z_2047257467_RC20POAHUTN5_RTRMADP_3_ISRAEL-POLITICS.JPG",
@@ -151424,7 +150963,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:26+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/55e7qw/article71832548.ece/alternates/LANDSCAPE_1200/2026-12-14T072635Z_616895557_RC2J7PA1ZZWS_RTRMADP_3_EU-FOREIGN.JPG",
@@ -151470,7 +151009,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:26+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/rdamrd/article71832619.ece/alternates/LANDSCAPE_1200/2026-12-18T162030Z_469277933_RC2ONFA8QS27_RTRMADP_3_AUTOS-EU-BRITAIN-TRADE.JPG",
@@ -151516,7 +151055,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:26+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/dgd3yz/article71832493.ece/alternates/LANDSCAPE_1200/2103.i105.032_isometric_investment_horizontal_illustration.jpg",
@@ -151562,7 +151101,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:26+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/q8r8qw/article71832271.ece/alternates/LANDSCAPE_1200/Oil%20Minister%20_%20Civil%20Aviation%20Minister.jpeg",
@@ -151630,7 +151169,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T20:30:26+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
@@ -152297,7 +151836,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T21:03:50+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/w2xchb/article71832803.ece/alternates/LANDSCAPE_1200/Japan_Earthquake_448_1.jpg",
@@ -152663,7 +152202,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T23:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/u7r9h3/article71832967.ece/alternates/LANDSCAPE_1200/Trump_78612.jpg",
@@ -152709,7 +152248,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T23:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/yhd3i9/article71832964.ece/alternates/LANDSCAPE_1200/AFP__20261218__E2XT4WE__v1__HighRes__FilesUsJusticeCourtHealthMangione.jpg",
@@ -152755,7 +152294,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T23:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/4kv12r/article71832958.ece/alternates/LANDSCAPE_1200/Turning_Point_15942.jpg",
@@ -152801,7 +152340,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T23:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
@@ -152847,7 +152386,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T23:03:34+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
@@ -153229,7 +152768,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-18T23:03:36+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -153343,7 +152882,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
@@ -153400,7 +152939,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
@@ -153438,7 +152977,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
@@ -153484,7 +153023,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg",
@@ -153530,7 +153069,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
@@ -153576,7 +153115,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-00.17.14-1797639523.png?resize=1200%2C675",
@@ -153671,7 +153210,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/xxfis4/article71832762.ece/alternates/LANDSCAPE_1200/Fressinet_1.jpg",
@@ -153774,7 +153313,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:15:30+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/scw797/article70705887.ece/alternates/LANDSCAPE_1200/2026-03-04T201557Z_1941821930_RC20XJASPAZ7_RTRMADP_3_IRAN-CRISIS-OIL-PRICES.JPG",
@@ -153866,7 +153405,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:15:30+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261218__E2YQ4HW__v1__HighRes__PeruMudslideAftermath-1797638614.jpg?resize=1920%2C1440",
@@ -153912,7 +153451,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:15:30+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797641457.jpg?resize=1621%2C1080&amp;quality=80",
@@ -154005,7 +153544,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T03:03:27+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/dt8xch/article71832586.ece/alternates/LANDSCAPE_1200/AFP_D8NT663.jpg",
@@ -154196,7 +153735,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/o62wsd/article71834025.ece/alternates/LANDSCAPE_1200/GwfMSkCWUAAn21P.jpeg",
@@ -154242,7 +153781,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T05:03:39+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/zhtmnn/article71833988.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg",
@@ -154261,7 +153800,7 @@
    "id": "2fc3d8ffc69f",
    "kind": "summary",
    "headline": "Trump administration advances nearly $7 billion in arms sales to Israel",
-   "title": "Trump administration moved to send $7 billion in arms to Israel: report",
+   "title": "U.S. approves $6 billion in arms sales to Israel",
    "summary": "The United States State Department formally notified Congress of plans to transfer nearly seven billion dollars in offensive weapons to Israel, despite opposition from senior congressional Democrats. Senator Jeanne Shaheen criticized the move as premature and demanded a reversal. Meanwhile, President Donald Trump is scheduled to meet Israel's new prime minister, Gadi Eisenkot, in Florida.",
    "description": "President Donald Trump is expected to meet Israel's new prime ‌minister, Gadi Eisenkot, in ​Florida this coming week",
    "long": false,
@@ -154273,7 +153812,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece",
-   "published_at": "2026-12-19T03:37:41+00:00",
+   "published_at": "2026-12-19T06:10:07+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -154288,7 +153827,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
@@ -154334,7 +153873,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
@@ -154380,7 +153919,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
@@ -154426,7 +153965,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-Large-1797653082.jpeg?resize=1200%2C630",
@@ -154464,7 +154003,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25e70cb082-1797646092.jpg?resize=1920%2C1440",
@@ -154521,7 +154060,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-03.02.37-1797649448.png?resize=1200%2C675",
@@ -154559,7 +154098,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T05:03:31+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T075438Z_1005581734_RC27APABDU5F_RTRMADP_3_PHILIPPINES-POLITICS-1797644401.jpg?resize=1920%2C1440",
@@ -154616,7 +154155,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:41+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/9yoqtx/article71834332.ece/alternates/LANDSCAPE_1200/iStock-1266314973.jpg",
@@ -154647,7 +154186,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
-   "published_at": "2026-12-19T06:50:09+00:00",
+   "published_at": "2026-12-19T07:42:22+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -154673,7 +154212,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:41+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/o13s76/article71834329.ece/alternates/LANDSCAPE_1200/MH-JARANGE-LD-CGD1GN4015.3.jpg.jpg",
@@ -154704,7 +154243,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/maharashtra/jarange-launches-indefinite-hunger-strike-in-beed-over-maratha-quota-demands/article71834294.ece",
-   "published_at": "2026-12-19T06:48:47+00:00",
+   "published_at": "2026-12-19T07:32:38+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -154741,7 +154280,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:41+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/9eoq3q/article71834310.ece/alternates/LANDSCAPE_1200/PTI12_19_2026_000066B.jpg",
@@ -154772,7 +154311,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece",
-   "published_at": "2026-12-19T06:39:15+00:00",
+   "published_at": "2026-12-19T07:19:03+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -154921,7 +154460,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:41+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ls0w0g/article71834218.ece/alternates/LANDSCAPE_1200/TH16-Vikas-UPDAGUTGUN9J7.2.jpg.jpg",
@@ -154952,7 +154491,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/one-of-two-shooters-involved-in-punjab-congress-leaders-murder-held-in-ghaziabad-mohali-police/article71834211.ece",
-   "published_at": "2026-12-19T05:59:09+00:00",
+   "published_at": "2026-12-19T07:23:15+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -154989,7 +154528,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:41+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/dynwbj/article71834199.ece/alternates/LANDSCAPE_1200/2026-08-24T020008Z_1123646610_RC2A2NA9IYJM_RTRMADP_3_INDIA-FOOD-OFFICER.JPG",
@@ -155020,7 +154559,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/cities/mumbai/over-40-mumbai-eateries-lose-licences-as-maharashtra-fda-intensifies-crackdown/article71834110.ece",
-   "published_at": "2026-12-19T05:47:43+00:00",
+   "published_at": "2026-12-19T07:19:18+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -155046,7 +154585,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/lsoiui/article71832696.ece/alternates/LANDSCAPE_1200/PTI12_06_2026_000167B.jpg",
@@ -155077,7 +154616,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece",
-   "published_at": "2026-12-19T05:27:25+00:00",
+   "published_at": "2026-12-19T07:20:15+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -155138,7 +154677,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/9m0vhn/article71834169.ece/alternates/LANDSCAPE_1200/Ecuador_Extreme_Weather_58_29.jpg",
@@ -155184,7 +154723,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/cd6ghu/article71834127.ece/alternates/LANDSCAPE_1200/AP12_19_2026_000001A.jpg",
@@ -155230,7 +154769,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ozi3qm/article71834133.ece/alternates/LANDSCAPE_1200/2026-12-09T005125Z_350328553_RC2T3PA9XMV8_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-ATTACK.JPG",
@@ -155276,7 +154815,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_5218-1797595155.jpg?resize=1200%2C630",
@@ -155333,7 +154872,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b211fdbae8a-1797332955.jpg?resize=1920%2C1440",
@@ -155390,7 +154929,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ace5a0bad1a6-1791908363.jpg?resize=1920%2C1440",
@@ -155436,7 +154975,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-05.17.01-1797657502.png?resize=1200%2C675",
@@ -155474,7 +155013,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349833918471-1797651267.jpg?resize=1920%2C1440",
@@ -155520,7 +155059,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T07:03:44+00:00"
   },
-  "updated_at": "2026-12-19T07:03:58+00:00",
+  "updated_at": "2026-12-19T07:51:08+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b25fba924134-1797651369.jpg?resize=1920%2C1440",
@@ -155553,6 +155092,378 @@
    "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
    "published_at": "2026-12-19T04:54:24+00:00",
    "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "c82da4b6c0a4": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:08+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/n2hhvq/article71834176.ece/alternates/LANDSCAPE_1200/Aadhaar.jpeg",
+  "video_url": null,
+  "word_count": 266,
+  "format": "article",
+  "summary": {
+   "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals",
+   "summary": "The Unique Identification Authority of India deactivated over 3 crore Aadhaar numbers belonging to deceased persons to prevent identity fraud and welfare misuse. Announced on December 18, 2026, the statutory body compiled data from multiple agencies, including the Registrar General of India and state governments. Officials noted that family members can also report deaths online through the myAadhaar portal using death certificates.",
+   "words": 62,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:07+00:00"
+  },
+  "card": {
+   "id": "c82da4b6c0a4",
+   "kind": "summary",
+   "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals",
+   "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+   "summary": "The Unique Identification Authority of India deactivated over 3 crore Aadhaar numbers belonging to deceased persons to prevent identity fraud and welfare misuse. Announced on December 18, 2026, the statutory body compiled data from multiple agencies, including the Registrar General of India and state governments. Officials noted that family members can also report deaths online through the myAadhaar portal using death certificates.",
+   "description": "The deactivated Aadhaar numbers will never be assigned to any other individual to prevent potential identity fraud and unauthorised use of Aadhaar credentials to access welfare benefits and other services",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/n2hhvq/article71834176.ece/alternates/LANDSCAPE_1200/Aadhaar.jpeg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece",
+   "published_at": "2026-12-19T07:45:08+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "72be3c98344c": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "explainer",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:08+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/a3ukwz/article71834344.ece/alternates/LANDSCAPE_1200/PTI12_13_2026_000195B.jpg",
+  "video_url": null,
+  "word_count": 411,
+  "format": "article",
+  "summary": {
+   "headline": "Calcutta High Court judge objects to Abhishek Banerjee remarks on judiciary",
+   "summary": "Calcutta High Court Justice Krishna Rao criticized Diamond Harbour MP Abhishek Banerjee on November 13, 2026, following allegations of political bias. Mr. Banerjee previously claimed his party lost the West Bengal Assembly elections to the Supreme Court of India rather than the Bharatiya Janata Party due to voter deletions. The remarks followed a November 7 altercation outside his residence involving supporters and police during his birthday celebrations.",
+   "words": 67,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:07+00:00"
+  },
+  "card": {
+   "id": "72be3c98344c",
+   "kind": "summary",
+   "headline": "Calcutta High Court judge objects to Abhishek Banerjee remarks on judiciary",
+   "title": "Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
+   "summary": "Calcutta High Court Justice Krishna Rao criticized Diamond Harbour MP Abhishek Banerjee on November 13, 2026, following allegations of political bias. Mr. Banerjee previously claimed his party lost the West Bengal Assembly elections to the Supreme Court of India rather than the Bharatiya Janata Party due to voter deletions. The remarks followed a November 7 altercation outside his residence involving supporters and police during his birthday celebrations.",
+   "description": "Fair and reasonable criticism of a court is permitted under Article 19(1)(a) of the Constitution of India, which guarantees the fundamental right to freedom of speech and expression. However, freedom of speech is not absolute; Article 19(2) allows the state to impose reasonable restrictions on this right in relation to contempt of court",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/a3ukwz/article71834344.ece/alternates/LANDSCAPE_1200/PTI12_13_2026_000195B.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "explainer",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/west-bengal/why-has-abhishek-banerjees-remark-upset-the-judiciary-explained/article71834290.ece",
+   "published_at": "2026-12-19T07:38:42+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "efbb0bbb2163": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "analysis",
+   "significance": 2,
+   "category": "Science",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:03+00:00"
+ },
+ "9dceb61076ff": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:08+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/cit4m2/article71834398.ece/alternates/LANDSCAPE_1200/PTI11_28_2026_000058B.jpg",
+  "video_url": null,
+  "word_count": 421,
+  "format": "article",
+  "summary": {
+   "headline": "Opposition leaders urge Prime Minister Modi to debate tribal unrest and SIR",
+   "summary": "Opposition leaders Mallikarjun Kharge and Rahul Gandhi wrote to Prime Minister Narendra Modi on December 19, 2026, demanding parliamentary debates on Adivasi rights and voter disenfranchisement. The lawmakers highlighted the upcoming Winter Session starting December 21, 2026, and running through December 30, 2026. They emphasized the urgency of discussing tribal unrest as the nation marks anniversaries for the Forest Rights Act and PESA.",
+   "words": 63,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:07+00:00"
+  },
+  "card": {
+   "id": "9dceb61076ff",
+   "kind": "summary",
+   "headline": "Opposition leaders urge Prime Minister Modi to debate tribal unrest and SIR",
+   "title": "Kharge, Rahul write to Modi, seek debate in Parliament on tribal unrest, SIR",
+   "summary": "Opposition leaders Mallikarjun Kharge and Rahul Gandhi wrote to Prime Minister Narendra Modi on December 19, 2026, demanding parliamentary debates on Adivasi rights and voter disenfranchisement. The lawmakers highlighted the upcoming Winter Session starting December 21, 2026, and running through December 30, 2026. They emphasized the urgency of discussing tribal unrest as the nation marks anniversaries for the Forest Rights Act and PESA.",
+   "description": "The Winter Session of Parliament will start on December 21 and is expected to end on December 30",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/cit4m2/article71834398.ece/alternates/LANDSCAPE_1200/PTI11_28_2026_000058B.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/kharge-rahul-write-to-modi-seek-debate-in-parliament-on-tribal-unrest-sir/article71834378.ece",
+   "published_at": "2026-12-19T07:24:59+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "4f0d5ea26563": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:03+00:00"
+ },
+ "715426aba773": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "explainer",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:03+00:00"
+ },
+ "1ccd56a4f002": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:03+00:00"
+ },
+ "0f11e60bcfd8": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:03+00:00"
+ },
+ "142f119e5951": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:08+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/pe0bx6/article71834373.ece/alternates/LANDSCAPE_1200/Why-emboldened-GCGF3OAUI.3.jpg.jpg",
+  "video_url": null,
+  "word_count": 217,
+  "format": "article",
+  "summary": {
+   "headline": "Trump plans upcoming meeting with North Korean leader Kim Jong Un",
+   "summary": "United States President Donald Trump announced on December 18, 2026, that he expects to convene with North Korean leader Kim Jong Un next year. Speaking alongside South Korean President Lee Jae Myung in Florida, Mr. Trump reaffirmed his desire for dialogue while discussing potential U.S. military reductions. South Korean national security adviser Wi Sung-lac confirmed both nations will maintain coordination regarding the prospective summit.",
+   "words": 64,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:07+00:00"
+  },
+  "card": {
+   "id": "142f119e5951",
+   "kind": "summary",
+   "headline": "Trump plans upcoming meeting with North Korean leader Kim Jong Un",
+   "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
+   "summary": "United States President Donald Trump announced on December 18, 2026, that he expects to convene with North Korean leader Kim Jong Un next year. Speaking alongside South Korean President Lee Jae Myung in Florida, Mr. Trump reaffirmed his desire for dialogue while discussing potential U.S. military reductions. South Korean national security adviser Wi Sung-lac confirmed both nations will maintain coordination regarding the prospective summit.",
+   "description": "",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/pe0bx6/article71834373.ece/alternates/LANDSCAPE_1200/Why-emboldened-GCGF3OAUI.3.jpg.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
+   "published_at": "2026-12-19T07:25:58+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "05bd4dacf125": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "sport_result",
+   "significance": 2,
+   "category": "Sports",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:03+00:00"
+ },
+ "4c38941c4aab": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:08+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b262985a2-1797663109.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 345,
+  "format": "article",
+  "summary": {
+   "headline": "United Nations Security Council extends peacekeeping mission in DR Congo",
+   "summary": "The United Nations Security Council unanimously adopted Resolution 2845 on December 18, 2026, extending the peacekeeping mission in the Democratic Republic of the Congo until December 20, 2027. Drafted by France, the mandate provides 11,500 soldiers amid ongoing eastern conflict involving the M23 armed group. The Democratic Republic of the Congo demands Rwandan withdrawal, while Kigali conditions its exit on disarming the Democratic Forces for the Liberation of Rwanda.",
+   "words": 69,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:07+00:00"
+  },
+  "card": {
+   "id": "4c38941c4aab",
+   "kind": "summary",
+   "headline": "United Nations Security Council extends peacekeeping mission in DR Congo",
+   "title": "UN extends peacekeeping mission in DR Congo for a year",
+   "summary": "The United Nations Security Council unanimously adopted Resolution 2845 on December 18, 2026, extending the peacekeeping mission in the Democratic Republic of the Congo until December 20, 2027. Drafted by France, the mandate provides 11,500 soldiers amid ongoing eastern conflict involving the M23 armed group. The Democratic Republic of the Congo demands Rwandan withdrawal, while Kigali conditions its exit on disarming the Democratic Forces for the Liberation of Rwanda.",
+   "description": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b262985a2-1797663109.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+   "published_at": "2026-12-19T07:17:08+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "e35a159bc6ad": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:08+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797664486.jpg?resize=1440%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 54,
+  "format": "video",
+  "card": {
+   "id": "e35a159bc6ad",
+   "kind": "video",
+   "headline": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+   "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+   "summary": null,
+   "description": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797664486.jpg?resize=1440%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
+   "published_at": "2026-12-19T07:16:03+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "5d14ec8f8655": {
+  "first_seen": "2026-12-19T07:51:03+00:00",
+  "triage": {
+   "type": "feature",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-19T07:51:03+00:00"
+  },
+  "updated_at": "2026-12-19T07:51:08+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797664044.jpg?resize=1920%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 54,
+  "format": "video",
+  "card": {
+   "id": "5d14ec8f8655",
+   "kind": "video",
+   "headline": "‘I just want my son’: Families of Indian miners reject compensation offer",
+   "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
+   "summary": null,
+   "description": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797664044.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "feature",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
+   "published_at": "2026-12-19T07:07:34+00:00",
+   "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1
   }
