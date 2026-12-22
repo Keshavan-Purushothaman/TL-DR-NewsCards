@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T19:04:17+00:00",
+ "generated_at": "2026-12-22T21:03:47+00:00",
  "window_hours": 72,
- "count": 569,
+ "count": 574,
  "kinds": {
-  "summary": 495,
-  "video": 67,
+  "summary": 498,
+  "video": 69,
   "preview": 7
  },
  "articles": [
@@ -28,8 +28,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.8,
-   "importance": 6.699
+   "age_hours": 12.8,
+   "importance": 6.644
   },
   {
    "id": "0d95c4f31b47",
@@ -51,8 +51,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.6,
-   "importance": 6.565
+   "age_hours": 17.6,
+   "importance": 6.51
   },
   {
    "id": "6983d6f76398",
@@ -74,8 +74,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 18.7,
-   "importance": 6.48
+   "age_hours": 20.7,
+   "importance": 6.424
   },
   {
    "id": "d12c1f59df9e",
@@ -97,8 +97,123 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 34.4,
-   "importance": 6.043
+   "age_hours": 36.4,
+   "importance": 5.988
+  },
+  {
+   "id": "3cbfccdf8f4b",
+   "kind": "video",
+   "headline": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+   "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+   "summary": null,
+   "description": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797971203.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+   "published_at": "2026-12-22T20:27:52+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 0.6,
+   "importance": 5.983
+  },
+  {
+   "id": "6bfa57e33edd",
+   "kind": "summary",
+   "headline": "Bombay High Court invalidates law connecting pharmacology certificate to allopathy",
+   "title": "Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths",
+   "summary": "The Bombay High Court ruled on December 21, 2026, that Maharashtra lacked the constitutional competence under Entry 66 of List I to enact the 2014 law allowing homoeopathic practitioners with a certificate in pharmacology to practise allopathy. Justices Riyaz Chagla and Farhan Dubash directed the state medical council to halt applications and clarify that the certificate grants no such authority.",
+   "description": "Bench orders the State and the Maharashtra Medical Council to cease implementation of the Certificate Course in Modern Pharmacology registration scheme, to record that the CCMP gives no authority to practise allopathy",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/8gsr5a/article71846490.ece/alternates/LANDSCAPE_1200/TH07-Chinmay-CoGIRGKORTE.3.jpg.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
+   "published_at": "2026-12-22T20:18:35+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 0.8,
+   "importance": 5.979
+  },
+  {
+   "id": "b3eaa5137016",
+   "kind": "video",
+   "headline": "What we know about Ukraine's new ballistic missile",
+   "title": "What we know about Ukraine's new ballistic missile",
+   "summary": null,
+   "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "explainer",
+   "significance": 4,
+   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-22T20:04:03+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.0,
+   "importance": 5.972
+  },
+  {
+   "id": "a9e668024395",
+   "kind": "summary",
+   "headline": "Karnataka legislature passes resolution rejecting delimitation linked Constitution amendment",
+   "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+   "summary": "Lawmakers in Karnataka passed a resolution on December 22, 2026, rejecting the 132nd Constitution Amendment Bill over concerns that linking women reservations to delimitation penalises southern states. Opposition Bharatiya Janata Party members strongly protested the move, arguing the legislature lacks authority to reject enacted federal laws. Chief Minister D.K. Shivakumar defended the action, citing injustice to states with successful population control.",
+   "description": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment Bill, 2026",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/emgwnz/article71844738.ece/alternates/LANDSCAPE_1200/Taken---AssemblG2DGVD51T.3.jpg.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+   "published_at": "2026-12-22T19:45:43+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.3,
+   "importance": 5.964
+  },
+  {
+   "id": "c6ac9a8bd2d1",
+   "kind": "summary",
+   "headline": "Sudan conflict spreads toward Ethiopian border amid humanitarian crisis",
+   "title": "Can the war in Sudan widen into a regional conflict?",
+   "summary": "Intense drone warfare between the Sudanese army and the paramilitary Rapid Support Forces has caused widespread displacement and fatalities. According to United Nations officials, the ongoing conflict has escalated into the world's largest humanitarian crisis and is now expanding into areas bordering Ethiopia, creating bilateral diplomatic tensions.",
+   "description": "Fighting spreads across the country causing more deaths and displacement.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ac97d1b68-1797966205.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "analysis",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+   "published_at": "2026-12-22T19:40:30+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.4,
+   "importance": 5.961
   },
   {
    "id": "19c65adf918c",
@@ -120,8 +235,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.4,
-   "importance": 5.988
+   "age_hours": 2.4,
+   "importance": 5.933
   },
   {
    "id": "fbb9a57d7b1c",
@@ -143,8 +258,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.6,
-   "importance": 5.984
+   "age_hours": 2.6,
+   "importance": 5.929
   },
   {
    "id": "cd5b47575ea7",
@@ -166,8 +281,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.2,
-   "importance": 5.966
+   "age_hours": 3.2,
+   "importance": 5.911
   },
   {
    "id": "e2d6921ad867",
@@ -189,8 +304,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.4,
-   "importance": 5.961
+   "age_hours": 3.4,
+   "importance": 5.906
   },
   {
    "id": "0eebce158e05",
@@ -212,8 +327,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.5,
-   "importance": 5.958
+   "age_hours": 3.5,
+   "importance": 5.903
   },
   {
    "id": "f8b1cfab9d8f",
@@ -235,31 +350,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.5,
-   "importance": 5.958
-  },
-  {
-   "id": "6bfa57e33edd",
-   "kind": "summary",
-   "headline": "Bombay High Court invalidates law connecting pharmacology certificate to allopathy",
-   "title": "Bombay High Court sets aside Maharashtra law linking pharmacology certificate to the practice of allopathy",
-   "summary": "The Bombay High Court ruled on December 21, 2026, that Maharashtra lacked the constitutional competence under Entry 66 of List I to enact the 2014 law allowing homoeopathic practitioners with a certificate in pharmacology to practise allopathy. Justices Riyaz Chagla and Farhan Dubash directed the state medical council to halt applications and clarify that the certificate grants no such authority.",
-   "description": "Bench orders the State and the Maharashtra Medical Council to cease implementation of the Certificate Course in Modern Pharmacology registration scheme, to record that the CCMP gives no authority to practise allopathy",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/8gsr5a/article71846490.ece/alternates/LANDSCAPE_1200/TH07-Chinmay-CoGIRGKORTE.3.jpg.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
-   "published_at": "2026-12-22T17:09:09+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 1.9,
-   "importance": 5.947
+   "age_hours": 3.5,
+   "importance": 5.902
   },
   {
    "id": "bdc82e23592f",
@@ -281,8 +373,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.0,
-   "importance": 5.946
+   "age_hours": 3.9,
+   "importance": 5.89
   },
   {
    "id": "696ae221c945",
@@ -304,8 +396,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.1,
-   "importance": 5.942
+   "age_hours": 4.1,
+   "importance": 5.887
   },
   {
    "id": "094ff4458da9",
@@ -327,8 +419,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.2,
-   "importance": 5.94
+   "age_hours": 4.2,
+   "importance": 5.884
   },
   {
    "id": "768a0bf3ef93",
@@ -350,8 +442,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.2,
-   "importance": 5.938
+   "age_hours": 4.2,
+   "importance": 5.882
   },
   {
    "id": "c964bb2def30",
@@ -373,8 +465,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.5,
-   "importance": 5.931
+   "age_hours": 4.5,
+   "importance": 5.876
   },
   {
    "id": "0359239fe95a",
@@ -396,8 +488,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.8,
-   "importance": 5.923
+   "age_hours": 4.8,
+   "importance": 5.868
   },
   {
    "id": "4a6442881d4c",
@@ -419,8 +511,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.2,
-   "importance": 5.912
+   "age_hours": 5.1,
+   "importance": 5.857
   },
   {
    "id": "47895c4b1a8e",
@@ -442,8 +534,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.2,
-   "importance": 5.91
+   "age_hours": 5.2,
+   "importance": 5.855
   },
   {
    "id": "4dcbbe1014b0",
@@ -465,8 +557,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.4,
-   "importance": 5.907
+   "age_hours": 5.4,
+   "importance": 5.851
   },
   {
    "id": "acb3a3cfc35b",
@@ -488,8 +580,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.6,
-   "importance": 5.901
+   "age_hours": 5.6,
+   "importance": 5.846
   },
   {
    "id": "b2c6af96c787",
@@ -511,8 +603,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.8,
-   "importance": 5.895
+   "age_hours": 5.8,
+   "importance": 5.84
   },
   {
    "id": "3f6dca54b908",
@@ -534,8 +626,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.0,
-   "importance": 5.89
+   "age_hours": 6.0,
+   "importance": 5.834
   },
   {
    "id": "94ac4f93b603",
@@ -557,8 +649,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.4,
-   "importance": 5.877
+   "age_hours": 6.4,
+   "importance": 5.822
   },
   {
    "id": "b6036830fc8a",
@@ -580,8 +672,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.9,
-   "importance": 5.863
+   "age_hours": 6.9,
+   "importance": 5.807
   },
   {
    "id": "e8352a44f61b",
@@ -603,8 +695,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 5.5,
-   "importance": 5.848
+   "age_hours": 7.5,
+   "importance": 5.793
   },
   {
    "id": "4f1781f0ccba",
@@ -626,8 +718,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 5.6,
-   "importance": 5.844
+   "age_hours": 7.6,
+   "importance": 5.789
   },
   {
    "id": "81c0101eb57d",
@@ -649,8 +741,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.1,
-   "importance": 5.832
+   "age_hours": 8.0,
+   "importance": 5.776
   },
   {
    "id": "ade38bc68e3f",
@@ -672,8 +764,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.1,
-   "importance": 5.831
+   "age_hours": 8.1,
+   "importance": 5.775
   },
   {
    "id": "9b5734e94614",
@@ -695,8 +787,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.1,
-   "importance": 5.83
+   "age_hours": 8.1,
+   "importance": 5.775
   },
   {
    "id": "3da54b248daa",
@@ -718,8 +810,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.3,
-   "importance": 5.825
+   "age_hours": 8.3,
+   "importance": 5.77
   },
   {
    "id": "276388cbd149",
@@ -741,8 +833,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.5,
-   "importance": 5.818
+   "age_hours": 8.5,
+   "importance": 5.763
   },
   {
    "id": "f11c4901dc8b",
@@ -764,8 +856,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.9,
-   "importance": 5.809
+   "age_hours": 8.9,
+   "importance": 5.754
   },
   {
    "id": "c244b57e84c9",
@@ -787,8 +879,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 7.1,
-   "importance": 5.802
+   "age_hours": 9.1,
+   "importance": 5.747
   },
   {
    "id": "c8bcf5eda6b8",
@@ -810,31 +902,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 7.2,
-   "importance": 5.8
-  },
-  {
-   "id": "a9e668024395",
-   "kind": "summary",
-   "headline": "Karnataka legislature passes resolution rejecting delimitation linked Constitution amendment",
-   "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
-   "summary": "Lawmakers in Karnataka passed a resolution on December 22, 2026, rejecting the 132nd Constitution Amendment Bill over concerns that linking women reservations to delimitation penalises southern states. Opposition Bharatiya Janata Party members strongly protested the move, arguing the legislature lacks authority to reject enacted federal laws. Chief Minister D.K. Shivakumar defended the action, citing injustice to states with successful population control.",
-   "description": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment Bill, 2026",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/emgwnz/article71844738.ece/alternates/LANDSCAPE_1200/Taken---AssemblG2DGVD51T.3.jpg.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
-   "published_at": "2026-12-22T11:18:33+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 7.8,
-   "importance": 5.784
+   "age_hours": 9.2,
+   "importance": 5.745
   },
   {
    "id": "efbe1d6989b2",
@@ -856,8 +925,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.2,
-   "importance": 5.773
+   "age_hours": 10.2,
+   "importance": 5.718
   },
   {
    "id": "dddaef2e4ecf",
@@ -879,8 +948,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.7,
-   "importance": 5.759
+   "age_hours": 10.7,
+   "importance": 5.704
   },
   {
    "id": "5bdc2e8a48a0",
@@ -902,8 +971,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.2,
-   "importance": 5.744
+   "age_hours": 11.2,
+   "importance": 5.689
   },
   {
    "id": "ea02cb0e03e2",
@@ -925,8 +994,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.9,
-   "importance": 5.724
+   "age_hours": 11.9,
+   "importance": 5.668
   },
   {
    "id": "00a0badbfcbf",
@@ -948,8 +1017,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.1,
-   "importance": 5.719
+   "age_hours": 12.1,
+   "importance": 5.664
   },
   {
    "id": "bdb30d6333be",
@@ -971,8 +1040,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.5,
-   "importance": 5.709
+   "age_hours": 12.5,
+   "importance": 5.654
   },
   {
    "id": "63a396e6244d",
@@ -994,8 +1063,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.5,
-   "importance": 5.708
+   "age_hours": 12.5,
+   "importance": 5.652
   },
   {
    "id": "496875f34352",
@@ -1017,8 +1086,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.3,
-   "importance": 5.685
+   "age_hours": 13.3,
+   "importance": 5.629
   },
   {
    "id": "bda60ddc4a47",
@@ -1040,8 +1109,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.8,
-   "importance": 5.672
+   "age_hours": 13.8,
+   "importance": 5.617
   },
   {
    "id": "fecca1b948ac",
@@ -1063,8 +1132,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.3,
-   "importance": 5.658
+   "age_hours": 14.3,
+   "importance": 5.603
   },
   {
    "id": "2c3d2cd5cc27",
@@ -1086,8 +1155,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.8,
-   "importance": 5.643
+   "age_hours": 14.8,
+   "importance": 5.588
   },
   {
    "id": "6729e18d0a68",
@@ -1109,8 +1178,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.1,
-   "importance": 5.637
+   "age_hours": 15.0,
+   "importance": 5.582
   },
   {
    "id": "4af370a0e8e0",
@@ -1132,8 +1201,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.1,
-   "importance": 5.637
+   "age_hours": 15.1,
+   "importance": 5.582
   },
   {
    "id": "c73a6898beac",
@@ -1155,8 +1224,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.9,
-   "importance": 5.615
+   "age_hours": 15.9,
+   "importance": 5.559
   },
   {
    "id": "b0e2ca06dbc6",
@@ -1178,8 +1247,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.4,
-   "importance": 5.572
+   "age_hours": 17.4,
+   "importance": 5.517
   },
   {
    "id": "c2649af0decf",
@@ -1201,8 +1270,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 16.0,
-   "importance": 5.555
+   "age_hours": 18.0,
+   "importance": 5.5
   },
   {
    "id": "ac01cdc108b3",
@@ -1224,8 +1293,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 16.6,
-   "importance": 5.538
+   "age_hours": 18.6,
+   "importance": 5.483
   },
   {
    "id": "4e5d031632cf",
@@ -1247,8 +1316,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 16.8,
-   "importance": 5.534
+   "age_hours": 18.8,
+   "importance": 5.478
   },
   {
    "id": "bc3e27670f01",
@@ -1270,8 +1339,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 17.1,
-   "importance": 5.526
+   "age_hours": 19.1,
+   "importance": 5.471
   },
   {
    "id": "9d65f3cb29b4",
@@ -1293,8 +1362,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 17.2,
-   "importance": 5.523
+   "age_hours": 19.2,
+   "importance": 5.468
   },
   {
    "id": "5e900bd3ebd5",
@@ -1316,8 +1385,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 17.9,
-   "importance": 5.504
+   "age_hours": 19.9,
+   "importance": 5.448
   },
   {
    "id": "c42d35410246",
@@ -1339,8 +1408,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.1,
-   "importance": 5.47
+   "age_hours": 57.1,
+   "importance": 5.415
   },
   {
    "id": "be318b0caf1a",
@@ -1362,8 +1431,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 19.3,
-   "importance": 5.463
+   "age_hours": 21.3,
+   "importance": 5.407
   },
   {
    "id": "ba2e87eaaaa7",
@@ -1385,8 +1454,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 19.4,
-   "importance": 5.46
+   "age_hours": 21.4,
+   "importance": 5.405
   },
   {
    "id": "5ccd3806603e",
@@ -1408,8 +1477,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 19.5,
-   "importance": 5.459
+   "age_hours": 21.5,
+   "importance": 5.404
   },
   {
    "id": "73718ec6f837",
@@ -1431,8 +1500,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 20.0,
-   "importance": 5.445
+   "age_hours": 22.0,
+   "importance": 5.39
   },
   {
    "id": "056e465b9546",
@@ -1454,8 +1523,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 20.3,
-   "importance": 5.435
+   "age_hours": 22.3,
+   "importance": 5.38
   },
   {
    "id": "a480256e6d89",
@@ -1477,8 +1546,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 20.8,
-   "importance": 5.421
+   "age_hours": 22.8,
+   "importance": 5.366
   },
   {
    "id": "c9c8b6b59c0d",
@@ -1500,8 +1569,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 21.1,
-   "importance": 5.413
+   "age_hours": 23.1,
+   "importance": 5.357
   },
   {
    "id": "4a4f74141889",
@@ -1523,8 +1592,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 21.4,
-   "importance": 5.406
+   "age_hours": 23.4,
+   "importance": 5.351
   },
   {
    "id": "951441358526",
@@ -1546,8 +1615,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 21.5,
-   "importance": 5.404
+   "age_hours": 23.5,
+   "importance": 5.349
   },
   {
    "id": "56e90c5d4657",
@@ -1569,8 +1638,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 21.6,
-   "importance": 5.4
+   "age_hours": 23.6,
+   "importance": 5.345
   },
   {
    "id": "ba95a5ab95c3",
@@ -1592,8 +1661,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 23.2,
-   "importance": 5.356
+   "age_hours": 25.2,
+   "importance": 5.301
   },
   {
    "id": "db8ad114de39",
@@ -1615,8 +1684,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 23.5,
-   "importance": 5.348
+   "age_hours": 25.5,
+   "importance": 5.293
   },
   {
    "id": "ca72581ccdc9",
@@ -1638,8 +1707,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 23.6,
-   "importance": 5.344
+   "age_hours": 25.6,
+   "importance": 5.288
   },
   {
    "id": "60c0e7ed2f24",
@@ -1661,8 +1730,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.1,
-   "importance": 5.331
+   "age_hours": 26.1,
+   "importance": 5.276
   },
   {
    "id": "bce64b8335ce",
@@ -1684,8 +1753,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.5,
-   "importance": 5.32
+   "age_hours": 26.5,
+   "importance": 5.265
   },
   {
    "id": "ae1eb080004c",
@@ -1707,8 +1776,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.6,
-   "importance": 5.316
+   "age_hours": 26.6,
+   "importance": 5.26
   },
   {
    "id": "41345909ec8b",
@@ -1730,8 +1799,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 25.9,
-   "importance": 5.28
+   "age_hours": 27.9,
+   "importance": 5.224
   },
   {
    "id": "fbf863809610",
@@ -1753,8 +1822,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.2,
-   "importance": 5.272
+   "age_hours": 28.2,
+   "importance": 5.217
   },
   {
    "id": "8b8a49163bfe",
@@ -1776,8 +1845,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.3,
-   "importance": 5.27
+   "age_hours": 28.3,
+   "importance": 5.215
   },
   {
    "id": "31f58e5e188d",
@@ -1799,8 +1868,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.5,
-   "importance": 5.264
+   "age_hours": 28.5,
+   "importance": 5.209
   },
   {
    "id": "3b7c983537cb",
@@ -1822,8 +1891,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.9,
-   "importance": 5.252
+   "age_hours": 28.9,
+   "importance": 5.196
   },
   {
    "id": "ac51634d1153",
@@ -1845,8 +1914,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.0,
-   "importance": 5.249
+   "age_hours": 29.0,
+   "importance": 5.193
   },
   {
    "id": "205f663dda73",
@@ -1868,8 +1937,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.2,
-   "importance": 5.246
+   "age_hours": 29.2,
+   "importance": 5.19
   },
   {
    "id": "23f7ffd38a4d",
@@ -1891,8 +1960,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.3,
-   "importance": 5.243
+   "age_hours": 29.3,
+   "importance": 5.187
   },
   {
    "id": "acd65ca4e616",
@@ -1914,8 +1983,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.4,
-   "importance": 5.24
+   "age_hours": 29.3,
+   "importance": 5.185
   },
   {
    "id": "32c70d75fb56",
@@ -1937,8 +2006,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 28.5,
-   "importance": 5.208
+   "age_hours": 30.5,
+   "importance": 5.153
   },
   {
    "id": "1683f9331121",
@@ -1960,8 +2029,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.3,
-   "importance": 5.185
+   "age_hours": 31.3,
+   "importance": 5.13
   },
   {
    "id": "77ed54e14ccf",
@@ -1983,8 +2052,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.4,
-   "importance": 5.184
+   "age_hours": 31.4,
+   "importance": 5.128
   },
   {
    "id": "d63bab2f22b7",
@@ -2006,8 +2075,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.6,
-   "importance": 5.177
+   "age_hours": 31.6,
+   "importance": 5.122
   },
   {
    "id": "669083bd4e91",
@@ -2029,8 +2098,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.7,
-   "importance": 5.176
+   "age_hours": 31.7,
+   "importance": 5.121
   },
   {
    "id": "fe703ef65e51",
@@ -2052,8 +2121,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.8,
-   "importance": 5.171
+   "age_hours": 31.8,
+   "importance": 5.116
   },
   {
    "id": "04b08a885253",
@@ -2075,8 +2144,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 30.3,
-   "importance": 5.159
+   "age_hours": 32.3,
+   "importance": 5.104
   },
   {
    "id": "3ce446546137",
@@ -2098,8 +2167,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 30.9,
-   "importance": 5.143
+   "age_hours": 32.9,
+   "importance": 5.087
   },
   {
    "id": "a6ee35dc6fd0",
@@ -2121,8 +2190,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.1,
-   "importance": 5.137
+   "age_hours": 33.1,
+   "importance": 5.081
   },
   {
    "id": "70c8a82bed07",
@@ -2144,8 +2213,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.6,
-   "importance": 5.121
+   "age_hours": 33.6,
+   "importance": 5.066
   },
   {
    "id": "54a046a0fda1",
@@ -2167,8 +2236,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.9,
-   "importance": 5.115
+   "age_hours": 33.8,
+   "importance": 5.06
   },
   {
    "id": "7daeca8e1295",
@@ -2190,8 +2259,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.7,
-   "importance": 5.093
+   "age_hours": 34.6,
+   "importance": 5.038
   },
   {
    "id": "73e485b79367",
@@ -2213,8 +2282,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.8,
-   "importance": 5.09
+   "age_hours": 34.7,
+   "importance": 5.035
   },
   {
    "id": "33e590c374f8",
@@ -2236,8 +2305,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.8,
-   "importance": 5.089
+   "age_hours": 34.8,
+   "importance": 5.033
   },
   {
    "id": "3a35a2eeb337",
@@ -2259,8 +2328,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 33.3,
-   "importance": 5.076
+   "age_hours": 35.3,
+   "importance": 5.02
   },
   {
    "id": "e50ed8007ad3",
@@ -2282,8 +2351,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 33.4,
-   "importance": 5.073
+   "age_hours": 35.4,
+   "importance": 5.017
   },
   {
    "id": "b605e45fb9f1",
@@ -2305,8 +2374,31 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 34.0,
-   "importance": 5.055
+   "age_hours": 36.0,
+   "importance": 4.999
+  },
+  {
+   "id": "5e885d520baa",
+   "kind": "summary",
+   "headline": "Omar Abdullah defends political inclusion of separatist relatives in Kashmir",
+   "title": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
+   "summary": "Jammu and Kashmir Chief Minister Omar Abdullah stated that a militant's son is not a militant while supporting the integration of separatist leaders' relatives into mainstream politics. The remarks on December 22, 2026, followed a Peoples Democratic Party appeal, drawing sharp criticism from the Bharatiya Janata Party regarding national security concerns.",
+   "description": "Mr. Abdullah’s statement came a day after Mehbooba Mufti appealed to the kin of separatist leaders like Mr. Geelani, Shabir Shah and Bilal Lone to join the PDP.",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/rxtlx2/article71846671.ece/alternates/LANDSCAPE_1200/PTI12_22_2026_000592B.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
+   "published_at": "2026-12-22T20:36:50+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 0.4,
+   "importance": 4.988
   },
   {
    "id": "a7d6b35935e0",
@@ -2328,8 +2420,54 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 34.6,
-   "importance": 5.039
+   "age_hours": 36.6,
+   "importance": 4.984
+  },
+  {
+   "id": "69f7d6c95385",
+   "kind": "summary",
+   "headline": "Jharkhand Assembly rejects Constitution amendment bill during winter session",
+   "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+   "summary": "The Jharkhand Assembly rejected the Constitution 132nd Amendment Bill by voice vote on December 22, 2026, following a debate proposed by Chief Minister Hemant Soren. Soren raised concerns regarding seat allocations for scheduled castes and scheduled tribes, while the opposition criticized the government over police action against women activists.",
+   "description": "Speaking in the house, Chief Minister Hemant Soren asked BJP to give clarity that what would be the number of seats in Jharkhand and how many seat tribals and dalits will be getting.",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/74a5w7/article71846667.ece/alternates/LANDSCAPE_1200/20261222633L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece",
+   "published_at": "2026-12-22T20:27:05+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 0.6,
+   "importance": 4.983
+  },
+  {
+   "id": "7040d1e51f83",
+   "kind": "summary",
+   "headline": "Ladakh Police requests income tax probe into Sonam Wangchuk linked institute over donations",
+   "title": "Ladakh Police seek I-T probe against Wangchuk’s Himalayan Institute of Alternatives, Ladakh and linked firm over donations",
+   "summary": "Ladakh Police requested the Income Tax Department to investigate allegations that a portion of thirty-one crore seventy-three lakh rupees in donations received by the Himalayan Institute of Alternatives, Ladakh and Sheshyon Innovations was diverted to the personal accounts of Sonam Wangchuk and Gitanjali Angmo. Ms. Angmo dismissed the claims as a fabricated narrative and political vendetta.",
+   "description": "Sonam Wangchuk’s wife Gitanjali Angmo termed the allegations “absolutely baseless and fabricated narratives”, accusing the Union Territory administration of misusing government machinery for political vendetta",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/7qm7ws/article71846634.ece/alternates/LANDSCAPE_1200/20261207523L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
+   "published_at": "2026-12-22T20:27:02+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 0.6,
+   "importance": 4.983
   },
   {
    "id": "7856971cac34",
@@ -2351,8 +2489,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 34.7,
-   "importance": 5.037
+   "age_hours": 36.7,
+   "importance": 4.982
   },
   {
    "id": "1e19d6e1c9ae",
@@ -2374,8 +2512,31 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 34.7,
-   "importance": 5.036
+   "age_hours": 36.7,
+   "importance": 4.98
+  },
+  {
+   "id": "57ae1f207a09",
+   "kind": "preview",
+   "headline": "Cyberattack downs India Meteorological Department websites for nearly a week",
+   "title": "Cyberattack downs India Meteorological Department websites for nearly a week",
+   "summary": null,
+   "description": "The mausam.gov.in site was inaccessible for almost a week; landing page restored late on Monday night, alternate sites being used; series of cyber attacks against websites of public utilities seen this year",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/8ir7yy/article71843881.ece/alternates/LANDSCAPE_1200/iStock-1312488680.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "Tech",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
+   "published_at": "2026-12-22T20:16:49+00:00",
+   "fetch_status": "short",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 0.8,
+   "importance": 4.978
   },
   {
    "id": "008b5be1119a",
@@ -2397,8 +2558,77 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.0,
-   "importance": 5.027
+   "age_hours": 37.0,
+   "importance": 4.972
+  },
+  {
+   "id": "5d96518efdfe",
+   "kind": "summary",
+   "headline": "Noorpur prepares for Prime Minister Modi's visit to honor Chaudhary Charan Singh",
+   "title": "Modi on the banner, Charan Singh in the heart: Noorpur readies for PM’s visit",
+   "summary": "Prime Minister Narendra Modi is scheduled to visit Chaudhary Charan Singh's ancestral village of Noorpur on December 23, 2026, to inaugurate the leader's birth anniversary year. Local farmers and regional politicians gathered as preparations unfolded for a joint political rally ahead of the upcoming 2027 Uttar Pradesh Assembly election.",
+   "description": "From MAJGAR to the NDA, amid the shrinking footprint of Chaudhary Charan Singh’s peasant politics, locals say grandson Jayant Chaudhary is pulling off an ideological balancing act that will be tested in 2027",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/mv5rcx/article71846656.ece/alternates/LANDSCAPE_1200/DEL22-%20Noopur%20helipad%202.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "analysis",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/modi-on-the-banner-charan-singh-in-the-heart-noorpur-readies-for-pms-visit/article71846651.ece",
+   "published_at": "2026-12-22T20:00:19+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.1,
+   "importance": 4.971
+  },
+  {
+   "id": "a81656431347",
+   "kind": "summary",
+   "headline": "Landslide in southern Peru sweeps vehicles into river, killing 23 people",
+   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+   "summary": "At least 23 people died, including five children, and approximately 100 others were injured after a mudslide struck San Gaban in Peru's Puno department on Monday. Agrarian Development Minister Marco Vinelli Ruiz confirmed that heavy rains linked to the El Nino phenomenon triggered the disaster, which pushed multiple vehicles into a riverbed.",
+   "description": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2acf18b729-1797967640.jpg?resize=1200%2C675",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+   "published_at": "2026-12-22T19:57:51+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.1,
+   "importance": 4.969
+  },
+  {
+   "id": "c27b7333cc09",
+   "kind": "summary",
+   "headline": "Democratic lawmakers vow to block sale of Red Cross headquarters to Trump foundation",
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "summary": "Democratic members of Congress have promised to prevent the General Services Administration from selling a historic Washington property to Donald Trump's presidential library foundation for twenty-five million dollars. According to incoming House Speaker Hakeem Jeffries, the transaction constitutes corrupt self-dealing. The federal agency maintained that all applicable disposal laws were followed during the process.",
+   "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-22T19:51:49+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.2,
+   "importance": 4.967
   },
   {
    "id": "c055173ca2d8",
@@ -2420,8 +2650,169 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.2,
-   "importance": 5.022
+   "age_hours": 37.2,
+   "importance": 4.967
+  },
+  {
+   "id": "17308d4c212a",
+   "kind": "summary",
+   "headline": "Mathematicians challenge OpenAI and Anthropic to substantiate complex AI breakthroughs.",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "summary": "University of Illinois at Urbana-Champaign assistant professor Deniz Genlik invited OpenAI CEO Sam Altman to present the company's work on the Birch and Swinnerton-Dyer conjecture after it was announced on X. Altman declined, and subsequent invitations for any OpenAI representative went unanswered. Meanwhile, researchers have criticized Anthropic for letting researcher Levent Alpöge independently discuss his claim of solving the Riemann hypothesis without formal academic substantiation.",
+   "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+   "long": false,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+   "video_url": null,
+   "source": "The Verge",
+   "section": "AI",
+   "category": "Tech",
+   "type": "analysis",
+   "significance": 3,
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "published_at": "2026-12-22T19:43:10+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.3,
+   "importance": 4.963
+  },
+  {
+   "id": "c768acb96ff3",
+   "kind": "video",
+   "headline": "Jerusalem Daily: French FM visits Gaza crossing",
+   "title": "Jerusalem Daily: French FM visits Gaza crossing",
+   "summary": null,
+   "description": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797968349.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+   "published_at": "2026-12-22T19:39:23+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.4,
+   "importance": 4.961
+  },
+  {
+   "id": "3b01275a4103",
+   "kind": "summary",
+   "headline": "Congress leaders criticize government policies affecting tribal communities at New Delhi conclave.",
+   "title": "Development should not come at the expense of tribals’ rights: Kharge",
+   "summary": "Congress president Mallikarjun Kharge and Lok Sabha Opposition Leader Rahul Gandhi accused the Narendra Modi government of undermining Adivasi rights at the Tribal Rights Conclave 2026. Kharge alleged that atrocities against marginalized groups have increased and legislative safeguards have been weakened. Gandhi asserted that the Adivasi community faces the most intense onslaught and pledged that the Congress party will stand against land encroachment.",
+   "description": "Congress leader Rahul Gandhi claims Adivasis are facing the most “intense onslaught” from the government",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/wboej0/article71846654.ece/alternates/LANDSCAPE_1200/20261220299L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
+   "published_at": "2026-12-22T19:32:11+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.5,
+   "importance": 4.958
+  },
+  {
+   "id": "3056fdfdd8dd",
+   "kind": "video",
+   "headline": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+   "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+   "summary": null,
+   "description": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/SV-ISRAELI-STUDENTS-DEBATE-PALE-1797967826.jpg?resize=1200%2C675",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+   "published_at": "2026-12-22T19:30:41+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.6,
+   "importance": 4.957
+  },
+  {
+   "id": "faee864eb9e7",
+   "kind": "summary",
+   "headline": "US Federal Communications Commission appeals court ruling on Disney station licence reviews.",
+   "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+   "summary": "The United States Federal Communications Commission appealed a late-November ruling by Judge Loren AliKhan that blocked early broadcast licence reviews for eight Walt Disney owned-and-operated ABC stations. The dispute stems from an investigation into Disney's diversity practices and follows tensions between the network and the White House. FCC Chairman Brendan Carr defended the regulatory actions, while dissenting Commissioner Anna Gomez criticized the agency for weaponising its authority.",
+   "description": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+   "published_at": "2026-12-22T19:25:15+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.6,
+   "importance": 4.954
+  },
+  {
+   "id": "ec10af488271",
+   "kind": "summary",
+   "headline": "Centre and Wildlife Board approve Sharavathi Pumped Storage Project in Karnataka.",
+   "title": "Centre and Wildlife Board gives green signal to 2,000 MW Sharavathi Pumped Storage Project",
+   "summary": "The National Board for Wildlife and the central government approved the 2,000-megawatt Sharavathi Pumped Storage Project in Karnataka during a meeting in New Delhi. The facility will utilize two existing reservoirs and current power transmission infrastructure, eliminating the need for a new dam or additional tree felling. The project will store surplus electricity to balance renewable energy fluctuations and meet rising power demand across the State.",
+   "description": "Officials in the department said that the project is expected to play a crucial role in meeting the State’s growing demand of electricity and Centre’s target of renewable energy sources.",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/2uwxfb/article71846646.ece/alternates/LANDSCAPE_1200/IMG_9911_11_2_2025_14_5__2_1_EAE06O4K.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
+   "published_at": "2026-12-22T19:15:58+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.8,
+   "importance": 4.95
+  },
+  {
+   "id": "cdf140ce274e",
+   "kind": "summary",
+   "headline": "ICC registrar urges member states to establish euro-based financing against US sanctions.",
+   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+   "summary": "International Criminal Court registrar Osvaldo Zavala Giler stated that member states must urgently establish a centralised, euro-based financing system to protect the war crimes tribunal from United States sanctions. The Trump administration announced measures targeting entities providing services to the court following investigations into US troop abuses and arrest warrants for Israeli officials. Giler warned that the court cannot rely on commercial banks to assume geopolitical risks.",
+   "description": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ab7bd-1797961661.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "published_at": "2026-12-22T19:15:10+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 1.8,
+   "importance": 4.95
   },
   {
    "id": "b7bd97212ae7",
@@ -2443,54 +2834,31 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.9,
-   "importance": 5.003
+   "age_hours": 37.9,
+   "importance": 4.948
   },
   {
-   "id": "c27b7333cc09",
+   "id": "a57191682233",
    "kind": "summary",
-   "headline": "Democratic lawmakers vow to block sale of Red Cross headquarters to Trump foundation",
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "summary": "Democratic members of Congress have promised to prevent the General Services Administration from selling a historic Washington property to Donald Trump's presidential library foundation for twenty-five million dollars. According to incoming House Speaker Hakeem Jeffries, the transaction constitutes corrupt self-dealing. The federal agency maintained that all applicable disposal laws were followed during the process.",
-   "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "headline": "Kerala High Court rules custodian cannot take over good-faith enemy property",
+   "title": "Custodian cannot take over ‘enemy’ land bought by another person in good faith",
+   "summary": "The Kerala High Court ruled that ownership rights remain valid for individuals who purchased former enemy properties in good faith without prior government notification. Justices A.K. Jayasankaran Nambiar and A.K. Preeta determined authorities must formally identify specific parcels before taking control. Landowners in Kannur challenged the takeover and tax restrictions. The December 23, 2026 ruling clarifies that movable assets can still face action.",
+   "description": "The Division Bench of Justices A.K. Jayasankaran Nambiar and A.K. Preeta held that the government must first identify a specific property as owned by an ‘enemy’ before the Custodian could take it over.",
    "long": false,
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
-   "video_url": null,
-   "source": "BBC",
-   "section": "World",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-22T18:59:35+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 0.1,
-   "importance": 4.998
-  },
-  {
-   "id": "7040d1e51f83",
-   "kind": "summary",
-   "headline": "Ladakh Police requests income tax probe into Sonam Wangchuk linked institute over donations",
-   "title": "Ladakh Police seeks I-T probe against Wangchuk’s HIAL, linked firm over donations",
-   "summary": "Ladakh Police requested the Income Tax Department to investigate allegations that a portion of thirty-one crore seventy-three lakh rupees in donations received by the Himalayan Institute of Alternatives, Ladakh and Sheshyon Innovations was diverted to the personal accounts of Sonam Wangchuk and Gitanjali Angmo. Ms. Angmo dismissed the claims as a fabricated narrative and political vendetta.",
-   "description": "Sonam Wangchuk’s wife Gitanjali Angmo termed the allegations “absolutely baseless and fabricated narratives”, accusing the Union Territory administration of misusing government machinery for political vendetta",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/7qm7ws/article71846634.ece/alternates/LANDSCAPE_1200/20261207523L.jpg",
+   "image": "https://th-i.thgim.com/public/incoming/ntlb9n/article71846642.ece/alternates/LANDSCAPE_1200/Kerala-HC-hopesGHBGTNHEA.3.jpg.jpg",
    "video_url": null,
    "source": "The Hindu",
    "section": "National",
    "category": "India",
    "type": "news",
    "significance": 3,
-   "url": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
-   "published_at": "2026-12-22T18:56:50+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/custodian-cannot-take-over-enemy-land-bought-by-another-person-in-good-faith/article71846174.ece",
+   "published_at": "2026-12-22T19:09:16+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.1,
-   "importance": 4.997
+   "age_hours": 1.9,
+   "importance": 4.947
   },
   {
    "id": "1897cdcc226c",
@@ -2512,8 +2880,31 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.2,
-   "importance": 4.996
+   "age_hours": 2.2,
+   "importance": 4.94
+  },
+  {
+   "id": "52cdc8a27d9b",
+   "kind": "summary",
+   "headline": "Sixth man jailed in UK for abusing unconscious British woman",
+   "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+   "summary": "Mohammed Hassan received an eight-year prison sentence at Winchester Crown Court after being convicted of sexual assault against Joanne Young, who was drugged by her former husband Philip Young. The case involves multiple convictions and has sparked national debate regarding consent laws and third-party assurances. Prime Minister Andy Burnham and judicial figures called for legislative reforms and greater accountability from technology companies regarding hidden messaging histories.",
+   "description": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ab64f50ba-1797961295.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+   "published_at": "2026-12-22T18:47:59+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 2.3,
+   "importance": 4.937
   },
   {
    "id": "5c6b74521cd2",
@@ -2535,8 +2926,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.3,
-   "importance": 4.992
+   "age_hours": 2.3,
+   "importance": 4.936
   },
   {
    "id": "78f904978824",
@@ -2558,8 +2949,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.3,
-   "importance": 4.991
+   "age_hours": 2.3,
+   "importance": 4.935
   },
   {
    "id": "e143fae19950",
@@ -2581,8 +2972,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 36.4,
-   "importance": 4.989
+   "age_hours": 38.4,
+   "importance": 4.934
   },
   {
    "id": "2c27a831cc62",
@@ -2604,8 +2995,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 36.4,
-   "importance": 4.989
+   "age_hours": 38.4,
+   "importance": 4.933
   },
   {
    "id": "582fa5ef268f",
@@ -2627,8 +3018,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.5,
-   "importance": 4.986
+   "age_hours": 2.5,
+   "importance": 4.931
   },
   {
    "id": "cf729336b520",
@@ -2650,8 +3041,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 0.6,
-   "importance": 4.984
+   "age_hours": 2.6,
+   "importance": 4.929
   },
   {
    "id": "f02f6e27fcb7",
@@ -2673,8 +3064,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 36.7,
-   "importance": 4.982
+   "age_hours": 38.7,
+   "importance": 4.926
   },
   {
    "id": "f12cc8b76ba9",
@@ -2696,8 +3087,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.1,
-   "importance": 4.969
+   "age_hours": 3.1,
+   "importance": 4.914
   },
   {
    "id": "942d11af7e57",
@@ -2719,8 +3110,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.4,
-   "importance": 4.96
+   "age_hours": 3.4,
+   "importance": 4.905
   },
   {
    "id": "32aa3718b606",
@@ -2742,8 +3133,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.4,
-   "importance": 4.96
+   "age_hours": 3.4,
+   "importance": 4.905
   },
   {
    "id": "de37b07b5386",
@@ -2765,8 +3156,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.5,
-   "importance": 4.958
+   "age_hours": 3.5,
+   "importance": 4.903
   },
   {
    "id": "5a932fe4933a",
@@ -2788,8 +3179,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.6,
-   "importance": 4.956
+   "age_hours": 3.6,
+   "importance": 4.901
   },
   {
    "id": "b28e3d13ff42",
@@ -2802,7 +3193,7 @@
    "image": "https://th-i.thgim.com/public/incoming/x6tkem/article71846052.ece/alternates/LANDSCAPE_1200/Standalone_4colG3QGUG891.3.jpg.jpg",
    "video_url": null,
    "source": "The Hindu",
-   "section": "National",
+   "section": "International",
    "category": "India",
    "type": "news",
    "significance": 3,
@@ -2811,8 +3202,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.6,
-   "importance": 4.956
+   "age_hours": 3.6,
+   "importance": 4.9
   },
   {
    "id": "e3326da9a277",
@@ -2834,8 +3225,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.6,
-   "importance": 4.955
+   "age_hours": 3.6,
+   "importance": 4.899
   },
   {
    "id": "32f6a277fa60",
@@ -2857,8 +3248,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.6,
-   "importance": 4.955
+   "age_hours": 3.6,
+   "importance": 4.899
   },
   {
    "id": "59dce7f4280f",
@@ -2880,31 +3271,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 37.6,
-   "importance": 4.955
-  },
-  {
-   "id": "57ae1f207a09",
-   "kind": "preview",
-   "headline": "Cyber attack downs India Meteorological department website for almost a week",
-   "title": "Cyber attack downs India Meteorological department website for almost a week",
-   "summary": null,
-   "description": "The mausam.gov.in site was inaccessible for almost a week; landing page restored late on Monday night, alternate sites being used; series of cyber attacks against websites of public utilities seen this year",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/8ir7yy/article71843881.ece/alternates/LANDSCAPE_1200/iStock-1312488680.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "Tech",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
-   "published_at": "2026-12-22T17:22:21+00:00",
-   "fetch_status": "short",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 1.7,
-   "importance": 4.953
+   "age_hours": 39.6,
+   "importance": 4.899
   },
   {
    "id": "9dae1ed4faa8",
@@ -2926,8 +3294,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.8,
-   "importance": 4.951
+   "age_hours": 3.8,
+   "importance": 4.896
   },
   {
    "id": "c1ff5f8de091",
@@ -2949,8 +3317,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.8,
-   "importance": 4.95
+   "age_hours": 3.8,
+   "importance": 4.894
   },
   {
    "id": "48b2b1f7b412",
@@ -2972,8 +3340,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.8,
-   "importance": 4.949
+   "age_hours": 3.8,
+   "importance": 4.894
   },
   {
    "id": "d8a282b381f9",
@@ -2995,8 +3363,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.8,
-   "importance": 4.949
+   "age_hours": 3.8,
+   "importance": 4.893
   },
   {
    "id": "34233339fa07",
@@ -3018,8 +3386,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 1.9,
-   "importance": 4.948
+   "age_hours": 3.9,
+   "importance": 4.893
   },
   {
    "id": "39989cebda12",
@@ -3041,8 +3409,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.1,
-   "importance": 4.941
+   "age_hours": 40.1,
+   "importance": 4.886
   },
   {
    "id": "ba8bfd67996d",
@@ -3064,8 +3432,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.3,
-   "importance": 4.936
+   "age_hours": 40.3,
+   "importance": 4.881
   },
   {
    "id": "7d0e09c06d78",
@@ -3087,8 +3455,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.4,
-   "importance": 4.934
+   "age_hours": 4.4,
+   "importance": 4.878
   },
   {
    "id": "90d30cc07f30",
@@ -3110,8 +3478,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.4,
-   "importance": 4.933
+   "age_hours": 4.4,
+   "importance": 4.878
   },
   {
    "id": "e9105947705c",
@@ -3133,8 +3501,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.5,
-   "importance": 4.931
+   "age_hours": 4.5,
+   "importance": 4.876
   },
   {
    "id": "8cbed204f2b5",
@@ -3156,8 +3524,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.5,
-   "importance": 4.931
+   "age_hours": 40.5,
+   "importance": 4.875
   },
   {
    "id": "442fa26ada48",
@@ -3179,8 +3547,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.5,
-   "importance": 4.929
+   "age_hours": 4.5,
+   "importance": 4.874
   },
   {
    "id": "d6b73d763fa6",
@@ -3202,8 +3570,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 2.7,
-   "importance": 4.924
+   "age_hours": 4.7,
+   "importance": 4.869
   },
   {
    "id": "b5db2b76dbf8",
@@ -3225,8 +3593,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.0,
-   "importance": 4.917
+   "age_hours": 5.0,
+   "importance": 4.862
   },
   {
    "id": "d24c209844d5",
@@ -3248,8 +3616,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.0,
-   "importance": 4.917
+   "age_hours": 5.0,
+   "importance": 4.861
   },
   {
    "id": "ba5b9281139c",
@@ -3271,8 +3639,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.0,
-   "importance": 4.916
+   "age_hours": 5.0,
+   "importance": 4.86
   },
   {
    "id": "8cbe3c0d5889",
@@ -3294,8 +3662,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.1,
-   "importance": 4.915
+   "age_hours": 5.1,
+   "importance": 4.859
   },
   {
    "id": "186ea920005c",
@@ -3317,8 +3685,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.1,
-   "importance": 4.914
+   "age_hours": 5.1,
+   "importance": 4.858
   },
   {
    "id": "f5c4fd9e060c",
@@ -3340,8 +3708,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.2,
-   "importance": 4.911
+   "age_hours": 5.2,
+   "importance": 4.856
   },
   {
    "id": "22728f458380",
@@ -3363,8 +3731,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 39.4,
-   "importance": 4.907
+   "age_hours": 41.3,
+   "importance": 4.851
   },
   {
    "id": "92f19a848d53",
@@ -3386,8 +3754,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.5,
-   "importance": 4.902
+   "age_hours": 5.5,
+   "importance": 4.846
   },
   {
    "id": "ca01668d173a",
@@ -3409,31 +3777,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 3.7,
-   "importance": 4.897
-  },
-  {
-   "id": "2211e9137ef7",
-   "kind": "summary",
-   "headline": "Xbox outage prevents users from signing in and playing games",
-   "title": "Major Xbox outage stops some gamers from logging in and playing games",
-   "summary": "A significant Xbox service disruption has left many gamers unable to log into their profiles or access digital titles since Tuesday morning. The company reported a major outage in its account and profile services, noting that recovery is ongoing. The incident has sparked frustration among users who are currently unable to play their purchased digital games.",
-   "description": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "long": false,
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-   "video_url": null,
-   "source": "BBC",
-   "section": "World",
-   "category": "Tech",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-22T15:01:38+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 4.0,
-   "importance": 4.888
+   "age_hours": 5.7,
+   "importance": 4.842
   },
   {
    "id": "1c7bd35a8df3",
@@ -3455,8 +3800,31 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 40.0,
-   "importance": 4.888
+   "age_hours": 42.0,
+   "importance": 4.833
+  },
+  {
+   "id": "2211e9137ef7",
+   "kind": "summary",
+   "headline": "Xbox outage prevents users from signing in and playing games",
+   "title": "Major Xbox outage stops some gamers from logging in and playing games",
+   "summary": "A significant Xbox service disruption has left many gamers unable to log into their profiles or access digital titles since Tuesday morning. The company reported a major outage in its account and profile services, noting that recovery is ongoing. The incident has sparked frustration among users who are currently unable to play their purchased digital games.",
+   "description": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "Tech",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-22T15:01:38+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 6.0,
+   "importance": 4.832
   },
   {
    "id": "c0673ea4a6e9",
@@ -3478,8 +3846,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.1,
-   "importance": 4.886
+   "age_hours": 6.1,
+   "importance": 4.831
   },
   {
    "id": "dbcad2460e8b",
@@ -3501,8 +3869,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.2,
-   "importance": 4.884
+   "age_hours": 6.2,
+   "importance": 4.829
   },
   {
    "id": "c4bf17f2513d",
@@ -3524,8 +3892,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.4,
-   "importance": 4.878
+   "age_hours": 6.4,
+   "importance": 4.823
   },
   {
    "id": "83be7acc1732",
@@ -3547,8 +3915,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.4,
-   "importance": 4.878
+   "age_hours": 6.4,
+   "importance": 4.823
   },
   {
    "id": "98c40e8e6501",
@@ -3570,8 +3938,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.7,
-   "importance": 4.87
+   "age_hours": 6.7,
+   "importance": 4.815
   },
   {
    "id": "5ca591126171",
@@ -3593,8 +3961,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 4.9,
-   "importance": 4.865
+   "age_hours": 6.9,
+   "importance": 4.81
   },
   {
    "id": "2f017b622389",
@@ -3616,8 +3984,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 5.0,
-   "importance": 4.862
+   "age_hours": 7.0,
+   "importance": 4.807
   },
   {
    "id": "1dce82586e6a",
@@ -3639,8 +4007,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 41.0,
-   "importance": 4.862
+   "age_hours": 42.9,
+   "importance": 4.807
   },
   {
    "id": "305e0e084d57",
@@ -3662,8 +4030,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 41.0,
-   "importance": 4.861
+   "age_hours": 43.0,
+   "importance": 4.805
   },
   {
    "id": "c59b12ae38e5",
@@ -3685,31 +4053,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 41.3,
-   "importance": 4.853
-  },
-  {
-   "id": "28a34455aad9",
-   "kind": "summary",
-   "headline": "Two vessels struck by unknown projectiles in Strait of Hormuz",
-   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-   "summary": "According to the United Kingdom Maritime Trade Operations, a bulk carrier and a tanker were hit by unknown projectiles in separate incidents in the Strait of Hormuz on December 21, 2026. The attacks caused fires on both vessels, though no casualties or environmental impacts were reported. Shipping through this critical waterway has faced continuous disruptions since military escalations began.",
-   "description": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/cu1jl3/article71839957.ece/alternates/LANDSCAPE_1200/2026-12-18T064605Z_1138153663_RC25APAZCV4Z_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
-   "published_at": "2026-12-21T01:45:52+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 41.3,
-   "importance": 4.853
+   "age_hours": 43.3,
+   "importance": 4.798
   },
   {
    "id": "a09cbb5bddb8",
@@ -3731,8 +4076,31 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 5.3,
-   "importance": 4.852
+   "age_hours": 7.3,
+   "importance": 4.797
+  },
+  {
+   "id": "28a34455aad9",
+   "kind": "summary",
+   "headline": "Two vessels struck by unknown projectiles in Strait of Hormuz",
+   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+   "summary": "According to the United Kingdom Maritime Trade Operations, a bulk carrier and a tanker were hit by unknown projectiles in separate incidents in the Strait of Hormuz on December 21, 2026. The attacks caused fires on both vessels, though no casualties or environmental impacts were reported. Shipping through this critical waterway has faced continuous disruptions since military escalations began.",
+   "description": "The master of ‌a ⁠bulk carrier in ⁠the Strait of Hormuz reported being struck by an unknown projectile ​on the ‌starboard quarter, which started a fire, says United Kingdom Maritime Trade Operations",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/cu1jl3/article71839957.ece/alternates/LANDSCAPE_1200/2026-12-18T064605Z_1138153663_RC25APAZCV4Z_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
+   "published_at": "2026-12-21T01:45:52+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 43.3,
+   "importance": 4.797
   },
   {
    "id": "9513ae78ea29",
@@ -3754,8 +4122,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 5.5,
-   "importance": 4.846
+   "age_hours": 7.5,
+   "importance": 4.791
   },
   {
    "id": "6ac3e2e32275",
@@ -3777,8 +4145,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 41.7,
-   "importance": 4.841
+   "age_hours": 43.7,
+   "importance": 4.785
   },
   {
    "id": "0860e655f1b4",
@@ -3800,8 +4168,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.0,
-   "importance": 4.834
+   "age_hours": 8.0,
+   "importance": 4.778
   },
   {
    "id": "b2846ff72843",
@@ -3823,8 +4191,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.1,
-   "importance": 4.829
+   "age_hours": 8.1,
+   "importance": 4.774
   },
   {
    "id": "f629744c7917",
@@ -3846,8 +4214,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 42.2,
-   "importance": 4.827
+   "age_hours": 44.2,
+   "importance": 4.772
   },
   {
    "id": "efc3d77a5529",
@@ -3869,8 +4237,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.3,
-   "importance": 4.825
+   "age_hours": 8.3,
+   "importance": 4.77
   },
   {
    "id": "6c976c54a799",
@@ -3892,8 +4260,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.6,
-   "importance": 4.816
+   "age_hours": 8.6,
+   "importance": 4.761
   },
   {
    "id": "3b2a80ee2e91",
@@ -3915,8 +4283,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.6,
-   "importance": 4.815
+   "age_hours": 8.6,
+   "importance": 4.76
   },
   {
    "id": "edbe107288e1",
@@ -3938,8 +4306,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.8,
-   "importance": 4.812
+   "age_hours": 8.8,
+   "importance": 4.757
   },
   {
    "id": "40ca31197ea5",
@@ -3961,8 +4329,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.8,
-   "importance": 4.811
+   "age_hours": 8.8,
+   "importance": 4.756
   },
   {
    "id": "fef044ef282e",
@@ -3984,8 +4352,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.8,
-   "importance": 4.811
+   "age_hours": 8.8,
+   "importance": 4.755
   },
   {
    "id": "923a93ee1676",
@@ -4007,8 +4375,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.8,
-   "importance": 4.81
+   "age_hours": 8.8,
+   "importance": 4.755
   },
   {
    "id": "556722e402d7",
@@ -4030,8 +4398,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 6.9,
-   "importance": 4.809
+   "age_hours": 8.9,
+   "importance": 4.754
   },
   {
    "id": "884e5dc1a8d5",
@@ -4053,8 +4421,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 42.9,
-   "importance": 4.809
+   "age_hours": 44.9,
+   "importance": 4.754
   },
   {
    "id": "58b079c4f60b",
@@ -4076,8 +4444,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 7.1,
-   "importance": 4.804
+   "age_hours": 9.1,
+   "importance": 4.748
   },
   {
    "id": "031c1df4ec03",
@@ -4099,8 +4467,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 7.1,
-   "importance": 4.803
+   "age_hours": 9.1,
+   "importance": 4.747
   },
   {
    "id": "f39e059e444b",
@@ -4122,8 +4490,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 7.2,
-   "importance": 4.799
+   "age_hours": 9.2,
+   "importance": 4.744
   },
   {
    "id": "6207f5399ca3",
@@ -4145,8 +4513,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 7.3,
-   "importance": 4.797
+   "age_hours": 9.3,
+   "importance": 4.742
   },
   {
    "id": "c51281cb009a",
@@ -4168,8 +4536,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 43.5,
-   "importance": 4.791
+   "age_hours": 45.5,
+   "importance": 4.735
   },
   {
    "id": "50a59e1aa861",
@@ -4191,8 +4559,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 7.8,
-   "importance": 4.784
+   "age_hours": 9.8,
+   "importance": 4.729
   },
   {
    "id": "3ae15a47c627",
@@ -4214,8 +4582,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.0,
-   "importance": 4.779
+   "age_hours": 10.0,
+   "importance": 4.723
   },
   {
    "id": "0a8f09c033de",
@@ -4237,8 +4605,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 44.1,
-   "importance": 4.774
+   "age_hours": 46.1,
+   "importance": 4.718
   },
   {
    "id": "ef5fd822a599",
@@ -4260,8 +4628,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.2,
-   "importance": 4.773
+   "age_hours": 10.2,
+   "importance": 4.717
   },
   {
    "id": "83deea6470f8",
@@ -4283,8 +4651,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.3,
-   "importance": 4.771
+   "age_hours": 10.2,
+   "importance": 4.715
   },
   {
    "id": "6414a8ec3ef8",
@@ -4306,8 +4674,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.3,
-   "importance": 4.769
+   "age_hours": 10.3,
+   "importance": 4.714
   },
   {
    "id": "ea13722bb676",
@@ -4329,8 +4697,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.4,
-   "importance": 4.767
+   "age_hours": 10.4,
+   "importance": 4.712
   },
   {
    "id": "590766200ed1",
@@ -4352,8 +4720,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 44.6,
-   "importance": 4.761
+   "age_hours": 46.6,
+   "importance": 4.706
   },
   {
    "id": "41f7c33c7cae",
@@ -4375,8 +4743,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.7,
-   "importance": 4.76
+   "age_hours": 10.6,
+   "importance": 4.704
   },
   {
    "id": "6e0932693c1f",
@@ -4398,8 +4766,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.8,
-   "importance": 4.757
+   "age_hours": 10.8,
+   "importance": 4.701
   },
   {
    "id": "da014c5249e0",
@@ -4421,8 +4789,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.8,
-   "importance": 4.755
+   "age_hours": 10.8,
+   "importance": 4.7
   },
   {
    "id": "c82bb8717b5e",
@@ -4444,8 +4812,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.8,
-   "importance": 4.754
+   "age_hours": 10.8,
+   "importance": 4.699
   },
   {
    "id": "22e2cf340138",
@@ -4467,8 +4835,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 8.9,
-   "importance": 4.752
+   "age_hours": 10.9,
+   "importance": 4.697
   },
   {
    "id": "0fee6cd0b6e4",
@@ -4490,8 +4858,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.0,
-   "importance": 4.751
+   "age_hours": 11.0,
+   "importance": 4.695
   },
   {
    "id": "9b001f6d8a83",
@@ -4513,8 +4881,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.1,
-   "importance": 4.748
+   "age_hours": 11.1,
+   "importance": 4.693
   },
   {
    "id": "7abf99427d75",
@@ -4536,8 +4904,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.1,
-   "importance": 4.747
+   "age_hours": 11.1,
+   "importance": 4.692
   },
   {
    "id": "6435668de333",
@@ -4559,8 +4927,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.1,
-   "importance": 4.747
+   "age_hours": 11.1,
+   "importance": 4.692
   },
   {
    "id": "304e7896c2d5",
@@ -4582,8 +4950,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.6,
-   "importance": 4.733
+   "age_hours": 11.6,
+   "importance": 4.677
   },
   {
    "id": "cfbb086270d4",
@@ -4605,8 +4973,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 9.6,
-   "importance": 4.732
+   "age_hours": 11.6,
+   "importance": 4.677
   },
   {
    "id": "c814ab7d7656",
@@ -4628,8 +4996,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 45.8,
-   "importance": 4.728
+   "age_hours": 47.8,
+   "importance": 4.673
   },
   {
    "id": "777c7d426952",
@@ -4651,8 +5019,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.3,
-   "importance": 4.714
+   "age_hours": 12.3,
+   "importance": 4.659
   },
   {
    "id": "218f170dc16c",
@@ -4674,8 +5042,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.4,
-   "importance": 4.711
+   "age_hours": 12.4,
+   "importance": 4.655
   },
   {
    "id": "31e500c0f6ad",
@@ -4697,8 +5065,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.6,
-   "importance": 4.707
+   "age_hours": 12.6,
+   "importance": 4.651
   },
   {
    "id": "2f4598bbd41c",
@@ -4720,8 +5088,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.8,
-   "importance": 4.699
+   "age_hours": 12.8,
+   "importance": 4.643
   },
   {
    "id": "ec0cdc04c8ad",
@@ -4743,8 +5111,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 10.9,
-   "importance": 4.697
+   "age_hours": 12.9,
+   "importance": 4.642
   },
   {
    "id": "077c6ce8f6cf",
@@ -4766,8 +5134,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.0,
-   "importance": 4.695
+   "age_hours": 13.0,
+   "importance": 4.639
   },
   {
    "id": "872385df16e8",
@@ -4789,8 +5157,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 47.0,
-   "importance": 4.693
+   "age_hours": 49.0,
+   "importance": 4.638
   },
   {
    "id": "00c2ef705bf8",
@@ -4812,8 +5180,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.1,
-   "importance": 4.691
+   "age_hours": 13.1,
+   "importance": 4.635
   },
   {
    "id": "399c7988a9b5",
@@ -4835,8 +5203,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.2,
-   "importance": 4.688
+   "age_hours": 13.2,
+   "importance": 4.632
   },
   {
    "id": "23cc1021b8d4",
@@ -4858,8 +5226,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.3,
-   "importance": 4.686
+   "age_hours": 13.3,
+   "importance": 4.631
   },
   {
    "id": "b29b0dfed862",
@@ -4881,8 +5249,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.5,
-   "importance": 4.681
+   "age_hours": 13.5,
+   "importance": 4.626
   },
   {
    "id": "9dceb61076ff",
@@ -4904,8 +5272,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.7,
-   "importance": 4.674
+   "age_hours": 13.7,
+   "importance": 4.618
   },
   {
    "id": "de97b1334925",
@@ -4927,8 +5295,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.8,
-   "importance": 4.673
+   "age_hours": 13.8,
+   "importance": 4.617
   },
   {
    "id": "fbd04b819d4b",
@@ -4950,8 +5318,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 11.8,
-   "importance": 4.672
+   "age_hours": 13.8,
+   "importance": 4.617
   },
   {
    "id": "dd1068b1a735",
@@ -4973,8 +5341,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.0,
-   "importance": 4.667
+   "age_hours": 14.0,
+   "importance": 4.612
   },
   {
    "id": "44cefee82a83",
@@ -4996,8 +5364,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.0,
-   "importance": 4.666
+   "age_hours": 14.0,
+   "importance": 4.61
   },
   {
    "id": "48fa14db5c33",
@@ -5019,8 +5387,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.1,
-   "importance": 4.663
+   "age_hours": 14.1,
+   "importance": 4.607
   },
   {
    "id": "7609c138bb4e",
@@ -5042,8 +5410,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.2,
-   "importance": 4.661
+   "age_hours": 14.2,
+   "importance": 4.605
   },
   {
    "id": "f67c5ece64dc",
@@ -5065,8 +5433,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.3,
-   "importance": 4.659
+   "age_hours": 14.3,
+   "importance": 4.604
   },
   {
    "id": "e040a150a507",
@@ -5088,8 +5456,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.4,
-   "importance": 4.657
+   "age_hours": 14.3,
+   "importance": 4.601
   },
   {
    "id": "8f799a8852b4",
@@ -5111,8 +5479,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.4,
-   "importance": 4.655
+   "age_hours": 14.4,
+   "importance": 4.6
   },
   {
    "id": "ce1d58d51b2c",
@@ -5134,54 +5502,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.5,
-   "importance": 4.654
-  },
-  {
-   "id": "2ff33ef96cd6",
-   "kind": "summary",
-   "headline": "Federal judge orders release of woman detained by ICE at Seattle airport",
-   "title": "U.S. Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport",
-   "summary": "U.S. District Judge Kymberly Evanson ordered the release of Sofia Larrondo Hernandez Mejia, who was detained by immigration agents at Seattle-Tacoma International Airport on November 21, 2026. Her attorney confirmed her release on December 22, 2026, following a habeas petition, after she and her father were arrested during an asylum journey.",
-   "description": "The decision comes amid wider questions about immigration detentions of noncitizens with no criminal records, with Hernandez Mejia’s father already released on bond last week after similar accusations of obstructing agents",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/news/national/zff170/article71844021.ece/alternates/LANDSCAPE_1200/iStock-174197278%202.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece",
-   "published_at": "2026-12-22T06:36:30+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 12.5,
-   "importance": 4.654
-  },
-  {
-   "id": "5e6bf225f8a0",
-   "kind": "preview",
-   "headline": "INCOIS identifies better ocean models for predicting cyclone intensification",
-   "title": "INCOIS identifies better ocean models for predicting cyclone intensification",
-   "summary": null,
-   "description": "The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/news/national/ls31s5/article71844050.ece/alternates/LANDSCAPE_1200/Representational%20Image.png",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "Science",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/cities/Hyderabad//article71840913.ece",
-   "published_at": "2026-12-22T06:35:54+00:00",
-   "fetch_status": "failed:TooManyRedirects",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 12.5,
-   "importance": 4.654
+   "age_hours": 14.5,
+   "importance": 4.599
   },
   {
    "id": "ac5fad6e7c30",
@@ -5203,8 +5525,54 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.4,
-   "importance": 4.654
+   "age_hours": 50.4,
+   "importance": 4.599
+  },
+  {
+   "id": "2ff33ef96cd6",
+   "kind": "summary",
+   "headline": "Federal judge orders release of woman detained by ICE at Seattle airport",
+   "title": "U.S. Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport",
+   "summary": "U.S. District Judge Kymberly Evanson ordered the release of Sofia Larrondo Hernandez Mejia, who was detained by immigration agents at Seattle-Tacoma International Airport on November 21, 2026. Her attorney confirmed her release on December 22, 2026, following a habeas petition, after she and her father were arrested during an asylum journey.",
+   "description": "The decision comes amid wider questions about immigration detentions of noncitizens with no criminal records, with Hernandez Mejia’s father already released on bond last week after similar accusations of obstructing agents",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/news/national/zff170/article71844021.ece/alternates/LANDSCAPE_1200/iStock-174197278%202.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece",
+   "published_at": "2026-12-22T06:36:30+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 14.5,
+   "importance": 4.598
+  },
+  {
+   "id": "5e6bf225f8a0",
+   "kind": "preview",
+   "headline": "INCOIS identifies better ocean models for predicting cyclone intensification",
+   "title": "INCOIS identifies better ocean models for predicting cyclone intensification",
+   "summary": null,
+   "description": "The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/news/national/ls31s5/article71844050.ece/alternates/LANDSCAPE_1200/Representational%20Image.png",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "Science",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/cities/Hyderabad//article71840913.ece",
+   "published_at": "2026-12-22T06:35:54+00:00",
+   "fetch_status": "failed:TooManyRedirects",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 14.5,
+   "importance": 4.598
   },
   {
    "id": "d97f086662d9",
@@ -5226,8 +5594,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.6,
-   "importance": 4.649
+   "age_hours": 50.6,
+   "importance": 4.593
   },
   {
    "id": "e0e4934c282a",
@@ -5249,8 +5617,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.9,
-   "importance": 4.642
+   "age_hours": 14.9,
+   "importance": 4.586
   },
   {
    "id": "b7d8363d4df0",
@@ -5272,8 +5640,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 12.9,
-   "importance": 4.641
+   "age_hours": 14.9,
+   "importance": 4.586
   },
   {
    "id": "7ce3f570bbe2",
@@ -5295,8 +5663,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.2,
-   "importance": 4.635
+   "age_hours": 51.1,
+   "importance": 4.579
   },
   {
    "id": "302c5af106d8",
@@ -5318,8 +5686,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.2,
-   "importance": 4.634
+   "age_hours": 51.2,
+   "importance": 4.579
   },
   {
    "id": "7b3a43dc94cc",
@@ -5341,8 +5709,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.4,
-   "importance": 4.627
+   "age_hours": 15.4,
+   "importance": 4.572
   },
   {
    "id": "1441e56558b8",
@@ -5364,8 +5732,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.5,
-   "importance": 4.625
+   "age_hours": 15.5,
+   "importance": 4.57
   },
   {
    "id": "d7b438d5f337",
@@ -5387,8 +5755,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.5,
-   "importance": 4.624
+   "age_hours": 15.5,
+   "importance": 4.569
   },
   {
    "id": "7140c7508130",
@@ -5410,8 +5778,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.6,
-   "importance": 4.623
+   "age_hours": 15.6,
+   "importance": 4.568
   },
   {
    "id": "34c960cebdbd",
@@ -5433,8 +5801,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.6,
-   "importance": 4.622
+   "age_hours": 15.6,
+   "importance": 4.567
   },
   {
    "id": "59cab778874a",
@@ -5456,8 +5824,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.8,
-   "importance": 4.616
+   "age_hours": 15.8,
+   "importance": 4.56
   },
   {
    "id": "f8b703408340",
@@ -5479,8 +5847,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 13.9,
-   "importance": 4.615
+   "age_hours": 15.9,
+   "importance": 4.559
   },
   {
    "id": "89834220780e",
@@ -5502,31 +5870,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.0,
-   "importance": 4.612
-  },
-  {
-   "id": "0d4f23a30664",
-   "kind": "summary",
-   "headline": "U.S. Senate passes three chip export bills amid trade tensions",
-   "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-   "summary": "United States senators on December 20, 2026, approved three bills to tighten chip export controls following a scandal involving Nvidia Corporation chief Jensen Huang. The legislation, which faces opposition from China and concerns from European allies like the Netherlands, must now be voted on by the House of Representatives before the congressional session ends.",
-   "description": "If the House does not pass the three bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January, following the November midterm elections",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/fdd4ns/article71839034.ece/alternates/LANDSCAPE_1200/2026-12-17T161039Z_1863381838_RC2038AOR17F_RTRMADP_3_NVIDIA-STOCKS.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "Tech",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-   "published_at": "2026-12-20T17:05:31+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 50.0,
-   "importance": 4.612
+   "age_hours": 16.0,
+   "importance": 4.557
   },
   {
    "id": "92e84542575b",
@@ -5548,8 +5893,31 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.0,
-   "importance": 4.611
+   "age_hours": 16.0,
+   "importance": 4.556
+  },
+  {
+   "id": "0d4f23a30664",
+   "kind": "summary",
+   "headline": "U.S. Senate passes three chip export bills amid trade tensions",
+   "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+   "summary": "United States senators on December 20, 2026, approved three bills to tighten chip export controls following a scandal involving Nvidia Corporation chief Jensen Huang. The legislation, which faces opposition from China and concerns from European allies like the Netherlands, must now be voted on by the House of Representatives before the congressional session ends.",
+   "description": "If the House does not pass the three bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January, following the November midterm elections",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/fdd4ns/article71839034.ece/alternates/LANDSCAPE_1200/2026-12-17T161039Z_1863381838_RC2038AOR17F_RTRMADP_3_NVIDIA-STOCKS.JPG",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "Tech",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+   "published_at": "2026-12-20T17:05:31+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 52.0,
+   "importance": 4.556
   },
   {
    "id": "8e2db4cf46da",
@@ -5571,8 +5939,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.1,
-   "importance": 4.609
+   "age_hours": 16.1,
+   "importance": 4.554
   },
   {
    "id": "56cce0771cbb",
@@ -5594,8 +5962,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.2,
-   "importance": 4.605
+   "age_hours": 16.2,
+   "importance": 4.55
   },
   {
    "id": "48697224d7ca",
@@ -5617,8 +5985,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.3,
-   "importance": 4.603
+   "age_hours": 52.3,
+   "importance": 4.548
   },
   {
    "id": "0dbdba3f898c",
@@ -5640,8 +6008,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.4,
-   "importance": 4.6
+   "age_hours": 16.4,
+   "importance": 4.545
   },
   {
    "id": "292927023aef",
@@ -5663,8 +6031,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.4,
-   "importance": 4.6
+   "age_hours": 16.4,
+   "importance": 4.545
   },
   {
    "id": "1d764f5995c6",
@@ -5686,8 +6054,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.4,
-   "importance": 4.6
+   "age_hours": 16.4,
+   "importance": 4.544
   },
   {
    "id": "83090550c711",
@@ -5709,8 +6077,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.4,
-   "importance": 4.6
+   "age_hours": 16.4,
+   "importance": 4.544
   },
   {
    "id": "cba497d5d6ff",
@@ -5732,8 +6100,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.5,
-   "importance": 4.596
+   "age_hours": 16.5,
+   "importance": 4.541
   },
   {
    "id": "65b9a6049e2e",
@@ -5755,8 +6123,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.6,
-   "importance": 4.596
+   "age_hours": 52.6,
+   "importance": 4.54
   },
   {
    "id": "bbf69702ba44",
@@ -5778,8 +6146,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.6,
-   "importance": 4.594
+   "age_hours": 16.6,
+   "importance": 4.539
   },
   {
    "id": "56f5d6f99cbe",
@@ -5801,8 +6169,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.7,
-   "importance": 4.592
+   "age_hours": 52.7,
+   "importance": 4.537
   },
   {
    "id": "7ae478d27394",
@@ -5824,8 +6192,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.7,
-   "importance": 4.591
+   "age_hours": 52.7,
+   "importance": 4.536
   },
   {
    "id": "e304836074b9",
@@ -5847,8 +6215,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.8,
-   "importance": 4.59
+   "age_hours": 52.8,
+   "importance": 4.534
   },
   {
    "id": "8c32ff6a6c13",
@@ -5870,8 +6238,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.8,
-   "importance": 4.589
+   "age_hours": 16.8,
+   "importance": 4.533
   },
   {
    "id": "ab997ecfbc09",
@@ -5893,8 +6261,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 14.9,
-   "importance": 4.587
+   "age_hours": 16.9,
+   "importance": 4.532
   },
   {
    "id": "4453587046a5",
@@ -5916,8 +6284,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.0,
-   "importance": 4.584
+   "age_hours": 17.0,
+   "importance": 4.529
   },
   {
    "id": "7c762eaab092",
@@ -5939,8 +6307,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.0,
-   "importance": 4.582
+   "age_hours": 17.0,
+   "importance": 4.527
   },
   {
    "id": "e2df62bb738a",
@@ -5962,8 +6330,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.0,
-   "importance": 4.582
+   "age_hours": 53.0,
+   "importance": 4.527
   },
   {
    "id": "6894949529e8",
@@ -5985,8 +6353,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.1,
-   "importance": 4.581
+   "age_hours": 17.1,
+   "importance": 4.525
   },
   {
    "id": "c11a58156891",
@@ -6008,8 +6376,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.1,
-   "importance": 4.581
+   "age_hours": 17.1,
+   "importance": 4.525
   },
   {
    "id": "222884ff4382",
@@ -6031,8 +6399,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.1,
-   "importance": 4.58
+   "age_hours": 17.1,
+   "importance": 4.525
   },
   {
    "id": "f4c7b040c8cb",
@@ -6054,8 +6422,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.1,
-   "importance": 4.58
+   "age_hours": 53.1,
+   "importance": 4.525
   },
   {
    "id": "6bb29fb7701a",
@@ -6077,8 +6445,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.1,
-   "importance": 4.579
+   "age_hours": 53.1,
+   "importance": 4.524
   },
   {
    "id": "6cb550c0f957",
@@ -6100,8 +6468,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.2,
-   "importance": 4.576
+   "age_hours": 17.2,
+   "importance": 4.521
   },
   {
    "id": "0698c261e38a",
@@ -6123,8 +6491,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.4,
-   "importance": 4.572
+   "age_hours": 17.4,
+   "importance": 4.517
   },
   {
    "id": "f804715ae072",
@@ -6146,8 +6514,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.5,
-   "importance": 4.57
+   "age_hours": 17.5,
+   "importance": 4.515
   },
   {
    "id": "f5705f2c18b1",
@@ -6169,8 +6537,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.5,
-   "importance": 4.569
+   "age_hours": 17.5,
+   "importance": 4.514
   },
   {
    "id": "9e3fca34ef19",
@@ -6192,8 +6560,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.5,
-   "importance": 4.568
+   "age_hours": 17.5,
+   "importance": 4.513
   },
   {
    "id": "984e92b4d8ba",
@@ -6215,8 +6583,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.6,
-   "importance": 4.567
+   "age_hours": 53.6,
+   "importance": 4.512
   },
   {
    "id": "7aef22e40803",
@@ -6238,8 +6606,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.7,
-   "importance": 4.565
+   "age_hours": 17.7,
+   "importance": 4.509
   },
   {
    "id": "9c0d3d6f28ba",
@@ -6261,8 +6629,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.8,
-   "importance": 4.561
+   "age_hours": 53.8,
+   "importance": 4.506
   },
   {
    "id": "2572fbc67bb5",
@@ -6284,8 +6652,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 15.9,
-   "importance": 4.557
+   "age_hours": 17.9,
+   "importance": 4.502
   },
   {
    "id": "4eddfab63706",
@@ -6307,77 +6675,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 52.1,
-   "importance": 4.553
-  },
-  {
-   "id": "b09918d89a4d",
-   "kind": "summary",
-   "headline": "US Congress passes legislation banning prediction market bets on deaths",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "summary": "The United States Congress approved the Death Bets Act on Monday, prohibiting federally regulated prediction markets from offering wagers on wars, assassinations, and events dependent on human mortality. The legislation, which awaits President Donald Trump's signature, targets firms under the Commodity Futures Trading Commission following controversial trades tied to military operations, including the capture of former Venezuelan President Nicol¡s Maduro.",
-   "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "long": false,
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-   "video_url": null,
-   "source": "BBC",
-   "section": "World",
-   "category": "Tech",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-22T02:55:57+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 16.1,
-   "importance": 4.552
-  },
-  {
-   "id": "71cb65c3a8e6",
-   "kind": "summary",
-   "headline": "Delhi Transport Corporation bus crashes into vehicles and pedestrians, killing eight",
-   "title": "‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi",
-   "summary": "At least eight people were killed and over 30 others injured after a speeding Delhi Transport Corporation bus ploughed into multiple vehicles and pedestrians waiting at a traffic signal on MB Road in south Delhi. Eyewitnesses reported that the vehicle appeared out of control before crashing into a wall. The Delhi Police confirmed that the incident occurred on December 21, 2026, involving a bus operating on Route 440.",
-   "description": "An advocate who witnessed the crash from his scooter joined locals in rescuing victims, while schoolchildren travelling in the bus were thrown against one another as it rammed into a wall near Hamdard red light.",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/w91fg5/article71842007.ece/alternates/LANDSCAPE_1200/20261221660L.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece",
-   "published_at": "2026-12-22T02:55:50+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 16.1,
-   "importance": 4.552
-  },
-  {
-   "id": "6fab470931c4",
-   "kind": "summary",
-   "headline": "Enforcement Directorate freezes 1,424 bank accounts linked to cross-border drug money",
-   "title": "ED freezes 1,424 bank accounts linked to drug money",
-   "summary": "The Enforcement Directorate filed prosecution complaints under the Prevention of Money Laundering Act against 10 arrested individuals following an anti-narcotics crackdown conducted in October 2026. According to the agency, authorities operating in Manipur, Mizoram, Assam, and other regions traced approximately 783 crore rupees in illicit funds and froze 1,424 bank accounts. The network smuggled heroin, brown sugar, and methamphetamine from Myanmar into India.",
-   "description": "The Enforcement Directorate also secured assets worth ₹74 crore in three cross-border “narco-hawala” cases of Manipur and Mizoram",
-   "long": false,
-   "image": null,
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/ed-freezes-1424-bank-accounts-linked-to-drug-money/article71842013.ece",
-   "published_at": "2026-12-22T02:55:38+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 16.1,
-   "importance": 4.552
+   "age_hours": 54.1,
+   "importance": 4.498
   },
   {
    "id": "756e2913ea39",
@@ -6399,8 +6698,77 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 52.1,
-   "importance": 4.552
+   "age_hours": 54.1,
+   "importance": 4.497
+  },
+  {
+   "id": "b09918d89a4d",
+   "kind": "summary",
+   "headline": "US Congress passes legislation banning prediction market bets on deaths",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "The United States Congress approved the Death Bets Act on Monday, prohibiting federally regulated prediction markets from offering wagers on wars, assassinations, and events dependent on human mortality. The legislation, which awaits President Donald Trump's signature, targets firms under the Commodity Futures Trading Commission following controversial trades tied to military operations, including the capture of former Venezuelan President Nicol¡s Maduro.",
+   "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "Tech",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-22T02:55:57+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 18.1,
+   "importance": 4.496
+  },
+  {
+   "id": "71cb65c3a8e6",
+   "kind": "summary",
+   "headline": "Delhi Transport Corporation bus crashes into vehicles and pedestrians, killing eight",
+   "title": "‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi",
+   "summary": "At least eight people were killed and over 30 others injured after a speeding Delhi Transport Corporation bus ploughed into multiple vehicles and pedestrians waiting at a traffic signal on MB Road in south Delhi. Eyewitnesses reported that the vehicle appeared out of control before crashing into a wall. The Delhi Police confirmed that the incident occurred on December 21, 2026, involving a bus operating on Route 440.",
+   "description": "An advocate who witnessed the crash from his scooter joined locals in rescuing victims, while schoolchildren travelling in the bus were thrown against one another as it rammed into a wall near Hamdard red light.",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/w91fg5/article71842007.ece/alternates/LANDSCAPE_1200/20261221660L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece",
+   "published_at": "2026-12-22T02:55:50+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 18.1,
+   "importance": 4.496
+  },
+  {
+   "id": "6fab470931c4",
+   "kind": "summary",
+   "headline": "Enforcement Directorate freezes 1,424 bank accounts linked to cross-border drug money",
+   "title": "ED freezes 1,424 bank accounts linked to drug money",
+   "summary": "The Enforcement Directorate filed prosecution complaints under the Prevention of Money Laundering Act against 10 arrested individuals following an anti-narcotics crackdown conducted in October 2026. According to the agency, authorities operating in Manipur, Mizoram, Assam, and other regions traced approximately 783 crore rupees in illicit funds and froze 1,424 bank accounts. The network smuggled heroin, brown sugar, and methamphetamine from Myanmar into India.",
+   "description": "The Enforcement Directorate also secured assets worth ₹74 crore in three cross-border “narco-hawala” cases of Manipur and Mizoram",
+   "long": false,
+   "image": null,
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/ed-freezes-1424-bank-accounts-linked-to-drug-money/article71842013.ece",
+   "published_at": "2026-12-22T02:55:38+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 18.1,
+   "importance": 4.496
   },
   {
    "id": "9c7b1581e79b",
@@ -6422,8 +6790,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 52.2,
-   "importance": 4.55
+   "age_hours": 54.2,
+   "importance": 4.494
   },
   {
    "id": "7b7eedd96f68",
@@ -6445,8 +6813,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 16.5,
-   "importance": 4.541
+   "age_hours": 18.5,
+   "importance": 4.486
   },
   {
    "id": "2896fe1c5318",
@@ -6468,8 +6836,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 16.7,
-   "importance": 4.537
+   "age_hours": 18.7,
+   "importance": 4.482
   },
   {
    "id": "63747c7fb7a4",
@@ -6491,8 +6859,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 16.8,
-   "importance": 4.534
+   "age_hours": 18.8,
+   "importance": 4.479
   },
   {
    "id": "85cd3a6961e5",
@@ -6514,8 +6882,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.5,
-   "importance": 4.514
+   "age_hours": 55.5,
+   "importance": 4.459
   },
   {
    "id": "0e447a0fb9d0",
@@ -6537,8 +6905,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 17.6,
-   "importance": 4.512
+   "age_hours": 19.5,
+   "importance": 4.457
   },
   {
    "id": "3139adef746f",
@@ -6560,8 +6928,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 17.6,
-   "importance": 4.512
+   "age_hours": 19.6,
+   "importance": 4.457
   },
   {
    "id": "d7aa878fb6ab",
@@ -6583,8 +6951,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.8,
-   "importance": 4.504
+   "age_hours": 55.8,
+   "importance": 4.449
   },
   {
    "id": "4b926d907779",
@@ -6606,8 +6974,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.0,
-   "importance": 4.501
+   "age_hours": 55.9,
+   "importance": 4.446
   },
   {
    "id": "63fbb8f76401",
@@ -6629,8 +6997,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.0,
-   "importance": 4.501
+   "age_hours": 56.0,
+   "importance": 4.445
   },
   {
    "id": "dc6005ebfbf1",
@@ -6652,8 +7020,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 18.3,
-   "importance": 4.493
+   "age_hours": 20.3,
+   "importance": 4.437
   },
   {
    "id": "c69c5267186f",
@@ -6675,8 +7043,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.3,
-   "importance": 4.492
+   "age_hours": 56.3,
+   "importance": 4.437
   },
   {
    "id": "9dbd2db6a283",
@@ -6698,8 +7066,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 18.5,
-   "importance": 4.486
+   "age_hours": 20.5,
+   "importance": 4.431
   },
   {
    "id": "04535a06299b",
@@ -6721,8 +7089,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.6,
-   "importance": 4.484
+   "age_hours": 56.6,
+   "importance": 4.429
   },
   {
    "id": "5934480a6e8a",
@@ -6744,8 +7112,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.2,
-   "importance": 4.467
+   "age_hours": 57.2,
+   "importance": 4.412
   },
   {
    "id": "f12bded474b5",
@@ -6767,8 +7135,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.2,
-   "importance": 4.466
+   "age_hours": 57.2,
+   "importance": 4.41
   },
   {
    "id": "b35f4edd3578",
@@ -6790,8 +7158,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 19.4,
-   "importance": 4.462
+   "age_hours": 21.4,
+   "importance": 4.407
   },
   {
    "id": "b77423f877a1",
@@ -6813,8 +7181,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.7,
-   "importance": 4.453
+   "age_hours": 57.7,
+   "importance": 4.398
   },
   {
    "id": "de9754eb250f",
@@ -6836,8 +7204,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.7,
-   "importance": 4.453
+   "age_hours": 57.7,
+   "importance": 4.398
   },
   {
    "id": "1d0b3932261f",
@@ -6859,8 +7227,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 20.0,
-   "importance": 4.444
+   "age_hours": 22.0,
+   "importance": 4.388
   },
   {
    "id": "798338394159",
@@ -6882,8 +7250,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 20.3,
-   "importance": 4.437
+   "age_hours": 22.3,
+   "importance": 4.381
   },
   {
    "id": "ff0e1fcae7d9",
@@ -6905,8 +7273,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 20.3,
-   "importance": 4.436
+   "age_hours": 22.3,
+   "importance": 4.381
   },
   {
    "id": "8fa6fff73df0",
@@ -6928,8 +7296,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 56.4,
-   "importance": 4.432
+   "age_hours": 58.4,
+   "importance": 4.377
   },
   {
    "id": "da5a58c3b1bf",
@@ -6951,8 +7319,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 56.6,
-   "importance": 4.429
+   "age_hours": 58.6,
+   "importance": 4.374
   },
   {
    "id": "2621dfe6c826",
@@ -6974,8 +7342,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 21.5,
-   "importance": 4.404
+   "age_hours": 23.4,
+   "importance": 4.349
   },
   {
    "id": "c284f2024085",
@@ -6997,8 +7365,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 21.6,
-   "importance": 4.4
+   "age_hours": 23.6,
+   "importance": 4.345
   },
   {
    "id": "de54190d9162",
@@ -7020,8 +7388,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.7,
-   "importance": 4.398
+   "age_hours": 59.7,
+   "importance": 4.343
   },
   {
    "id": "9b2184ac9655",
@@ -7043,8 +7411,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 21.7,
-   "importance": 4.397
+   "age_hours": 23.7,
+   "importance": 4.341
   },
   {
    "id": "5252fb6c2547",
@@ -7066,8 +7434,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.8,
-   "importance": 4.394
+   "age_hours": 59.8,
+   "importance": 4.339
   },
   {
    "id": "cf69c215a4cc",
@@ -7089,8 +7457,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.8,
-   "importance": 4.394
+   "age_hours": 59.8,
+   "importance": 4.338
   },
   {
    "id": "14944d1122cf",
@@ -7112,8 +7480,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.9,
-   "importance": 4.392
+   "age_hours": 59.9,
+   "importance": 4.336
   },
   {
    "id": "66a6148009e1",
@@ -7135,8 +7503,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 22.0,
-   "importance": 4.389
+   "age_hours": 24.0,
+   "importance": 4.334
   },
   {
    "id": "39952ec219fc",
@@ -7158,8 +7526,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 22.1,
-   "importance": 4.386
+   "age_hours": 24.1,
+   "importance": 4.331
   },
   {
    "id": "ae4c7785fd17",
@@ -7181,8 +7549,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 22.2,
-   "importance": 4.382
+   "age_hours": 24.2,
+   "importance": 4.327
   },
   {
    "id": "e45b3f03b193",
@@ -7204,8 +7572,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 22.6,
-   "importance": 4.372
+   "age_hours": 24.6,
+   "importance": 4.317
   },
   {
    "id": "58a413bbef93",
@@ -7227,8 +7595,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 58.7,
-   "importance": 4.369
+   "age_hours": 60.7,
+   "importance": 4.314
   },
   {
    "id": "f9eb4e12e16f",
@@ -7250,8 +7618,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 58.7,
-   "importance": 4.369
+   "age_hours": 60.7,
+   "importance": 4.313
   },
   {
    "id": "5224b595ea94",
@@ -7273,8 +7641,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 23.1,
-   "importance": 4.36
+   "age_hours": 25.0,
+   "importance": 4.304
   },
   {
    "id": "b117c227de1f",
@@ -7296,8 +7664,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 23.4,
-   "importance": 4.351
+   "age_hours": 25.4,
+   "importance": 4.296
   },
   {
    "id": "0817c185ec86",
@@ -7319,8 +7687,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 23.8,
-   "importance": 4.338
+   "age_hours": 25.8,
+   "importance": 4.283
   },
   {
    "id": "afc52209e1df",
@@ -7342,8 +7710,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 23.9,
-   "importance": 4.335
+   "age_hours": 25.9,
+   "importance": 4.279
   },
   {
    "id": "efab199cb528",
@@ -7365,8 +7733,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.0,
-   "importance": 4.334
+   "age_hours": 26.0,
+   "importance": 4.279
   },
   {
    "id": "de474ed404f4",
@@ -7388,8 +7756,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.0,
-   "importance": 4.334
+   "age_hours": 62.0,
+   "importance": 4.278
   },
   {
    "id": "ea68ebb279c8",
@@ -7411,8 +7779,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.1,
-   "importance": 4.33
+   "age_hours": 62.1,
+   "importance": 4.275
   },
   {
    "id": "d4499cd063ae",
@@ -7434,8 +7802,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.4,
-   "importance": 4.323
+   "age_hours": 26.4,
+   "importance": 4.267
   },
   {
    "id": "5623b415933b",
@@ -7457,8 +7825,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.7,
-   "importance": 4.315
+   "age_hours": 26.6,
+   "importance": 4.26
   },
   {
    "id": "50bcbae8e45e",
@@ -7480,8 +7848,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.7,
-   "importance": 4.313
+   "age_hours": 26.7,
+   "importance": 4.257
   },
   {
    "id": "e40616197ea6",
@@ -7503,8 +7871,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.7,
-   "importance": 4.313
+   "age_hours": 62.7,
+   "importance": 4.257
   },
   {
    "id": "3ab3237ffe16",
@@ -7526,8 +7894,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.9,
-   "importance": 4.308
+   "age_hours": 26.9,
+   "importance": 4.252
   },
   {
    "id": "728dfd2c1bba",
@@ -7549,8 +7917,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 24.9,
-   "importance": 4.308
+   "age_hours": 26.9,
+   "importance": 4.252
   },
   {
    "id": "e86d7c31ba0e",
@@ -7572,8 +7940,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 25.1,
-   "importance": 4.303
+   "age_hours": 27.1,
+   "importance": 4.248
   },
   {
    "id": "5e89b036eb4c",
@@ -7595,8 +7963,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.4,
-   "importance": 4.295
+   "age_hours": 63.4,
+   "importance": 4.24
   },
   {
    "id": "1c2f055f512e",
@@ -7618,8 +7986,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 25.4,
-   "importance": 4.294
+   "age_hours": 27.4,
+   "importance": 4.238
   },
   {
    "id": "36cd3b9ea20f",
@@ -7641,8 +8009,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 25.5,
-   "importance": 4.291
+   "age_hours": 27.5,
+   "importance": 4.235
   },
   {
    "id": "7f898c325a64",
@@ -7664,8 +8032,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.7,
-   "importance": 4.286
+   "age_hours": 63.7,
+   "importance": 4.231
   },
   {
    "id": "a65fa360d9f3",
@@ -7687,8 +8055,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 25.8,
-   "importance": 4.285
+   "age_hours": 27.7,
+   "importance": 4.229
   },
   {
    "id": "5c4a80a9c7a8",
@@ -7710,8 +8078,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.8,
-   "importance": 4.284
+   "age_hours": 63.8,
+   "importance": 4.229
   },
   {
    "id": "b1bee63f96ae",
@@ -7733,8 +8101,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 25.8,
-   "importance": 4.283
+   "age_hours": 27.8,
+   "importance": 4.228
   },
   {
    "id": "24bfab7780be",
@@ -7756,8 +8124,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.1,
-   "importance": 4.275
+   "age_hours": 28.1,
+   "importance": 4.22
   },
   {
    "id": "b60d64509996",
@@ -7779,8 +8147,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.1,
-   "importance": 4.274
+   "age_hours": 28.1,
+   "importance": 4.219
   },
   {
    "id": "1867f05833b7",
@@ -7802,8 +8170,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.2,
-   "importance": 4.272
+   "age_hours": 28.2,
+   "importance": 4.217
   },
   {
    "id": "72daa5a283f9",
@@ -7825,8 +8193,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.2,
-   "importance": 4.272
+   "age_hours": 28.2,
+   "importance": 4.216
   },
   {
    "id": "c54d08b20876",
@@ -7848,8 +8216,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.2,
-   "importance": 4.272
+   "age_hours": 28.2,
+   "importance": 4.216
   },
   {
    "id": "5b7a6c821a6a",
@@ -7871,8 +8239,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.3,
-   "importance": 4.27
+   "age_hours": 28.3,
+   "importance": 4.215
   },
   {
    "id": "16ab0aed25cd",
@@ -7894,8 +8262,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.4,
-   "importance": 4.268
+   "age_hours": 28.4,
+   "importance": 4.212
   },
   {
    "id": "0a5bdfec3760",
@@ -7917,8 +8285,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.5,
-   "importance": 4.264
+   "age_hours": 28.5,
+   "importance": 4.209
   },
   {
    "id": "d8b0a3b2d590",
@@ -7940,8 +8308,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 62.6,
-   "importance": 4.261
+   "age_hours": 64.6,
+   "importance": 4.206
   },
   {
    "id": "6ff3d4f22fdf",
@@ -7963,8 +8331,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.7,
-   "importance": 4.26
+   "age_hours": 28.6,
+   "importance": 4.204
   },
   {
    "id": "ff2f165eb5ed",
@@ -7986,8 +8354,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.7,
-   "importance": 4.26
+   "age_hours": 28.6,
+   "importance": 4.204
   },
   {
    "id": "4e3649da5b76",
@@ -8009,8 +8377,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.7,
-   "importance": 4.257
+   "age_hours": 28.7,
+   "importance": 4.202
   },
   {
    "id": "2d79cb8c721a",
@@ -8032,8 +8400,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.8,
-   "importance": 4.257
+   "age_hours": 28.7,
+   "importance": 4.201
   },
   {
    "id": "f187b8b56da7",
@@ -8055,8 +8423,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.8,
-   "importance": 4.256
+   "age_hours": 28.8,
+   "importance": 4.201
   },
   {
    "id": "39d0a9ab9607",
@@ -8078,8 +8446,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.9,
-   "importance": 4.253
+   "age_hours": 28.9,
+   "importance": 4.198
   },
   {
    "id": "cbff04026411",
@@ -8101,8 +8469,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.9,
-   "importance": 4.252
+   "age_hours": 28.9,
+   "importance": 4.197
   },
   {
    "id": "1a4b6003b267",
@@ -8124,8 +8492,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 26.9,
-   "importance": 4.252
+   "age_hours": 28.9,
+   "importance": 4.197
   },
   {
    "id": "2e4cca3a8e82",
@@ -8147,8 +8515,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.0,
-   "importance": 4.25
+   "age_hours": 29.0,
+   "importance": 4.195
   },
   {
    "id": "3675aeae816b",
@@ -8170,8 +8538,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 63.2,
-   "importance": 4.246
+   "age_hours": 65.1,
+   "importance": 4.19
   },
   {
    "id": "d7b9baaca99b",
@@ -8193,8 +8561,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.2,
-   "importance": 4.243
+   "age_hours": 29.2,
+   "importance": 4.188
   },
   {
    "id": "ad3de34c2dc3",
@@ -8216,8 +8584,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.4,
-   "importance": 4.238
+   "age_hours": 29.4,
+   "importance": 4.183
   },
   {
    "id": "7a99c7c8e0ed",
@@ -8239,8 +8607,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.5,
-   "importance": 4.236
+   "age_hours": 29.5,
+   "importance": 4.181
   },
   {
    "id": "0c611ca3c5f5",
@@ -8262,8 +8630,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.5,
-   "importance": 4.236
+   "age_hours": 29.5,
+   "importance": 4.181
   },
   {
    "id": "64dcdf56d495",
@@ -8285,8 +8653,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.5,
-   "importance": 4.235
+   "age_hours": 29.5,
+   "importance": 4.18
   },
   {
    "id": "a90f889e6499",
@@ -8308,8 +8676,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.6,
-   "importance": 4.234
+   "age_hours": 29.6,
+   "importance": 4.179
   },
   {
    "id": "6db6e1622110",
@@ -8331,8 +8699,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.6,
-   "importance": 4.234
+   "age_hours": 29.6,
+   "importance": 4.178
   },
   {
    "id": "28bec848f7d9",
@@ -8354,8 +8722,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.7,
-   "importance": 4.231
+   "age_hours": 29.7,
+   "importance": 4.176
   },
   {
    "id": "3f67e76cd170",
@@ -8377,8 +8745,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.7,
-   "importance": 4.231
+   "age_hours": 29.7,
+   "importance": 4.176
   },
   {
    "id": "3c583b50bfdc",
@@ -8400,8 +8768,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.7,
-   "importance": 4.23
+   "age_hours": 29.7,
+   "importance": 4.174
   },
   {
    "id": "0205dfd0b345",
@@ -8423,8 +8791,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 27.7,
-   "importance": 4.23
+   "age_hours": 29.7,
+   "importance": 4.174
   },
   {
    "id": "ba5f4071f622",
@@ -8446,8 +8814,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 28.2,
-   "importance": 4.216
+   "age_hours": 30.2,
+   "importance": 4.161
   },
   {
    "id": "2f1d3d3d6078",
@@ -8469,8 +8837,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 28.6,
-   "importance": 4.206
+   "age_hours": 30.6,
+   "importance": 4.15
   },
   {
    "id": "502d62eb59e8",
@@ -8492,8 +8860,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 64.8,
-   "importance": 4.199
+   "age_hours": 66.8,
+   "importance": 4.144
   },
   {
    "id": "295b2b6b94e0",
@@ -8515,8 +8883,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.0,
-   "importance": 4.193
+   "age_hours": 31.0,
+   "importance": 4.138
   },
   {
    "id": "4803cad61b4b",
@@ -8538,8 +8906,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 65.1,
-   "importance": 4.193
+   "age_hours": 67.0,
+   "importance": 4.138
   },
   {
    "id": "130099018c78",
@@ -8561,8 +8929,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.1,
-   "importance": 4.192
+   "age_hours": 31.1,
+   "importance": 4.137
   },
   {
    "id": "78d2d8e2405c",
@@ -8584,8 +8952,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.1,
-   "importance": 4.192
+   "age_hours": 31.1,
+   "importance": 4.136
   },
   {
    "id": "27c89ffe7a5a",
@@ -8607,8 +8975,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.6,
-   "importance": 4.177
+   "age_hours": 31.6,
+   "importance": 4.121
   },
   {
    "id": "abe8590a23ce",
@@ -8630,8 +8998,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 65.7,
-   "importance": 4.175
+   "age_hours": 67.7,
+   "importance": 4.119
   },
   {
    "id": "95919b90a969",
@@ -8653,8 +9021,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.8,
-   "importance": 4.172
+   "age_hours": 31.8,
+   "importance": 4.117
   },
   {
    "id": "448a0127046b",
@@ -8676,8 +9044,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 29.9,
-   "importance": 4.169
+   "age_hours": 31.9,
+   "importance": 4.113
   },
   {
    "id": "68c077cb55ee",
@@ -8699,8 +9067,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 30.0,
-   "importance": 4.165
+   "age_hours": 32.0,
+   "importance": 4.11
   },
   {
    "id": "5b2b0442969a",
@@ -8722,8 +9090,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 66.8,
-   "importance": 4.145
+   "age_hours": 68.8,
+   "importance": 4.089
   },
   {
    "id": "53a700686b76",
@@ -8745,8 +9113,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 30.9,
-   "importance": 4.143
+   "age_hours": 32.8,
+   "importance": 4.088
   },
   {
    "id": "afdf58e7eeda",
@@ -8768,8 +9136,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 30.9,
-   "importance": 4.143
+   "age_hours": 32.9,
+   "importance": 4.087
   },
   {
    "id": "b37b99fef1cf",
@@ -8791,8 +9159,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 67.0,
-   "importance": 4.139
+   "age_hours": 69.0,
+   "importance": 4.084
   },
   {
    "id": "00aabd9e5636",
@@ -8814,8 +9182,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 67.0,
-   "importance": 4.139
+   "age_hours": 69.0,
+   "importance": 4.084
   },
   {
    "id": "de30bba27f45",
@@ -8837,8 +9205,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.3,
-   "importance": 4.131
+   "age_hours": 33.3,
+   "importance": 4.076
   },
   {
    "id": "849de37fa61d",
@@ -8860,31 +9228,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 67.3,
-   "importance": 4.131
-  },
-  {
-   "id": "08e45f22c36a",
-   "kind": "summary",
-   "headline": "Iran claims United States is arming dissidents amid ongoing bilateral conflict",
-   "title": "Iran claims the US is arming dissidents. Is it true?",
-   "summary": "Iranian state broadcaster IRIB reported that the Ministry of Intelligence seized nearly 500 smuggled weapons over the past month, alleging continued American support for insurgents. While the United States has previously made mixed statements regarding weapon supplies to opposition groups, experts remain divided on civilian involvement, and critics dismiss the latest claims as disinformation used to justify domestic crackdowns.",
-   "description": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-12T180253Z_460060072_RC2PZIA6MVX7_RTRMADP_3_IRAN-ECONOMY-PROTESTS-1768300088.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "analysis",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-   "published_at": "2026-12-19T23:44:32+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 67.3,
-   "importance": 4.13
+   "age_hours": 69.3,
+   "importance": 4.075
   },
   {
    "id": "f7d91e18e7ff",
@@ -8906,8 +9251,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.3,
-   "importance": 4.129
+   "age_hours": 33.3,
+   "importance": 4.074
   },
   {
    "id": "46c6b1568815",
@@ -8929,8 +9274,31 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.4,
-   "importance": 4.129
+   "age_hours": 33.3,
+   "importance": 4.074
+  },
+  {
+   "id": "08e45f22c36a",
+   "kind": "summary",
+   "headline": "Iran claims United States is arming dissidents amid ongoing bilateral conflict",
+   "title": "Iran claims the US is arming dissidents. Is it true?",
+   "summary": "Iranian state broadcaster IRIB reported that the Ministry of Intelligence seized nearly 500 smuggled weapons over the past month, alleging continued American support for insurgents. While the United States has previously made mixed statements regarding weapon supplies to opposition groups, experts remain divided on civilian involvement, and critics dismiss the latest claims as disinformation used to justify domestic crackdowns.",
+   "description": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-12T180253Z_460060072_RC2PZIA6MVX7_RTRMADP_3_IRAN-ECONOMY-PROTESTS-1768300088.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "analysis",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+   "published_at": "2026-12-19T23:44:32+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1,
+   "age_hours": 69.3,
+   "importance": 4.074
   },
   {
    "id": "269ae364b7bb",
@@ -8952,8 +9320,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.8,
-   "importance": 4.117
+   "age_hours": 33.8,
+   "importance": 4.061
   },
   {
    "id": "fcee7511ebfb",
@@ -8975,8 +9343,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 31.9,
-   "importance": 4.113
+   "age_hours": 33.9,
+   "importance": 4.057
   },
   {
    "id": "02d70dc898d6",
@@ -8998,8 +9366,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.0,
-   "importance": 4.11
+   "age_hours": 34.0,
+   "importance": 4.055
   },
   {
    "id": "2f9df41bc49f",
@@ -9021,8 +9389,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.2,
-   "importance": 4.105
+   "age_hours": 34.2,
+   "importance": 4.05
   },
   {
    "id": "ab7c0f5bf5aa",
@@ -9044,8 +9412,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.3,
-   "importance": 4.101
+   "age_hours": 34.3,
+   "importance": 4.046
   },
   {
    "id": "ffd09d8f602d",
@@ -9067,8 +9435,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.4,
-   "importance": 4.101
+   "age_hours": 34.3,
+   "importance": 4.046
   },
   {
    "id": "f18a77a57fd3",
@@ -9090,8 +9458,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.4,
-   "importance": 4.099
+   "age_hours": 34.4,
+   "importance": 4.043
   },
   {
    "id": "ff14ed31a84d",
@@ -9113,8 +9481,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.5,
-   "importance": 4.098
+   "age_hours": 34.5,
+   "importance": 4.043
   },
   {
    "id": "d114200f2999",
@@ -9136,8 +9504,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.5,
-   "importance": 4.098
+   "age_hours": 34.5,
+   "importance": 4.042
   },
   {
    "id": "d9ba2f7a098b",
@@ -9159,8 +9527,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.8,
-   "importance": 4.088
+   "age_hours": 34.8,
+   "importance": 4.033
   },
   {
    "id": "a54f5bcde88b",
@@ -9182,8 +9550,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.8,
-   "importance": 4.088
+   "age_hours": 34.8,
+   "importance": 4.033
   },
   {
    "id": "a8dda7521f8c",
@@ -9205,8 +9573,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.9,
-   "importance": 4.086
+   "age_hours": 34.9,
+   "importance": 4.031
   },
   {
    "id": "842bf21b5801",
@@ -9228,8 +9596,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 32.9,
-   "importance": 4.086
+   "age_hours": 34.9,
+   "importance": 4.03
   },
   {
    "id": "86d767b8d66c",
@@ -9251,8 +9619,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 69.1,
-   "importance": 4.082
+   "age_hours": 71.1,
+   "importance": 4.026
   },
   {
    "id": "c4c2b47e9153",
@@ -9274,8 +9642,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 33.2,
-   "importance": 4.079
+   "age_hours": 35.1,
+   "importance": 4.024
   },
   {
    "id": "228134dcc6f3",
@@ -9297,8 +9665,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 69.2,
-   "importance": 4.078
+   "age_hours": 71.2,
+   "importance": 4.023
   },
   {
    "id": "9229bf2392e9",
@@ -9320,8 +9688,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 33.3,
-   "importance": 4.074
+   "age_hours": 35.3,
+   "importance": 4.018
   },
   {
    "id": "53f4a01a3c78",
@@ -9343,8 +9711,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 33.6,
-   "importance": 4.067
+   "age_hours": 35.6,
+   "importance": 4.011
   },
   {
    "id": "ea3a43fbe2d5",
@@ -9366,8 +9734,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 33.7,
-   "importance": 4.063
+   "age_hours": 35.7,
+   "importance": 4.007
   },
   {
    "id": "bb5e8362825b",
@@ -9389,54 +9757,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 69.9,
-   "importance": 4.059
-  },
-  {
-   "id": "c1db699504bf",
-   "kind": "summary",
-   "headline": "Cuban president warns of hell on earth amid rising US tensions",
-   "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-   "summary": "Cuban President Miguel Diaz-Canel warned of severe consequences if the Caribbean nation is attacked amid escalating tensions with Washington. United States President Donald Trump predicted significant changes in Cuba within two years following an oil blockade and severe sanctions that Cuban officials state will shrink gross domestic product by twelve percent this year.",
-   "description": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-   "published_at": "2026-12-19T20:56:48+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 70.1,
-   "importance": 4.052
-  },
-  {
-   "id": "4e32367e3ff1",
-   "kind": "video",
-   "headline": "Israel imposes sweeping movement restrictions across West Bank",
-   "title": "Israel imposes sweeping movement restrictions across West Bank",
-   "summary": null,
-   "description": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&amp;quality=80",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-   "published_at": "2026-12-19T20:52:16+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 70.2,
-   "importance": 4.05
+   "age_hours": 71.9,
+   "importance": 4.003
   },
   {
    "id": "a52eba8f14bc",
@@ -9458,8 +9780,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 34.3,
-   "importance": 4.047
+   "age_hours": 36.3,
+   "importance": 3.992
   },
   {
    "id": "a6c29a0e7667",
@@ -9481,31 +9803,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 34.6,
-   "importance": 4.039
-  },
-  {
-   "id": "697dfe57c358",
-   "kind": "summary",
-   "headline": "Yemeni Houthi movement claims drone strikes on Saudi power stations",
-   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "summary": "Yemeni Houthi military spokesperson Yahya Saree stated that the armed group struck three power stations in the Jazan region of Saudi Arabia and demanded evacuations along the Red Sea coast. Meanwhile, the Saudi-led military coalition intercepted three vessels accused of weapons smuggling, while separate reported strikes in Sanaa resulted in multiple civilian casualties.",
-   "description": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "published_at": "2026-12-19T20:02:06+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 71.0,
-   "importance": 4.027
+   "age_hours": 36.6,
+   "importance": 3.984
   },
   {
    "id": "6a0d270f1e22",
@@ -9527,8 +9826,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.1,
-   "importance": 4.025
+   "age_hours": 37.1,
+   "importance": 3.97
   },
   {
    "id": "501364912b13",
@@ -9550,8 +9849,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.2,
-   "importance": 4.022
+   "age_hours": 37.2,
+   "importance": 3.967
   },
   {
    "id": "822b3d3864ac",
@@ -9573,8 +9872,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.3,
-   "importance": 4.021
+   "age_hours": 37.3,
+   "importance": 3.965
   },
   {
    "id": "9092472e4b51",
@@ -9596,8 +9895,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.3,
-   "importance": 4.02
+   "age_hours": 37.3,
+   "importance": 3.964
   },
   {
    "id": "e537989554d8",
@@ -9619,8 +9918,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.3,
-   "importance": 4.019
+   "age_hours": 37.3,
+   "importance": 3.964
   },
   {
    "id": "d2549d7e0bf7",
@@ -9642,8 +9941,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.6,
-   "importance": 4.011
+   "age_hours": 37.6,
+   "importance": 3.956
   },
   {
    "id": "29200025e89a",
@@ -9665,8 +9964,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.7,
-   "importance": 4.01
+   "age_hours": 37.6,
+   "importance": 3.954
   },
   {
    "id": "9866c3caed70",
@@ -9688,8 +9987,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.7,
-   "importance": 4.008
+   "age_hours": 37.7,
+   "importance": 3.953
   },
   {
    "id": "3f8fd25318fb",
@@ -9711,31 +10010,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 35.8,
-   "importance": 4.006
-  },
-  {
-   "id": "45b54d10830e",
-   "kind": "summary",
-   "headline": "US administration faces congressional criticism over planned arms sales to Israel",
-   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-   "summary": "United States Department of State officials confirmed a multi-billion dollar weapons package for four nations, drawing sharp condemnation from prominent congressional Democrats who accused the administration of bypassing review. Senator Jeanne Shaheen and Congressman Gregory Meeks expressed strong opposition to the transfer of munitions intended to replenish Israeli military stockpiles ahead of a scheduled meeting.",
-   "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-   "long": false,
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-   "video_url": null,
-   "source": "BBC",
-   "section": "World",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-19T19:12:38+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 71.9,
-   "importance": 4.004
+   "age_hours": 37.8,
+   "importance": 3.951
   },
   {
    "id": "606be6b2db55",
@@ -9757,8 +10033,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 36.3,
-   "importance": 3.992
+   "age_hours": 38.3,
+   "importance": 3.937
   },
   {
    "id": "ed07d889d3a9",
@@ -9780,8 +10056,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 36.5,
-   "importance": 3.987
+   "age_hours": 38.5,
+   "importance": 3.931
   },
   {
    "id": "6e11271916ad",
@@ -9803,8 +10079,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 36.8,
-   "importance": 3.978
+   "age_hours": 38.8,
+   "importance": 3.922
   },
   {
    "id": "ea9042588b71",
@@ -9826,8 +10102,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 37.0,
-   "importance": 3.973
+   "age_hours": 39.0,
+   "importance": 3.917
   },
   {
    "id": "02f249c9704c",
@@ -9849,8 +10125,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 37.4,
-   "importance": 3.961
+   "age_hours": 39.4,
+   "importance": 3.905
   },
   {
    "id": "8cc856ce11a0",
@@ -9872,8 +10148,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 37.7,
-   "importance": 3.952
+   "age_hours": 39.7,
+   "importance": 3.897
   },
   {
    "id": "4779fcb48a9e",
@@ -9895,8 +10171,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.0,
-   "importance": 3.946
+   "age_hours": 40.0,
+   "importance": 3.89
   },
   {
    "id": "1d82a5cf9dbe",
@@ -9918,8 +10194,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.1,
-   "importance": 3.941
+   "age_hours": 40.1,
+   "importance": 3.886
   },
   {
    "id": "c783c599bc47",
@@ -9941,8 +10217,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.3,
-   "importance": 3.937
+   "age_hours": 40.3,
+   "importance": 3.882
   },
   {
    "id": "af994587493d",
@@ -9964,8 +10240,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.3,
-   "importance": 3.935
+   "age_hours": 40.3,
+   "importance": 3.88
   },
   {
    "id": "801ec130cb71",
@@ -9987,8 +10263,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 38.7,
-   "importance": 3.926
+   "age_hours": 40.6,
+   "importance": 3.871
   },
   {
    "id": "55ad9b34cf6a",
@@ -10010,8 +10286,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 39.3,
-   "importance": 3.907
+   "age_hours": 41.3,
+   "importance": 3.852
   },
   {
    "id": "f44e16facdf0",
@@ -10033,8 +10309,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 39.4,
-   "importance": 3.906
+   "age_hours": 41.4,
+   "importance": 3.851
   },
   {
    "id": "5041025aa4a5",
@@ -10056,8 +10332,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 39.6,
-   "importance": 3.901
+   "age_hours": 41.6,
+   "importance": 3.846
   },
   {
    "id": "062ede49f815",
@@ -10079,8 +10355,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 39.7,
-   "importance": 3.896
+   "age_hours": 41.7,
+   "importance": 3.841
   },
   {
    "id": "c9fec307ad5b",
@@ -10102,8 +10378,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 39.8,
-   "importance": 3.895
+   "age_hours": 41.8,
+   "importance": 3.84
   },
   {
    "id": "ce0f79e8ca9b",
@@ -10125,8 +10401,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 39.8,
-   "importance": 3.894
+   "age_hours": 41.8,
+   "importance": 3.839
   },
   {
    "id": "37462a42a1dc",
@@ -10148,8 +10424,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 40.3,
-   "importance": 3.882
+   "age_hours": 42.3,
+   "importance": 3.826
   },
   {
    "id": "287dfb5fa9b3",
@@ -10171,8 +10447,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 40.7,
-   "importance": 3.871
+   "age_hours": 42.6,
+   "importance": 3.815
   },
   {
    "id": "ed0543b14611",
@@ -10194,8 +10470,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 41.0,
-   "importance": 3.86
+   "age_hours": 43.0,
+   "importance": 3.805
   },
   {
    "id": "84b9a9d71865",
@@ -10217,8 +10493,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 41.4,
-   "importance": 3.849
+   "age_hours": 43.4,
+   "importance": 3.794
   },
   {
    "id": "7940347ae9ad",
@@ -10240,8 +10516,8 @@
    "fetch_status": "short",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 42.0,
-   "importance": 3.834
+   "age_hours": 44.0,
+   "importance": 3.779
   },
   {
    "id": "e1e1a0511130",
@@ -10263,8 +10539,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 42.4,
-   "importance": 3.821
+   "age_hours": 44.4,
+   "importance": 3.766
   },
   {
    "id": "adbac87d7d0d",
@@ -10286,8 +10562,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 42.6,
-   "importance": 3.817
+   "age_hours": 44.6,
+   "importance": 3.761
   },
   {
    "id": "c058c01bf0a0",
@@ -10309,8 +10585,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 42.9,
-   "importance": 3.808
+   "age_hours": 44.9,
+   "importance": 3.753
   },
   {
    "id": "16b46b307426",
@@ -10332,8 +10608,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 43.6,
-   "importance": 3.79
+   "age_hours": 45.5,
+   "importance": 3.735
   },
   {
    "id": "1ba7f21d497e",
@@ -10355,8 +10631,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 44.6,
-   "importance": 3.76
+   "age_hours": 46.6,
+   "importance": 3.705
   },
   {
    "id": "fcb9e8da82b9",
@@ -10378,8 +10654,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 45.1,
-   "importance": 3.746
+   "age_hours": 47.1,
+   "importance": 3.691
   },
   {
    "id": "3192606932ef",
@@ -10401,8 +10677,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 45.5,
-   "importance": 3.737
+   "age_hours": 47.5,
+   "importance": 3.681
   },
   {
    "id": "dd64fd668da2",
@@ -10424,8 +10700,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 46.0,
-   "importance": 3.723
+   "age_hours": 48.0,
+   "importance": 3.668
   },
   {
    "id": "c8f2a2949314",
@@ -10447,8 +10723,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 46.0,
-   "importance": 3.723
+   "age_hours": 48.0,
+   "importance": 3.668
   },
   {
    "id": "3644d0885f6d",
@@ -10470,8 +10746,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 46.3,
-   "importance": 3.714
+   "age_hours": 48.3,
+   "importance": 3.659
   },
   {
    "id": "ef6cff78e8c9",
@@ -10493,8 +10769,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 46.4,
-   "importance": 3.711
+   "age_hours": 48.4,
+   "importance": 3.656
   },
   {
    "id": "3ca4cfeee1fe",
@@ -10516,8 +10792,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 46.8,
-   "importance": 3.701
+   "age_hours": 48.7,
+   "importance": 3.646
   },
   {
    "id": "3cde9d294952",
@@ -10539,8 +10815,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 47.0,
-   "importance": 3.695
+   "age_hours": 49.0,
+   "importance": 3.64
   },
   {
    "id": "9bc6ec179526",
@@ -10562,8 +10838,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 47.5,
-   "importance": 3.68
+   "age_hours": 49.5,
+   "importance": 3.625
   },
   {
    "id": "82d24d240f10",
@@ -10585,8 +10861,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 47.7,
-   "importance": 3.675
+   "age_hours": 49.7,
+   "importance": 3.62
   },
   {
    "id": "e06bd30525f2",
@@ -10608,8 +10884,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.1,
-   "importance": 3.663
+   "age_hours": 50.1,
+   "importance": 3.607
   },
   {
    "id": "c280c1ab36b5",
@@ -10631,8 +10907,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.2,
-   "importance": 3.661
+   "age_hours": 50.2,
+   "importance": 3.605
   },
   {
    "id": "c5d6a0509b03",
@@ -10654,8 +10930,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.3,
-   "importance": 3.659
+   "age_hours": 50.3,
+   "importance": 3.603
   },
   {
    "id": "de4c9c8697a0",
@@ -10677,8 +10953,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.5,
-   "importance": 3.652
+   "age_hours": 50.5,
+   "importance": 3.597
   },
   {
    "id": "9788a78dafbe",
@@ -10700,8 +10976,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.6,
-   "importance": 3.65
+   "age_hours": 50.6,
+   "importance": 3.594
   },
   {
    "id": "0edf3723aaf0",
@@ -10723,8 +10999,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.8,
-   "importance": 3.643
+   "age_hours": 50.8,
+   "importance": 3.588
   },
   {
    "id": "2f89a4f36139",
@@ -10746,8 +11022,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 48.9,
-   "importance": 3.641
+   "age_hours": 50.9,
+   "importance": 3.586
   },
   {
    "id": "386992b4a560",
@@ -10769,8 +11045,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.0,
-   "importance": 3.639
+   "age_hours": 51.0,
+   "importance": 3.584
   },
   {
    "id": "a6e4aaa58443",
@@ -10792,8 +11068,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.0,
-   "importance": 3.638
+   "age_hours": 51.0,
+   "importance": 3.583
   },
   {
    "id": "2fca49571e32",
@@ -10815,8 +11091,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.3,
-   "importance": 3.63
+   "age_hours": 51.3,
+   "importance": 3.575
   },
   {
    "id": "5052a1adf5f0",
@@ -10838,8 +11114,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.4,
-   "importance": 3.627
+   "age_hours": 51.4,
+   "importance": 3.572
   },
   {
    "id": "f65c8c8b9e87",
@@ -10861,8 +11137,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.4,
-   "importance": 3.627
+   "age_hours": 51.4,
+   "importance": 3.572
   },
   {
    "id": "b6d539caec91",
@@ -10884,8 +11160,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 49.9,
-   "importance": 3.615
+   "age_hours": 51.9,
+   "importance": 3.56
   },
   {
    "id": "e575efe7d1b7",
@@ -10907,8 +11183,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.1,
-   "importance": 3.609
+   "age_hours": 52.1,
+   "importance": 3.554
   },
   {
    "id": "ba077ae3541e",
@@ -10930,8 +11206,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.2,
-   "importance": 3.606
+   "age_hours": 52.2,
+   "importance": 3.551
   },
   {
    "id": "44b1129d9c1a",
@@ -10953,8 +11229,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.2,
-   "importance": 3.605
+   "age_hours": 52.2,
+   "importance": 3.55
   },
   {
    "id": "69ed381a85f2",
@@ -10976,8 +11252,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.4,
-   "importance": 3.6
+   "age_hours": 52.4,
+   "importance": 3.544
   },
   {
    "id": "c81f6d38cf1a",
@@ -10999,8 +11275,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.4,
-   "importance": 3.599
+   "age_hours": 52.4,
+   "importance": 3.543
   },
   {
    "id": "a6d119ca8838",
@@ -11022,8 +11298,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.6,
-   "importance": 3.594
+   "age_hours": 52.6,
+   "importance": 3.539
   },
   {
    "id": "a0e521b4b254",
@@ -11045,8 +11321,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.9,
-   "importance": 3.587
+   "age_hours": 52.8,
+   "importance": 3.532
   },
   {
    "id": "0c8fc8597e16",
@@ -11068,8 +11344,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 50.9,
-   "importance": 3.587
+   "age_hours": 52.9,
+   "importance": 3.532
   },
   {
    "id": "e7d66b4371b1",
@@ -11091,8 +11367,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.0,
-   "importance": 3.584
+   "age_hours": 53.0,
+   "importance": 3.529
   },
   {
    "id": "ded909f12af6",
@@ -11114,8 +11390,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.1,
-   "importance": 3.581
+   "age_hours": 53.1,
+   "importance": 3.525
   },
   {
    "id": "421166e36bec",
@@ -11137,8 +11413,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.2,
-   "importance": 3.579
+   "age_hours": 53.2,
+   "importance": 3.523
   },
   {
    "id": "a81908013b35",
@@ -11160,8 +11436,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.4,
-   "importance": 3.572
+   "age_hours": 53.4,
+   "importance": 3.517
   },
   {
    "id": "46bfc61eac3d",
@@ -11183,8 +11459,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.4,
-   "importance": 3.571
+   "age_hours": 53.4,
+   "importance": 3.516
   },
   {
    "id": "157858c07da2",
@@ -11206,8 +11482,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.6,
-   "importance": 3.567
+   "age_hours": 53.6,
+   "importance": 3.512
   },
   {
    "id": "820ba07a1b0d",
@@ -11229,8 +11505,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 51.6,
-   "importance": 3.567
+   "age_hours": 53.6,
+   "importance": 3.511
   },
   {
    "id": "39a96ae93f39",
@@ -11252,8 +11528,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 52.0,
-   "importance": 3.555
+   "age_hours": 54.0,
+   "importance": 3.5
   },
   {
    "id": "e9584afdd37a",
@@ -11275,8 +11551,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 52.3,
-   "importance": 3.548
+   "age_hours": 54.3,
+   "importance": 3.492
   },
   {
    "id": "c9f5dfc9c2ea",
@@ -11298,8 +11574,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 52.5,
-   "importance": 3.542
+   "age_hours": 54.5,
+   "importance": 3.487
   },
   {
    "id": "4a5ea0f1a83f",
@@ -11321,8 +11597,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 52.6,
-   "importance": 3.54
+   "age_hours": 54.6,
+   "importance": 3.484
   },
   {
    "id": "900aaa1fb45b",
@@ -11344,8 +11620,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.0,
-   "importance": 3.528
+   "age_hours": 55.0,
+   "importance": 3.473
   },
   {
    "id": "201f155543be",
@@ -11367,8 +11643,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.1,
-   "importance": 3.526
+   "age_hours": 55.1,
+   "importance": 3.47
   },
   {
    "id": "576b71f19cb7",
@@ -11390,8 +11666,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.3,
-   "importance": 3.519
+   "age_hours": 55.3,
+   "importance": 3.464
   },
   {
    "id": "af08779e07da",
@@ -11413,8 +11689,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.4,
-   "importance": 3.516
+   "age_hours": 55.4,
+   "importance": 3.461
   },
   {
    "id": "13dd5689a97e",
@@ -11436,8 +11712,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.7,
-   "importance": 3.509
+   "age_hours": 55.7,
+   "importance": 3.454
   },
   {
    "id": "a7b4ddd8f368",
@@ -11459,8 +11735,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 53.8,
-   "importance": 3.506
+   "age_hours": 55.8,
+   "importance": 3.45
   },
   {
    "id": "eecfec16dfd2",
@@ -11482,8 +11758,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.2,
-   "importance": 3.493
+   "age_hours": 56.2,
+   "importance": 3.438
   },
   {
    "id": "8aa3042425b6",
@@ -11505,8 +11781,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.4,
-   "importance": 3.489
+   "age_hours": 56.4,
+   "importance": 3.434
   },
   {
    "id": "0fdf4a836a79",
@@ -11528,8 +11804,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.5,
-   "importance": 3.487
+   "age_hours": 56.5,
+   "importance": 3.432
   },
   {
    "id": "e90e26c84821",
@@ -11551,8 +11827,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.5,
-   "importance": 3.486
+   "age_hours": 56.5,
+   "importance": 3.43
   },
   {
    "id": "75d764e724f5",
@@ -11574,8 +11850,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.5,
-   "importance": 3.486
+   "age_hours": 56.5,
+   "importance": 3.43
   },
   {
    "id": "fe5435963877",
@@ -11597,8 +11873,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.8,
-   "importance": 3.477
+   "age_hours": 56.8,
+   "importance": 3.421
   },
   {
    "id": "89add0831e1b",
@@ -11620,8 +11896,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 54.9,
-   "importance": 3.474
+   "age_hours": 56.9,
+   "importance": 3.419
   },
   {
    "id": "e41d734fbe1e",
@@ -11643,8 +11919,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.0,
-   "importance": 3.474
+   "age_hours": 56.9,
+   "importance": 3.418
   },
   {
    "id": "54151c89c873",
@@ -11666,8 +11942,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.0,
-   "importance": 3.473
+   "age_hours": 57.0,
+   "importance": 3.418
   },
   {
    "id": "d076f7da0814",
@@ -11689,8 +11965,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.0,
-   "importance": 3.473
+   "age_hours": 57.0,
+   "importance": 3.417
   },
   {
    "id": "7dda2a9826a5",
@@ -11712,8 +11988,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.5,
-   "importance": 3.457
+   "age_hours": 57.5,
+   "importance": 3.402
   },
   {
    "id": "37d66c3de5f4",
@@ -11735,8 +12011,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.6,
-   "importance": 3.455
+   "age_hours": 57.6,
+   "importance": 3.399
   },
   {
    "id": "9c071f685168",
@@ -11758,8 +12034,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.7,
-   "importance": 3.453
+   "age_hours": 57.7,
+   "importance": 3.398
   },
   {
    "id": "f6dc2ce22d73",
@@ -11781,8 +12057,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 55.8,
-   "importance": 3.449
+   "age_hours": 57.8,
+   "importance": 3.394
   },
   {
    "id": "b3802bc992b1",
@@ -11804,8 +12080,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 56.1,
-   "importance": 3.442
+   "age_hours": 58.1,
+   "importance": 3.387
   },
   {
    "id": "92ea739b4fe2",
@@ -11827,8 +12103,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 56.5,
-   "importance": 3.431
+   "age_hours": 58.5,
+   "importance": 3.375
   },
   {
    "id": "18169e771a28",
@@ -11850,8 +12126,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 56.5,
-   "importance": 3.43
+   "age_hours": 58.5,
+   "importance": 3.375
   },
   {
    "id": "87b3a01ca8bc",
@@ -11873,8 +12149,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 56.9,
-   "importance": 3.42
+   "age_hours": 58.9,
+   "importance": 3.365
   },
   {
    "id": "94afea9414a7",
@@ -11896,8 +12172,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.0,
-   "importance": 3.418
+   "age_hours": 59.0,
+   "importance": 3.362
   },
   {
    "id": "85b3b0d024db",
@@ -11919,8 +12195,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.0,
-   "importance": 3.417
+   "age_hours": 59.0,
+   "importance": 3.362
   },
   {
    "id": "2a14efe3c273",
@@ -11942,8 +12218,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.1,
-   "importance": 3.415
+   "age_hours": 59.0,
+   "importance": 3.36
   },
   {
    "id": "caebb426c43e",
@@ -11965,8 +12241,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.1,
-   "importance": 3.413
+   "age_hours": 59.1,
+   "importance": 3.358
   },
   {
    "id": "ea1d28a2a890",
@@ -11988,8 +12264,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.2,
-   "importance": 3.41
+   "age_hours": 59.2,
+   "importance": 3.355
   },
   {
    "id": "fd718aa65b03",
@@ -12011,8 +12287,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.3,
-   "importance": 3.409
+   "age_hours": 59.3,
+   "importance": 3.354
   },
   {
    "id": "a2e25a4fcb19",
@@ -12034,8 +12310,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.4,
-   "importance": 3.405
+   "age_hours": 59.4,
+   "importance": 3.35
   },
   {
    "id": "2461694e22f3",
@@ -12057,8 +12333,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.6,
-   "importance": 3.4
+   "age_hours": 59.6,
+   "importance": 3.344
   },
   {
    "id": "a3fe56afe88f",
@@ -12080,8 +12356,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.7,
-   "importance": 3.397
+   "age_hours": 59.7,
+   "importance": 3.342
   },
   {
    "id": "13ca15c7ec09",
@@ -12103,8 +12379,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.8,
-   "importance": 3.395
+   "age_hours": 59.8,
+   "importance": 3.34
   },
   {
    "id": "70adc44d7281",
@@ -12126,8 +12402,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.8,
-   "importance": 3.394
+   "age_hours": 59.8,
+   "importance": 3.339
   },
   {
    "id": "247ed7919cbb",
@@ -12149,8 +12425,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.9,
-   "importance": 3.393
+   "age_hours": 59.9,
+   "importance": 3.337
   },
   {
    "id": "73e0cf836c63",
@@ -12172,8 +12448,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.9,
-   "importance": 3.391
+   "age_hours": 59.9,
+   "importance": 3.336
   },
   {
    "id": "50e5b4f95b10",
@@ -12195,8 +12471,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 57.9,
-   "importance": 3.391
+   "age_hours": 59.9,
+   "importance": 3.336
   },
   {
    "id": "857cbaf3a763",
@@ -12218,8 +12494,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 58.0,
-   "importance": 3.389
+   "age_hours": 60.0,
+   "importance": 3.334
   },
   {
    "id": "b31b806bcb08",
@@ -12241,8 +12517,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 58.6,
-   "importance": 3.372
+   "age_hours": 60.6,
+   "importance": 3.317
   },
   {
    "id": "37a28883b98c",
@@ -12264,8 +12540,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 58.8,
-   "importance": 3.368
+   "age_hours": 60.8,
+   "importance": 3.312
   },
   {
    "id": "9a6e10ddcaaf",
@@ -12287,8 +12563,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 59.3,
-   "importance": 3.353
+   "age_hours": 61.3,
+   "importance": 3.297
   },
   {
    "id": "0f15929ef85c",
@@ -12310,8 +12586,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 59.8,
-   "importance": 3.339
+   "age_hours": 61.8,
+   "importance": 3.284
   },
   {
    "id": "dc28a99741a9",
@@ -12333,8 +12609,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.0,
-   "importance": 3.334
+   "age_hours": 62.0,
+   "importance": 3.278
   },
   {
    "id": "a141572cd4be",
@@ -12356,8 +12632,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.0,
-   "importance": 3.332
+   "age_hours": 62.0,
+   "importance": 3.277
   },
   {
    "id": "a5661409f2b5",
@@ -12379,8 +12655,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.1,
-   "importance": 3.331
+   "age_hours": 62.1,
+   "importance": 3.276
   },
   {
    "id": "b43c9f785276",
@@ -12402,8 +12678,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.1,
-   "importance": 3.33
+   "age_hours": 62.1,
+   "importance": 3.275
   },
   {
    "id": "acd36678333c",
@@ -12425,8 +12701,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.2,
-   "importance": 3.329
+   "age_hours": 62.2,
+   "importance": 3.273
   },
   {
    "id": "4fb4c0eb388a",
@@ -12448,8 +12724,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.6,
-   "importance": 3.316
+   "age_hours": 62.6,
+   "importance": 3.261
   },
   {
    "id": "9447eb2992ae",
@@ -12471,8 +12747,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 60.6,
-   "importance": 3.316
+   "age_hours": 62.6,
+   "importance": 3.26
   },
   {
    "id": "933dc9566d05",
@@ -12494,8 +12770,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.2,
-   "importance": 3.301
+   "age_hours": 63.1,
+   "importance": 3.246
   },
   {
    "id": "c9257c2be5e5",
@@ -12517,8 +12793,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.2,
-   "importance": 3.301
+   "age_hours": 63.2,
+   "importance": 3.246
   },
   {
    "id": "5a254e3bb92b",
@@ -12540,8 +12816,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.3,
-   "importance": 3.297
+   "age_hours": 63.3,
+   "importance": 3.241
   },
   {
    "id": "42db60aa081b",
@@ -12563,8 +12839,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.6,
-   "importance": 3.288
+   "age_hours": 63.6,
+   "importance": 3.233
   },
   {
    "id": "f3e3f9932388",
@@ -12586,8 +12862,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 61.6,
-   "importance": 3.288
+   "age_hours": 63.6,
+   "importance": 3.233
   },
   {
    "id": "72be3c98344c",
@@ -12609,8 +12885,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 62.0,
-   "importance": 3.279
+   "age_hours": 64.0,
+   "importance": 3.223
   },
   {
    "id": "3d5d702dd593",
@@ -12632,8 +12908,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 62.5,
-   "importance": 3.263
+   "age_hours": 64.5,
+   "importance": 3.208
   },
   {
    "id": "d75327f2ca0a",
@@ -12655,8 +12931,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 62.8,
-   "importance": 3.257
+   "age_hours": 64.7,
+   "importance": 3.201
   },
   {
    "id": "82045ef90ad8",
@@ -12678,8 +12954,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 63.3,
-   "importance": 3.242
+   "age_hours": 65.3,
+   "importance": 3.187
   },
   {
    "id": "00f734c804a6",
@@ -12701,8 +12977,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 63.5,
-   "importance": 3.235
+   "age_hours": 65.5,
+   "importance": 3.18
   },
   {
    "id": "96820d1c7230",
@@ -12724,8 +13000,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 63.7,
-   "importance": 3.231
+   "age_hours": 65.7,
+   "importance": 3.175
   },
   {
    "id": "2766c8d9b64b",
@@ -12747,8 +13023,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 63.8,
-   "importance": 3.227
+   "age_hours": 65.8,
+   "importance": 3.172
   },
   {
    "id": "8306ca844cb4",
@@ -12770,8 +13046,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 64.3,
-   "importance": 3.214
+   "age_hours": 66.3,
+   "importance": 3.159
   },
   {
    "id": "15d5fda2d5e0",
@@ -12793,8 +13069,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 65.9,
-   "importance": 3.171
+   "age_hours": 67.9,
+   "importance": 3.115
   },
   {
    "id": "83b5a0cc77f4",
@@ -12816,8 +13092,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 66.1,
-   "importance": 3.165
+   "age_hours": 68.1,
+   "importance": 3.109
   },
   {
    "id": "1ee2288cf9f8",
@@ -12839,8 +13115,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 66.2,
-   "importance": 3.16
+   "age_hours": 68.2,
+   "importance": 3.105
   },
   {
    "id": "4f6020426292",
@@ -12862,8 +13138,8 @@
    "fetch_status": "video_only",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 67.3,
-   "importance": 3.132
+   "age_hours": 69.3,
+   "importance": 3.076
   },
   {
    "id": "df58d79ddb23",
@@ -12885,8 +13161,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 67.4,
-   "importance": 3.128
+   "age_hours": 69.4,
+   "importance": 3.073
   },
   {
    "id": "ab12ba852f32",
@@ -12908,8 +13184,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 67.9,
-   "importance": 3.114
+   "age_hours": 69.9,
+   "importance": 3.059
   },
   {
    "id": "f3ebdae91bc0",
@@ -12931,169 +13207,8 @@
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1,
-   "age_hours": 68.0,
-   "importance": 3.112
-  },
-  {
-   "id": "1544333aa69c",
-   "kind": "summary",
-   "headline": "Marques Ackerman century helps South Africa chase target at Wanderers",
-   "title": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551",
-   "summary": "Marques Ackerman scored an unbeaten 108 runs to lead South Africa to 160-2 at stumps on December 19, 2026, responding to England's 551-run target. Earlier, England captain Joe Root made an emotional 148 not out before declaring at 328-8 on day three of the first cricket Test at Wanderers. Anrich Nortje claimed career-best match figures of 9-181 for South Africa during the match.",
-   "description": "South Africa had cut the target to 391 and reached 160-2 at stumps with captain Temba Bavuma not out on 16, but still the home team has plenty of work to do on a wicket that at times had showed variable bounce",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/k0vp48/article71836358.ece/alternates/LANDSCAPE_1200/South_Africa_England_Cricket_39_28.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "Sport",
-   "category": "Sports",
-   "type": "sport_result",
-   "significance": 3,
-   "url": "https://www.thehindu.com/sport/cricket/ackermans-aggressive-ton-leads-south-africa-to-160-2-after-england-sets-up-daunting-target-of-551/article71836344.ece",
-   "published_at": "2026-12-19T20:58:35+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 70.1,
-   "importance": 3.053
-  },
-  {
-   "id": "8029c8aea459",
-   "kind": "summary",
-   "headline": "India face Sri Lanka in U19 Women's Asia Cup final",
-   "title": "Batting might meets spin threat as India face Sri Lanka in U19 Women's Asia Cup final",
-   "summary": "Unbeaten teams India and Sri Lanka will meet in the under-19 Women's Asia Cup T20 final on December 20, 2026. India reached the match after defeating Bangladesh by 55 runs, while Sri Lanka eliminated Pakistan by six wickets. The tournament serves as a final test ahead of the upcoming under-19 Women's T20 World Cup early next year.",
-   "description": "India's batting starts with their captain, wicketkeeper-batter Bhavika Ahire.",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/c9pwvp/article71836354.ece/alternates/LANDSCAPE_1200/GettyImages-2196513744.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "Sport",
-   "category": "Sports",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/sport/cricket/batting-might-meets-spin-threat-as-india-face-sri-lanka-in-u19-womens-asia-cup-final/article71836347.ece",
-   "published_at": "2026-12-19T20:48:35+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 70.3,
-   "importance": 3.048
-  },
-  {
-   "id": "4e20c51d473a",
-   "kind": "summary",
-   "headline": "Melania Trump condemns Republican lawmaker Thomas Massie over Epstein comments",
-   "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
-   "summary": "First Lady Melania Trump publicly condemned United States Representative Thomas Massie on December 19, 2026, after he claimed without evidence that unreleased Jeffrey Epstein files contain embarrassing information about her. Congress recently overrode President Donald Trump's veto of legislation requiring the release of additional documents related to the late financier. Massie is retiring from Congress in less than two weeks.",
-   "description": "U.S. President Donald Trump’s reluctance to release more documents related to the disgraced financier and sex offender Epstein has stoked speculation about what is in the files",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/gnoqcs/article71836341.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_Melania_Trump_1154_.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
-   "published_at": "2026-12-19T20:28:35+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 70.6,
-   "importance": 3.039
-  },
-  {
-   "id": "15a340cea614",
-   "kind": "summary",
-   "headline": "Spanish rail operator Renfe suffers cyberattack compromising user data",
-   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-   "summary": "Spanish state-owned rail operator Renfe announced on December 19, 2026, that a cyberattack beginning on December 11 compromised the personal information of website users. The company stated that containment procedures were activated and an investigation is ongoing to determine the full extent of the incident. Renfe confirmed there is no evidence that credit card data was accessed during the security breach.",
-   "description": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26be42dbf5-1797701186.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "Tech",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-   "published_at": "2026-12-19T20:24:59+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 70.7,
-   "importance": 3.037
-  },
-  {
-   "id": "7f6fdbb779b7",
-   "kind": "summary",
-   "headline": "Nigeria ruling party campaigns in Kano state ahead of January elections",
-   "title": "Why Nigeria’s battleground state is split ahead of January elections",
-   "summary": "Nigeria ruling party campaigned in Kano state ahead of competitive January elections. Vice President Kashim Shettima urged residents to vote for the All Progressives Congress. The state faces political divisions as former governor Rabiu Musa Kwankwaso allied with opposition candidate Peter Obi, while Governor Abba Yusuf joined the ruling party, according to reports.",
-   "description": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2017-08-25T180009Z_683188320_RC1AC323B0D0_RTRMADP_3_NIGERIA-DAILY-LIFE-1797700049.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "analysis",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
-   "published_at": "2026-12-19T19:33:09+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 71.5,
-   "importance": 3.013
-  },
-  {
-   "id": "6cdb6ddfd6fe",
-   "kind": "video",
-   "headline": "Jerusalem’s Latin Patriarch visits Gaza City",
-   "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-   "summary": null,
-   "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797708524.jpg?resize=1620%2C1080&amp;quality=80",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-   "published_at": "2026-12-19T19:28:57+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 71.6,
-   "importance": 3.011
-  },
-  {
-   "id": "6ade15b25e95",
-   "kind": "summary",
-   "headline": "Chile orders Anglo American to suspend Los Bronces copper mine operations",
-   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "summary": "Chilean environmental authorities ordered the Los Bronces copper mine to suspend operations for ten days following an acidic solution spill into a Mapocho River tributary. Majority owner Anglo American stated it would comply with the directive while blaming the incident on sudden snow melt that overloaded storage reservoirs, according to recent media reports.",
-   "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-   "long": false,
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-   "video_url": null,
-   "source": "BBC",
-   "section": "World",
-   "category": "Business",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-19T19:07:20+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1,
-   "age_hours": 71.9,
-   "importance": 3.001
+   "age_hours": 70.0,
+   "importance": 3.056
   }
  ]
 }
