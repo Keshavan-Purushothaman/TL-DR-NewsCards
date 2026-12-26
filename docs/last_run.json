@@ -1,9 +1,9 @@
 {
- "at": "2026-12-26T03:03:50+00:00",
- "seconds": 25.4,
+ "at": "2026-12-26T05:03:48+00:00",
+ "seconds": 19.2,
  "fetched": 206,
  "past_rules": 201,
- "past_triage": 131,
+ "past_triage": 133,
  "feeds": {
   "The Hindu/National": 25,
   "The Hindu/International": 25,
@@ -18,28 +18,28 @@
  },
  "triage": {
   "total": 201,
-  "cached": 186,
+  "cached": 189,
   "api_calls": 1,
   "untriaged": 0
  },
  "extract": {
   "ok": 119,
   "short": 1,
-  "video_only": 11
+  "video_only": 13
  },
  "summarize": {
-  "candidates": 10,
-  "sent": 10,
+  "candidates": 7,
+  "sent": 7,
   "deferred": 0,
   "api_calls": 2,
-  "got": 10,
+  "got": 7,
   "long": 0,
   "model": "gemini-3.5-flash-lite"
  },
- "feed_cards": 554,
+ "feed_cards": 546,
  "feed_kinds": {
-  "summary": 494,
-  "video": 58,
+  "summary": 485,
+  "video": 59,
   "preview": 2
  }
 }
