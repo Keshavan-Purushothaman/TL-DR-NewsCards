@@ -1,384 +1,4 @@
 {
- "bb7e74118b64": {
-  "first_seen": "2026-12-11T21:03:31+00:00",
-  "triage": {
-   "type": "explainer",
-   "significance": 2,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:31+00:00"
-  },
-  "updated_at": "2026-12-11T21:03:31+00:00"
- },
- "21c6009bf085": {
-  "first_seen": "2026-12-11T21:03:31+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:31+00:00"
-  },
-  "updated_at": "2026-12-12T03:03:34+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c52fd-1797018365.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 637,
-  "format": "article",
-  "summary": {
-   "headline": "US Senate defeats Democratic amendment attempting to halt Iran war funding",
-   "summary": "United States senators rejected an amendment by Senator Tammy Duckworth on Friday to cut off offensive funding against Iran during a government shutdown standoff. The measure failed after Senator John Barrasso objected. Congress subsequently advanced a stop-gap funding bill through March, bypassing restrictions on the ongoing military operations.",
-   "words": 48,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:39+00:00"
-  },
-  "card": {
-   "id": "21c6009bf085",
-   "kind": "summary",
-   "headline": "US Senate defeats Democratic amendment attempting to halt Iran war funding",
-   "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
-   "summary": "United States senators rejected an amendment by Senator Tammy Duckworth on Friday to cut off offensive funding against Iran during a government shutdown standoff. The measure failed after Senator John Barrasso objected. Congress subsequently advanced a stop-gap funding bill through March, bypassing restrictions on the ongoing military operations.",
-   "description": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c52fd-1797018365.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-   "published_at": "2026-12-11T19:44:03+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "4288868d7972": {
-  "first_seen": "2026-12-11T21:03:36+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:36+00:00"
-  },
-  "updated_at": "2026-12-12T03:03:34+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1c3ce964313-1797012713.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 315,
-  "format": "article",
-  "summary": {
-   "headline": "US senators demand answers over diverted TikTok settlement funds",
-   "summary": "Four United States senators demanded answers on Friday after discovering that the Trump administration diverted a three hundred million dollar settlement with TikTok into a National Park Service fund. Lawmakers criticised the transfer for funding Washington projects without congressional oversight, while the White House maintained the action was legal.",
-   "words": 49,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:39+00:00"
-  },
-  "card": {
-   "id": "4288868d7972",
-   "kind": "summary",
-   "headline": "US senators demand answers over diverted TikTok settlement funds",
-   "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
-   "summary": "Four United States senators demanded answers on Friday after discovering that the Trump administration diverted a three hundred million dollar settlement with TikTok into a National Park Service fund. Lawmakers criticised the transfer for funding Washington projects without congressional oversight, while the White House maintained the action was legal.",
-   "description": "Democrats decry 'corrupt scheme' as White House maintains use of settlement funds 'vetted' and legal.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1c3ce964313-1797012713.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
-   "published_at": "2026-12-11T19:43:48+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "61039dfd3722": {
-  "first_seen": "2026-12-11T21:03:36+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:36+00:00"
-  },
-  "updated_at": "2026-12-12T01:04:16+00:00",
-  "fetch_status": "video_only",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797017594.jpg?resize=1620%2C1080&amp;quality=80",
-  "video_url": null,
-  "word_count": 58,
-  "format": "video",
-  "card": {
-   "id": "61039dfd3722",
-   "kind": "video",
-   "headline": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
-   "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
-   "summary": null,
-   "description": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797017594.jpg?resize=1620%2C1080&amp;quality=80",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "Sports",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
-   "published_at": "2026-12-11T19:34:57+00:00",
-   "fetch_status": "video_only",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "73937e63ddf7": {
-  "first_seen": "2026-12-11T21:03:36+00:00",
-  "triage": {
-   "type": "feature",
-   "significance": 2,
-   "category": "Other",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:36+00:00"
-  },
-  "updated_at": "2026-12-11T21:03:36+00:00"
- },
- "1d5cb2b94d70": {
-  "first_seen": "2026-12-11T21:03:36+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:36+00:00"
-  },
-  "updated_at": "2026-12-12T01:04:16+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1c3b542d-1797012308.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 409,
-  "format": "article",
-  "summary": {
-   "headline": "Jared Kushner states considerable work remains to end Ukraine war",
-   "summary": "United States special envoy Jared Kushner announced on Friday that significant technical negotiations are required to secure an agreement ending the war in Ukraine. Meanwhile, President Donald Trump announced proposed holiday ceasefires and a large prisoner exchange involving over 1,700 captives from each nation as diplomatic efforts continue.",
-   "words": 48,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:39+00:00"
-  },
-  "card": {
-   "id": "1d5cb2b94d70",
-   "kind": "summary",
-   "headline": "Jared Kushner states considerable work remains to end Ukraine war",
-   "title": "Kushner says ‘considerable’ work left to end Ukraine war",
-   "summary": "United States special envoy Jared Kushner announced on Friday that significant technical negotiations are required to secure an agreement ending the war in Ukraine. Meanwhile, President Donald Trump announced proposed holiday ceasefires and a large prisoner exchange involving over 1,700 captives from each nation as diplomatic efforts continue.",
-   "description": "The remarks from the US special envoy come as the Trump administration looks to restart peace negotiations.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1c3b542d-1797012308.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
-   "published_at": "2026-12-11T19:25:49+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "e78ed453184c": {
-  "first_seen": "2026-12-11T21:03:36+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:36+00:00"
-  },
-  "updated_at": "2026-12-11T23:03:37+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T172403Z_1005233729_UP1EMCB1CC25L_RTRMADP_3_SOCCER-WORLDCUP-DRAW-1797015450.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 544,
-  "format": "article",
-  "summary": {
-   "headline": "United States drawn against Sweden for the 2027 Women's World Cup",
-   "summary": "The United States will renew a major rivalry with Sweden in the opening round of the upcoming tournament in Brazil following Friday's official draw ceremony in Rio de Janeiro. Thirty-two national teams discovered their group opponents for the competition, which runs from June 24 to July 25. Hosts Brazil will play New Zealand in the opening match at the Maracana Stadium.",
-   "words": 61,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:04:01+00:00"
-  },
-  "card": {
-   "id": "e78ed453184c",
-   "kind": "summary",
-   "headline": "United States drawn against Sweden for the 2027 Women's World Cup",
-   "title": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
-   "summary": "The United States will renew a major rivalry with Sweden in the opening round of the upcoming tournament in Brazil following Friday's official draw ceremony in Rio de Janeiro. Thirty-two national teams discovered their group opponents for the competition, which runs from June 24 to July 25. Hosts Brazil will play New Zealand in the opening match at the Maracana Stadium.",
-   "description": "USA and Sweden headline the group-stage games, while hosts Brazil open FIFA Women's World Cup 2027 against New Zealand.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-11T172403Z_1005233729_UP1EMCB1CC25L_RTRMADP_3_SOCCER-WORLDCUP-DRAW-1797015450.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "Sports",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
-   "published_at": "2026-12-11T19:15:51+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "829521ca92e1": {
-  "first_seen": "2026-12-11T21:03:36+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:36+00:00"
-  },
-  "updated_at": "2026-12-11T23:03:37+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/afp_6a863e402cc9-1787182656.jpg?resize=1920%2C1440",
-  "video_url": null,
-  "word_count": 462,
-  "format": "article",
-  "summary": {
-   "headline": "UK investigates massive passport data breach affecting global public figures",
-   "summary": "United Kingdom authorities are investigating a cybersecurity breach after an independent security expert exposed passport details and visa applications for royalty, politicians, and celebrities globally. The researcher attributed the vulnerabilities to online immigration system flaws spanning nations including Nigeria and Ethiopia. Nigerian officials stated the incident occurred during previous maintenance upgrades.",
-   "words": 51,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:55+00:00"
-  },
-  "card": {
-   "id": "829521ca92e1",
-   "kind": "summary",
-   "headline": "UK investigates massive passport data breach affecting global public figures",
-   "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
-   "summary": "United Kingdom authorities are investigating a cybersecurity breach after an independent security expert exposed passport details and visa applications for royalty, politicians, and celebrities globally. The researcher attributed the vulnerabilities to online immigration system flaws spanning nations including Nigeria and Ethiopia. Nigerian officials stated the incident occurred during previous maintenance upgrades.",
-   "description": "UK gov't investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
-   "long": false,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/afp_6a863e402cc9-1787182656.jpg?resize=1920%2C1440",
-   "video_url": null,
-   "source": "Al Jazeera",
-   "section": "All",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-   "published_at": "2026-12-11T18:50:38+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "c4274a982c6b": {
-  "first_seen": "2026-12-11T21:03:36+00:00",
-  "triage": {
-   "type": "opinion",
-   "significance": 1,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T21:03:36+00:00"
-  },
-  "updated_at": "2026-12-11T21:03:36+00:00"
- },
- "7492a91043ef": {
-  "first_seen": "2026-12-11T23:03:29+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T23:03:29+00:00"
-  },
-  "updated_at": "2026-12-11T23:03:29+00:00"
- },
- "66a47a3db24d": {
-  "first_seen": "2026-12-11T23:03:29+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T23:03:29+00:00"
-  },
-  "updated_at": "2026-12-11T23:03:29+00:00"
- },
- "7f01cd2ee92e": {
-  "first_seen": "2026-12-11T23:03:29+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T23:03:29+00:00"
-  },
-  "updated_at": "2026-12-11T23:03:29+00:00"
- },
- "bc4a4d8ad46c": {
-  "first_seen": "2026-12-11T23:03:29+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T23:03:29+00:00"
-  },
-  "updated_at": "2026-12-12T03:03:34+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/kd9xwe/article71805916.ece/alternates/LANDSCAPE_1200/20261206332L.jpg",
-  "video_url": null,
-  "word_count": 256,
-  "format": "article",
-  "summary": {
-   "headline": "Odisha Chief Minister calls for state economy to reach five hundred billion dollars",
-   "summary": "Odisha Chief Minister Mohan Charan Majhi urged citizens and government officials to transform the state into a five hundred billion dollar economy by 2036 during the Vikash Manthan 2.0 event on December 11, 2026. Majhi outlined six focus areas and stated that the government aims to eliminate multidimensional poverty, which stands at 11.07%, within four to five years. He highlighted that Odisha's economy grew by 7.90% in 2025–26, with per capita income reaching 1,86,761 rupees.",
-   "words": 75,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-11T23:03:34+00:00"
-  },
-  "card": {
-   "id": "bc4a4d8ad46c",
-   "kind": "summary",
-   "headline": "Odisha Chief Minister calls for state economy to reach five hundred billion dollars",
-   "title": "Majhi calls for Odisha to become a $500-billion economy by 2036",
-   "summary": "Odisha Chief Minister Mohan Charan Majhi urged citizens and government officials to transform the state into a five hundred billion dollar economy by 2036 during the Vikash Manthan 2.0 event on December 11, 2026. Majhi outlined six focus areas and stated that the government aims to eliminate multidimensional poverty, which stands at 11.07%, within four to five years. He highlighted that Odisha's economy grew by 7.90% in 2025–26, with per capita income reaching 1,86,761 rupees.",
-   "description": "At ‘Vikash Manthan 2.0’, he outlined six focus areas, including Antyodaya (welfare), agriculture, economic development, social security and good governance.",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/kd9xwe/article71805916.ece/alternates/LANDSCAPE_1200/20261206332L.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "Business",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/odisha/majhi-calls-for-odisha-to-become-a-500-billion-economy-by-2036/article71804867.ece",
-   "published_at": "2026-12-11T21:48:58+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
  "55874941cec8": {
   "first_seen": "2026-12-11T23:03:29+00:00",
   "triage": {
@@ -19231,7 +18851,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-14T01:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
@@ -30742,7 +30362,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-15T01:03:27+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
@@ -36658,7 +36278,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-15T13:04:05+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2350/live/0666f9b0-f875-11f1-a177-cdd300155b36.jpg",
@@ -43123,7 +42743,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T02:16:32+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
@@ -44898,7 +44518,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T07:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac99/live/a44fd170-e2ad-11f1-a094-5fdc692f3e33.jpg",
@@ -45561,7 +45181,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T09:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/education/pkhren/article71821343.ece/alternates/LANDSCAPE_1200/image%2016.jpg",
@@ -50200,7 +49820,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-16T17:03:46+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
@@ -53799,7 +53419,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T02:21:27+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f4/live/d956aca0-f91d-11f1-82c0-4df17a7fd7e0.jpg",
@@ -54132,7 +53752,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T03:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca81/live/4659b100-ed91-11f1-99a1-253766e7ad8b.jpg",
@@ -55902,7 +55522,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T07:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
@@ -58852,7 +58472,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-17T10:56:29+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
@@ -77959,7 +77579,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
@@ -96497,7 +96117,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T05:55:44+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07a8/live/589a6980-f9fe-11f1-83aa-1be806eb3ef7.jpg",
@@ -97437,7 +97057,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T05:55:48+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/x69gkb/article71834978.ece/alternates/LANDSCAPE_1200/trust-tru-katsande-6q5QG8iIgRo-unsplash.jpg",
@@ -98202,7 +97822,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T08:50:10+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dca/live/f341d270-fd0f-11f1-857b-116d6e26972c.jpg",
@@ -104274,7 +103894,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T19:48:15+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
@@ -104651,7 +104271,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T23:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/guk4u9/article71842980.ece/alternates/LANDSCAPE_1200/2026-12-21T212357Z_711226600_RC2LCPA89GJ9_RTRMADP_3_SPACEX-STARSHIP.JPG",
@@ -105196,7 +104816,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T01:03:32+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
@@ -106370,7 +105990,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T03:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/s8k95i/article71841251.ece/alternates/LANDSCAPE_1200/DSC_4134.jpg",
@@ -106668,7 +106288,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T05:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/2cr38f/article71843763.ece/alternates/LANDSCAPE_1200/Math%20thumb.png",
@@ -107188,7 +106808,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T05:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/lrd39c/article71840580.ece/alternates/LANDSCAPE_1200/mark-konig-4zxTawK-rcA-unsplash.jpg",
@@ -109121,7 +108741,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T08:50:15+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
@@ -110831,7 +110451,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T11:03:40+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600",
@@ -112909,7 +112529,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T15:03:47+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/tl96i9/article71845435.ece/alternates/LANDSCAPE_1200/Fish.jpg",
@@ -116969,7 +116589,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T01:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
@@ -117498,7 +117118,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T03:03:32+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/v9wm4m/article71846228.ece/alternates/LANDSCAPE_1200/1000301606.jpg",
@@ -118024,7 +117644,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T05:03:33+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0eee/live/d42af7f0-f313-11f1-a094-5fdc692f3e33.jpg",
@@ -119081,7 +118701,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T07:03:47+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/y9lyrb/article71847938.ece/alternates/LANDSCAPE_1200/Turtle-fossil-fG24GU6B2K.3.jpg.jpg",
@@ -121792,7 +121412,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T13:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/t0wvxu/article71848615.ece/alternates/LANDSCAPE_1200/iStock-2242901870.jpg",
@@ -122009,7 +121629,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T13:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/6dyxr0/article69085948.ece/alternates/LANDSCAPE_1200/IMG-20250109-WA0004%201.jpg",
@@ -124559,7 +124179,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T17:04:04+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -124605,7 +124225,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T17:04:04+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -125484,7 +125104,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T19:03:40+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
@@ -126582,7 +126202,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T23:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -127732,7 +127352,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T03:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/trud6i/article71851280.ece/alternates/LANDSCAPE_1200/rupixen-Q59HmzK38eQ-unsplash.jpg",
@@ -129911,7 +129531,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T08:48:04+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/guzifu/article71852063.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000191B.jpg",
@@ -131047,7 +130667,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T11:03:55+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
@@ -131093,7 +130713,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T11:03:55+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -131949,7 +131569,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T13:03:41+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -133282,7 +132902,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T15:03:57+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -134161,7 +133781,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T17:03:39+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/2buwv8/article71854102.ece/alternates/LANDSCAPE_1200/2026-12-21T181344Z_273372000_RC2B8OA48ZDS_RTRMADP_3_NETHERLANDS-CYBERSECURITY-COURT.JPG",
@@ -134264,7 +133884,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T17:03:39+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/8jnr9e/article71853886.ece/alternates/LANDSCAPE_1200/IMG_sundaram_clayton_2_1_R1EKBQUS.jpg",
@@ -135280,7 +134900,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T19:03:45+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -135918,7 +135538,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T21:03:33+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/vymiwn/article71854420.ece/alternates/LANDSCAPE_1200/Dr-Reddys-net-GBLG9NB8K.6.jpg.jpg",
@@ -136433,7 +136053,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T22:49:56+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
@@ -136780,7 +136400,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T01:03:42+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/lxxys/article71854272.ece/alternates/LANDSCAPE_1200/Garment_DSC_3598.jpg",
@@ -137597,7 +137217,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T03:03:32+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg",
@@ -137985,7 +137605,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T05:03:41+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/yj7vqa/article71855544.ece/alternates/LANDSCAPE_1200/2026-11-27T094145Z_947131504_RC29WOA97TQU_RTRMADP_3_APL-APOLLO-TUBES-TATA-STEEL-SEBI.JPG",
@@ -138077,7 +137697,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T05:03:41+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
@@ -142945,7 +142565,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T15:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/qbcupi/article71856756.ece/alternates/LANDSCAPE_1200/Centre-releasesGQ9GVQTF5.4.jpg.jpg",
@@ -142991,7 +142611,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T15:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
@@ -143037,7 +142657,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T15:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
@@ -143083,7 +142703,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T15:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
@@ -143949,7 +143569,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T17:03:47+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
@@ -144530,7 +144150,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T19:03:27+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/opinion/op-ed/e2cwrs/article71429062.ece/alternates/LANDSCAPE_1200/iStock-2194519260.jpg",
@@ -144850,7 +144470,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T19:03:30+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/a42ttz/article71857371.ece/alternates/LANDSCAPE_1200/iStock-1392128392.jpg",
@@ -144896,7 +144516,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T19:03:30+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/y0pgrm/article71857311.ece/alternates/LANDSCAPE_1200/IMG_INDIA-ECONOMY-ENERGY_2_1_GK9K1AQ0.jpg",
@@ -144942,7 +144562,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T19:03:30+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
@@ -145872,7 +145492,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T23:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
@@ -146019,7 +145639,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T23:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/11tl42/article71857456.ece/alternates/LANDSCAPE_1200/55317026600_72b9573c56_o.jpg",
@@ -146472,7 +146092,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T03:03:29+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/d91hzr/article71858318.ece/alternates/LANDSCAPE_1200/AFP_E3EF6WG.jpg",
@@ -146518,7 +146138,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T03:03:29+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/k520kx/article71857130.ece/alternates/LANDSCAPE_1200/bl12-Think1-MaiGJGGTU6FR.4.jpg.jpg",
@@ -146773,7 +146393,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T03:03:29+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/vlkfqt/article71852228.ece/alternates/LANDSCAPE_1200/Image%202.JPG",
@@ -146968,7 +146588,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T05:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
@@ -147367,7 +146987,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T05:47:46+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ejbtig/article71858414.ece/alternates/LANDSCAPE_1200/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA.JPG",
@@ -147435,7 +147055,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T05:47:46+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
@@ -147481,7 +147101,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T05:47:46+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg",
@@ -148089,7 +147709,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T07:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/th5094/article71858460.ece/alternates/LANDSCAPE_1200/AFP_E3EP6G3.jpg",
@@ -148135,7 +147755,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T07:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/x32pw8/article71858469.ece/alternates/LANDSCAPE_1200/iStock-1082062968.jpg",
@@ -148406,7 +148026,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T07:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/jb93u2/article71858485.ece/alternates/LANDSCAPE_1200/Asian_Games_Cricket_21_7.jpg",
@@ -148452,7 +148072,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T07:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/qdhayk/article71857373.ece/alternates/LANDSCAPE_1200/GettyImages-2308495680.jpg",
@@ -148794,7 +148414,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T09:03:32+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/iap000/article71858635.ece/alternates/LANDSCAPE_1200/iStock-926715786.jpg",
@@ -148976,7 +148596,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T09:03:32+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/80d9cp/article71858575.ece/alternates/LANDSCAPE_1200/G7XPrdvXgAAvLwx.jpeg",
@@ -149022,7 +148642,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T09:03:32+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
@@ -149068,7 +148688,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T09:03:38+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
@@ -149620,7 +149240,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T11:03:41+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -149666,7 +149286,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T11:03:41+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
@@ -150353,7 +149973,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T12:57:02+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6nrn90/article71859131.ece/alternates/LANDSCAPE_1200/AFP_E2ZE364.jpg",
@@ -150399,7 +150019,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T12:57:02+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/f6fbpk/article71858979.ece/alternates/LANDSCAPE_1200/2026-12-09T060012Z_1475399182_RC2NROAPQ12A_RTRMADP_3_IRAQ-ZAIDI-MILITIA.JPG",
@@ -150445,7 +150065,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T12:57:05+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
@@ -150491,7 +150111,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T12:57:05+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/924shz/article71858989.ece/alternates/LANDSCAPE_1200/Israel_Politics_96136.jpg",
@@ -150537,7 +150157,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T12:57:05+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/mrbyyg/article71858974.ece/alternates/LANDSCAPE_1200/2026-12-26T105247Z_1860859716_RC2MFPAF798Z_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
@@ -150583,7 +150203,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T12:57:05+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/cp4nvr/article71858957.ece/alternates/LANDSCAPE_1200/Pakistan_Al-Jazeera_768_.jpg",
@@ -150629,7 +150249,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T12:57:05+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/sd4ouv/article71858811.ece/alternates/LANDSCAPE_1200/Chad_Soldiers_Killed_36327.jpg",
@@ -151277,7 +150897,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/22lj5f/article71859508.ece/alternates/LANDSCAPE_1200/AFP_E3F36T4.jpg",
@@ -151334,7 +150954,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/c1qgqx/article71859294.ece/alternates/LANDSCAPE_1200/iStock-2282752565.jpg",
@@ -151380,7 +151000,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/c7rx49/article71859265.ece/alternates/LANDSCAPE_1200/2026-12-26T130139Z_1898081045_RC2NFPAAQ9AX_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH.JPG",
@@ -151426,7 +151046,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ff4cu9/article71859211.ece/alternates/LANDSCAPE_1200/Russia_Putin_12248.jpg",
@@ -151472,7 +151092,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
@@ -151540,7 +151160,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1798292506.jpg?resize=1920%2C1080&amp;quality=80",
@@ -151578,7 +151198,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440",
@@ -151681,7 +151301,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T15:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sport/lty5r7/article71859544.ece/alternates/LANDSCAPE_1200/Sourav%20Kothari-Asian.JPG",
@@ -152223,7 +151843,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/otk7zv/article71860075.ece/alternates/LANDSCAPE_1200/2026-12-26T145436Z_1898432319_RC29APASLL5L_RTRMADP_3_IRAQ-SECURITY.JPG",
@@ -152269,7 +151889,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/9wslw6/article71860014.ece/alternates/LANDSCAPE_1200/2026-12-26T111230Z_127282691_RC2KFPAM8588_RTRMADP_3_IRAN-CRISIS-YEMEN.JPG",
@@ -152315,7 +151935,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/mqmand/article71859853.ece/alternates/LANDSCAPE_1200/2026-12-18T215007Z_1158791021_RC2LAPAE3GRS_RTRMADP_3_USA-TRUMP-SOUTH-KOREA.JPG",
@@ -152361,7 +151981,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/lncfzo/article71859790.ece/alternates/LANDSCAPE_1200/AFP__20261226__E3F28NQ__v1__HighRes__YemenSaudiIranUsIsraelWar.jpg",
@@ -152407,7 +152027,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/elr43u/article71860086.ece/alternates/LANDSCAPE_1200/2026-10-23T105548Z_1872177670_RC2NJMA2GVB3_RTRMADP_3_INFOSYS-RESULTS.JPG",
@@ -152475,7 +152095,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
@@ -152521,7 +152141,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fdf083f83-1798299400.jpg?resize=1920%2C1440",
@@ -152578,7 +152198,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fd83b-1798297659.jpg?resize=1200%2C675",
@@ -152624,7 +152244,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798299713.jpg?resize=1200%2C675",
@@ -152673,7 +152293,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798298035.jpg?resize=1918%2C1080&amp;quality=80",
@@ -152711,7 +152331,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:34+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798297492.jpg?resize=1920%2C1080&amp;quality=80",
@@ -152771,7 +152391,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T17:03:36+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/1boqho/article71859744.ece/alternates/LANDSCAPE_1200/01Ind.jpg",
@@ -152938,7 +152558,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:33+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/wngjmb/article71860144.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiG1NGNE97S.3.jpg.jpg",
@@ -152984,7 +152604,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:33+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/aqpx0w/article71860129.ece/alternates/LANDSCAPE_1200/PTI10_01_2026_000354B.jpg",
@@ -153131,7 +152751,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:33+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
@@ -153150,9 +152770,9 @@
    "id": "28c784b0fdba",
    "kind": "summary",
    "headline": "Hezbollah supporters resume anti-government protests and block Beirut airport",
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
    "summary": "Demonstrations by Hezbollah supporters resumed in Lebanon after a two-day pause for Christmas, resulting in blocked roads leading to Beirut airport and causing disruptions for holiday travellers. The ongoing showdown was triggered by government efforts to disarm the Iran-backed group and refer the seizure of explosives to a national security court. Lebanese President Joseph Aoun called for dialogue, while religious leaders questioned the group's national identity.",
-   "description": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
    "long": false,
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
    "video_url": null,
@@ -153162,7 +152782,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-12-26T18:27:47+00:00",
+   "published_at": "2026-12-26T23:03:13+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -153177,7 +152797,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:33+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
@@ -153223,7 +152843,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:33+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347533450431-1798304958.jpg?resize=1920%2C1440",
@@ -153280,7 +152900,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:35+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/indonesia-landlside-horizontal-thumb-1798304668.jpg?resize=1920%2C1080&amp;quality=80",
@@ -153318,7 +152938,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:35+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798304119.jpg?resize=1200%2C675",
@@ -153356,7 +152976,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:35+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/2300qc/article71860173.ece/alternates/LANDSCAPE_1200/South_Africa_England_Cricket_46_52.jpg",
@@ -153402,7 +153022,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T18:50:35+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/z7mu9a/article71860169.ece/alternates/LANDSCAPE_1200/CORRECTION_Australia_New_Zealand_Cricket_19243.jpg",
@@ -153459,7 +153079,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T19:03:29+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
@@ -153527,7 +153147,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -153584,7 +153204,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -153630,7 +153250,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ayawgt/article71860204.ece/alternates/LANDSCAPE_1200/G2__Summit_2945_.jpg",
@@ -153676,7 +153296,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/eoiufd/article71860112.ece/alternates/LANDSCAPE_1200/final.jpg",
@@ -153722,7 +153342,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
@@ -153768,7 +153388,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg?resize=1200%2C675",
@@ -153814,7 +153434,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/iraq-high-alert-horizontal-thumb-1798316443.jpg?resize=1920%2C1080&amp;quality=80",
@@ -153863,7 +153483,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&amp;quality=80",
@@ -153909,7 +153529,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-26T21:03:31+00:00"
   },
-  "updated_at": "2026-12-26T21:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:53+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/4iw4i9/article71860239.ece/alternates/LANDSCAPE_1200/HafPR2EacAAlnZ2.jpg",
@@ -153956,5 +153576,377 @@
    "at": "2026-12-26T21:03:31+00:00"
   },
   "updated_at": "2026-12-26T21:03:31+00:00"
+ },
+ "7aa0f5d6f26d": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:53+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.thehindu.com/theme/images/og-image.png",
+  "video_url": null,
+  "word_count": 409,
+  "format": "article",
+  "summary": {
+   "headline": "Andhra Pradesh launches Project Sanjeevani to expand health cover",
+   "summary": "The Andhra Pradesh government launched Project Sanjeevani in Kadapa district to deliver healthcare services and digital health records to 5.3 crore citizens. Minister Satya Kumar Yadav announced that 930 health vehicles will provide free tests across the state. The initiative also revives the NTR Baby Kit scheme to support approximately 2.45 lakh mothers annually with essential infant care items.",
+   "words": 59,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:52+00:00"
+  },
+  "card": {
+   "id": "7aa0f5d6f26d",
+   "kind": "summary",
+   "headline": "Andhra Pradesh launches Project Sanjeevani to expand health cover",
+   "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+   "summary": "The Andhra Pradesh government launched Project Sanjeevani in Kadapa district to deliver healthcare services and digital health records to 5.3 crore citizens. Minister Satya Kumar Yadav announced that 930 health vehicles will provide free tests across the state. The initiative also revives the NTR Baby Kit scheme to support approximately 2.45 lakh mothers annually with essential infant care items.",
+   "description": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
+   "long": false,
+   "image": null,
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
+   "published_at": "2026-12-26T21:42:31+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "b4feb8d16b7d": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:48+00:00"
+ },
+ "726d9a2386cb": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:48+00:00"
+ },
+ "c129772984d2": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:53+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/1gu1pt/article71860218.ece/alternates/LANDSCAPE_1200/PTI11_22_2026_000230B.jpg",
+  "video_url": null,
+  "word_count": 651,
+  "format": "article",
+  "summary": {
+   "headline": "Amritsar court permits jailed MP Amritpal Singh to attend Parliament session",
+   "summary": "An Amritsar local court allowed jailed Khadoor Sahib member of parliament Amritpal Singh to attend the remainder of the Winter Session from December 28 to 30. The court directed the Punjab government to transport him under police escort from Dibrugarh Central Jail to Parliament. He remains prohibited from using communication devices or interacting with the media during the temporary release.",
+   "words": 60,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:52+00:00"
+  },
+  "card": {
+   "id": "c129772984d2",
+   "kind": "summary",
+   "headline": "Amritsar court permits jailed MP Amritpal Singh to attend Parliament session",
+   "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+   "summary": "An Amritsar local court allowed jailed Khadoor Sahib member of parliament Amritpal Singh to attend the remainder of the Winter Session from December 28 to 30. The court directed the Punjab government to transport him under police escort from Dibrugarh Central Jail to Parliament. He remains prohibited from using communication devices or interacting with the media during the temporary release.",
+   "description": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/1gu1pt/article71860218.ece/alternates/LANDSCAPE_1200/PTI11_22_2026_000230B.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+   "published_at": "2026-12-26T18:54:13+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "57d39bfdc329": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:53+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/6lr8a7/article71860216.ece/alternates/LANDSCAPE_1200/20261226597L.jpg",
+  "video_url": null,
+  "word_count": 287,
+  "format": "article",
+  "summary": {
+   "headline": "American couple arrested in Jaipur for producing explicit child videos",
+   "summary": "Jaipur police arrested American nationals James Brady McNeely and Shelby McNeely on December 26, 2026, for allegedly recording and distributing sexually explicit videos of children. Authorities recovered electronic devices containing objectionable material from their rented home in Hussain Colony. Investigators stated the suspects lured local boys to the residence under the guise of teaching English and playing games.",
+   "words": 58,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:52+00:00"
+  },
+  "card": {
+   "id": "57d39bfdc329",
+   "kind": "summary",
+   "headline": "American couple arrested in Jaipur for producing explicit child videos",
+   "title": "American couple held in Jaipur for shooting ‘sexually-explicit’ videos of children, ‘circulating’ those online",
+   "summary": "Jaipur police arrested American nationals James Brady McNeely and Shelby McNeely on December 26, 2026, for allegedly recording and distributing sexually explicit videos of children. Authorities recovered electronic devices containing objectionable material from their rented home in Hussain Colony. Investigators stated the suspects lured local boys to the residence under the guise of teaching English and playing games.",
+   "description": "Accused James Brady McNeely (39) and his wife, Shelby McNeely (32), are residents of Cleburne in Texas, United States. They were living in a rented accommodation in Hussain Colony in Jaipur's Brahmpuri police station area",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/6lr8a7/article71860216.ece/alternates/LANDSCAPE_1200/20261226597L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/american-couple-held-in-jaipur-for-shooting-sexually-explicit-videos-of-children-circulating-those-online/article71860213.ece",
+   "published_at": "2026-12-26T18:45:32+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "e98b9a38887d": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:48+00:00"
+ },
+ "e0673e17422f": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 5,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:53+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+  "video_url": null,
+  "word_count": 318,
+  "format": "article",
+  "summary": {
+   "headline": "Israel targets Hezbollah military commander Bilal Abu Issa in Beirut strike",
+   "summary": "The Israel Defense Forces conducted an air strike south of Beirut targeting Hezbollah chief of staff Bilal Abu Issa. According to Israeli media, the military believes Abu Issa was killed in the Mount Lebanon area. The attack marks a major escalation following the resumption of fighting in March. The Lebanese health ministry reports that at least 4,390 people have died in Israeli attacks across Lebanon since March.",
+   "words": 67,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:52+00:00"
+  },
+  "card": {
+   "id": "e0673e17422f",
+   "kind": "summary",
+   "headline": "Israel targets Hezbollah military commander Bilal Abu Issa in Beirut strike",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "summary": "The Israel Defense Forces conducted an air strike south of Beirut targeting Hezbollah chief of staff Bilal Abu Issa. According to Israeli media, the military believes Abu Issa was killed in the Mount Lebanon area. The attack marks a major escalation following the resumption of fighting in March. The Lebanese health ministry reports that at least 4,390 people have died in Israeli attacks across Lebanon since March.",
+   "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "news",
+   "significance": 5,
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-26T21:38:10+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "b770b7b10bb2": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:48+00:00"
+ },
+ "52be4095fb68": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "other",
+   "significance": 1,
+   "category": "Sports",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:48+00:00"
+ },
+ "5583f543c719": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:53+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798321475.jpg?resize=1920%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 46,
+  "format": "video",
+  "card": {
+   "id": "5583f543c719",
+   "kind": "video",
+   "headline": "Halal butchery in France faces online Islamophobic attacks",
+   "title": "Halal butchery in France faces online Islamophobic attacks",
+   "summary": null,
+   "description": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798321475.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+   "published_at": "2026-12-26T21:44:53+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "f1fd197f83a1": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 5,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:53+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/hezbollah-horizontal-thumb-1798320988.jpg?resize=1920%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 42,
+  "format": "video",
+  "card": {
+   "id": "f1fd197f83a1",
+   "kind": "video",
+   "headline": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "summary": null,
+   "description": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/hezbollah-horizontal-thumb-1798320988.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 5,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+   "published_at": "2026-12-26T21:37:24+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "d4d2be5c086c": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:53+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 309,
+  "format": "article",
+  "summary": {
+   "headline": "Poland and Finland report new Russian airspace violations",
+   "summary": "Poland and Finland reported new airspace violations involving Russian military hardware on Friday and Saturday. The Polish military stated a drone crossed its border likely due to Ukrainian electronic signal disruption, while Finland monitored a military plane over the Gulf of Finland. Finnish President Alexander Stubb noted no evidence of a deliberate target against his nation as European authorities investigate the incidents.",
+   "words": 62,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:52+00:00"
+  },
+  "card": {
+   "id": "d4d2be5c086c",
+   "kind": "summary",
+   "headline": "Poland and Finland report new Russian airspace violations",
+   "title": "Poland and Finland report new Russian military airspace violations",
+   "summary": "Poland and Finland reported new airspace violations involving Russian military hardware on Friday and Saturday. The Polish military stated a drone crossed its border likely due to Ukrainian electronic signal disruption, while Finland monitored a military plane over the Gulf of Finland. Finnish President Alexander Stubb noted no evidence of a deliberate target against his nation as European authorities investigate the incidents.",
+   "description": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "published_at": "2026-12-26T21:25:48+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "18cc41dc14ed": {
+  "first_seen": "2026-12-26T23:03:48+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T23:03:48+00:00"
+  },
+  "updated_at": "2026-12-26T23:03:48+00:00"
  }
 }
