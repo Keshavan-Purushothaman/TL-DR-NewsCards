@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26T05:03:48+00:00",
- "seconds": 19.2,
+ "at": "2026-12-26T05:47:50+00:00",
+ "seconds": 12.0,
  "fetched": 206,
  "past_rules": 201,
  "past_triage": 133,
@@ -23,23 +23,23 @@
   "untriaged": 0
  },
  "extract": {
-  "ok": 119,
+  "ok": 120,
   "short": 1,
-  "video_only": 13
+  "video_only": 12
  },
  "summarize": {
-  "candidates": 7,
-  "sent": 7,
+  "candidates": 5,
+  "sent": 5,
   "deferred": 0,
-  "api_calls": 2,
-  "got": 7,
+  "api_calls": 1,
+  "got": 5,
   "long": 0,
   "model": "gemini-3.5-flash-lite"
  },
- "feed_cards": 546,
+ "feed_cards": 544,
  "feed_kinds": {
-  "summary": 485,
-  "video": 59,
+  "summary": 482,
+  "video": 60,
   "preview": 2
  }
 }
