@@ -1,802 +1,4 @@
 {
- "18bc8d3c153a": {
-  "first_seen": "2026-12-17T13:03:38+00:00",
-  "triage": {
-   "type": "sport_result",
-   "significance": 2,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T13:03:38+00:00"
-  },
-  "updated_at": "2026-12-17T13:03:38+00:00"
- },
- "b1f68e4aea9a": {
-  "first_seen": "2026-12-17T13:03:38+00:00",
-  "triage": {
-   "type": "sport_result",
-   "significance": 3,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T13:03:38+00:00"
-  },
-  "updated_at": "2026-12-18T11:05:22+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/2744pr/article71826961.ece/alternates/LANDSCAPE_1200/_KMK9128.JPG",
-  "video_url": null,
-  "word_count": 414,
-  "format": "article",
-  "summary": {
-   "headline": "Rohit Sharma and Mohammed Siraj lead India to a victory against Sri Lanka",
-   "summary": "Rohit Sharma scored a magnificent 179 runs off 122 deliveries during the second one-day international cricket match against Sri Lanka on Wednesday, anchoring India to a winning total. Meanwhile, fast bowler Mohammed Siraj claimed crucial breakthroughs in the bowling attack to seal the victory. The performance strengthens India's preparations ahead of the upcoming World Cup.",
-   "words": 55,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T13:05:01+00:00"
-  },
-  "card": {
-   "id": "b1f68e4aea9a",
-   "kind": "summary",
-   "headline": "Rohit Sharma and Mohammed Siraj lead India to a victory against Sri Lanka",
-   "title": "Rohit’s batting masterclass and Siraj’s big heart lights up India’s win in the second ODI against Sri Lanka",
-   "summary": "Rohit Sharma scored a magnificent 179 runs off 122 deliveries during the second one-day international cricket match against Sri Lanka on Wednesday, anchoring India to a winning total. Meanwhile, fast bowler Mohammed Siraj claimed crucial breakthroughs in the bowling attack to seal the victory. The performance strengthens India's preparations ahead of the upcoming World Cup.",
-   "description": "",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/2744pr/article71826961.ece/alternates/LANDSCAPE_1200/_KMK9128.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "Sport",
-   "category": "Sports",
-   "type": "sport_result",
-   "significance": 3,
-   "url": "https://www.thehindu.com/sport/cricket/rohits-batting-masterclass-and-sirajs-big-heart-lights-up-indias-win-in-the-second-odi-against-sri-lanka/article71826474.ece",
-   "published_at": "2026-12-17T11:54:28+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "9633c46c6b9e": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Science",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/5sftzp/article71827933.ece/alternates/LANDSCAPE_1200/IMG_MP_-_US-NEED-FOR-DEN_2_1_NUDO70U3.jpg",
-  "video_url": null,
-  "word_count": 679,
-  "format": "article",
-  "summary": {
-   "headline": "IISc oral cancer screening tool reaches 80,000 people across India",
-   "summary": "An AI-enabled mobile application called Aarogya Aarohan has screened over 80,000 people for oral cancer across India. Developed by the Indian Institute of Science in Bengaluru, the tool assists frontline healthcare workers in identifying suspicious lesions. The initiative aims to improve early detection rates in areas with limited access to specialists and poor screening coverage.",
-   "words": 55,
-   "long": false,
-   "model": "gemini-3.1-flash-lite",
-   "at": "2026-12-17T15:05:01+00:00"
-  },
-  "card": {
-   "id": "9633c46c6b9e",
-   "kind": "summary",
-   "headline": "IISc oral cancer screening tool reaches 80,000 people across India",
-   "title": "IISc’s AI-enabled oral cancer screening initiative reaches 80,000 people across India",
-   "summary": "An AI-enabled mobile application called Aarogya Aarohan has screened over 80,000 people for oral cancer across India. Developed by the Indian Institute of Science in Bengaluru, the tool assists frontline healthcare workers in identifying suspicious lesions. The initiative aims to improve early detection rates in areas with limited access to specialists and poor screening coverage.",
-   "description": "Mobile phone-based tool helps frontline healthcare workers identify suspicious lesions and refer patients for further evaluation",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/5sftzp/article71827933.ece/alternates/LANDSCAPE_1200/IMG_MP_-_US-NEED-FOR-DEN_2_1_NUDO70U3.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "Science",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/karnataka/iiscs-ai-enabled-oral-cancer-screening-initiative-reaches-80000-people-across-india/article71827377.ece",
-   "published_at": "2026-12-17T15:01:40+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "0d0a7371ff4a": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "17294c9865cf": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.thehindu.com/theme/images/og-image.png",
-  "video_url": null,
-  "word_count": 299,
-  "format": "article",
-  "summary": {
-   "headline": "Kerala investigates critical mineral extraction from dam silt",
-   "summary": "The government of Kerala is testing silt collected from the Kallada and Maniyar dams to determine if it contains extractable critical minerals. Officials from the Nonferrous Materials Technology Development Centre are conducting the analysis to address reduced dam storage capacity. This initiative aligns with the state's broader Rare Earth and Critical Minerals Corridor project.",
-   "words": 54,
-   "long": false,
-   "model": "gemini-3.1-flash-lite",
-   "at": "2026-12-17T15:05:01+00:00"
-  },
-  "card": {
-   "id": "17294c9865cf",
-   "kind": "summary",
-   "headline": "Kerala investigates critical mineral extraction from dam silt",
-   "title": "Keralam probing critical minerals in silt accumulation in dams",
-   "summary": "The government of Kerala is testing silt collected from the Kallada and Maniyar dams to determine if it contains extractable critical minerals. Officials from the Nonferrous Materials Technology Development Centre are conducting the analysis to address reduced dam storage capacity. This initiative aligns with the state's broader Rare Earth and Critical Minerals Corridor project.",
-   "description": "The dam-based initiative is part of a Keralam government endeavour to explore and tap the potential of critical mineral resources along the State’s southern coast and rare earth deposits",
-   "long": false,
-   "image": null,
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/kerala/keralam-probing-critical-minerals-in-silt-accumulation-in-dams/article71827866.ece",
-   "published_at": "2026-12-17T15:00:37+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "d2a7aedc124c": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/vcb4hq/article71827925.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-10-03%20at%2011.06.53.jpeg",
-  "video_url": null,
-  "word_count": 382,
-  "format": "article",
-  "summary": {
-   "headline": "Congress to protest against centre over delayed drought relief in Karnataka",
-   "summary": "The ruling Congress party in Karnataka announced plans to stage a protest against the central government on Friday, December 18, 2026, alleging neglect in releasing drought relief funds and development assistance. According to Karnataka Pradesh Congress Committee president B.K. Hariprasad, the state has experienced severe drought, yet the centre has failed to respond to requests for ₹22,000 crore led by Chief Minister D.K. Shivakumar.",
-   "words": 64,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:30+00:00"
-  },
-  "card": {
-   "id": "d2a7aedc124c",
-   "kind": "summary",
-   "headline": "Congress to protest against centre over delayed drought relief in Karnataka",
-   "title": "Congress to protest today against Centre’s delay in providing drought relief",
-   "summary": "The ruling Congress party in Karnataka announced plans to stage a protest against the central government on Friday, December 18, 2026, alleging neglect in releasing drought relief funds and development assistance. According to Karnataka Pradesh Congress Committee president B.K. Hariprasad, the state has experienced severe drought, yet the centre has failed to respond to requests for ₹22,000 crore led by Chief Minister D.K. Shivakumar.",
-   "description": "",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/vcb4hq/article71827925.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-10-03%20at%2011.06.53.jpeg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/karnataka/congress-to-protest-today-against-centres-delay-in-providing-drought-relief/article71827845.ece",
-   "published_at": "2026-12-17T15:00:19+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "da3867219de0": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Tech",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-18T05:03:50+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/wpuaob/article71827927.ece/alternates/LANDSCAPE_1200/10258_16_12_2026_20_56_59_1_KLB_AI_ROAD_MAPPING_3.JPG",
-  "video_url": null,
-  "word_count": 409,
-  "format": "article",
-  "summary": {
-   "headline": "Start-up uses artificial intelligence to monitor urban infrastructure in Kalaburagi",
-   "summary": "A young entrepreneur-founded start-up named AIR-Ai utilized artificial intelligence to survey 882 kilometres of roads across Kalaburagi between July and August 2026. The inspection analyzed nearly 290,000 geotagged photographs, identifying thousands of potholes and utility cuts. Co-founder Abdul Samad Marpalli stated that the initiative aims to provide civic authorities with precise data to prioritize road repairs and improve municipal governance.",
-   "words": 60,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:30+00:00"
-  },
-  "card": {
-   "id": "da3867219de0",
-   "kind": "summary",
-   "headline": "Start-up uses artificial intelligence to monitor urban infrastructure in Kalaburagi",
-   "title": "Entrepreneurs use AI for smart urban infrastructure monitoring in Kalaburagi",
-   "summary": "A young entrepreneur-founded start-up named AIR-Ai utilized artificial intelligence to survey 882 kilometres of roads across Kalaburagi between July and August 2026. The inspection analyzed nearly 290,000 geotagged photographs, identifying thousands of potholes and utility cuts. Co-founder Abdul Samad Marpalli stated that the initiative aims to provide civic authorities with precise data to prioritize road repairs and improve municipal governance.",
-   "description": "A start-up is helping urban local bodies improve civic governance through technology-driven monitoring of roads, sanitation",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/wpuaob/article71827927.ece/alternates/LANDSCAPE_1200/10258_16_12_2026_20_56_59_1_KLB_AI_ROAD_MAPPING_3.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "Tech",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/karnataka/entrepreneurs-use-ai-for-smart-urban-infrastructure-monitoring-in-kalaburagi/article71827651.ece",
-   "published_at": "2026-12-18T03:45:14+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "18a0544f4fca": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/news/cities/Hyderabad/fw22up/article71826816.ece/alternates/LANDSCAPE_1200/Image%20-%202026-12-17T162510.014.jpeg",
-  "video_url": null,
-  "word_count": 483,
-  "format": "article",
-  "summary": {
-   "headline": "Cyberabad police report decline in cognisable offences and surge in drug seizures",
-   "summary": "Cyberabad commissioner M. Ramesh released the 2026 annual report on Thursday, December 17, 2026, revealing an 8.7% decrease in total cognisable offences to 24,355 cases. Meanwhile, drug seizures nearly doubled to 2,042.7 kilograms valued at ₹11.68 crore, and the grave crime detection rate improved to 85%. The data also highlights major anti-human trafficking operations and the successful rescue of 1,866 children.",
-   "words": 61,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:30+00:00"
-  },
-  "card": {
-   "id": "18a0544f4fca",
-   "kind": "summary",
-   "headline": "Cyberabad police report decline in cognisable offences and surge in drug seizures",
-   "title": "Cyberabad sees 8.7% dip in cognisable offences, drug seizures nearly double",
-   "summary": "Cyberabad commissioner M. Ramesh released the 2026 annual report on Thursday, December 17, 2026, revealing an 8.7% decrease in total cognisable offences to 24,355 cases. Meanwhile, drug seizures nearly doubled to 2,042.7 kilograms valued at ₹11.68 crore, and the grave crime detection rate improved to 85%. The data also highlights major anti-human trafficking operations and the successful rescue of 1,866 children.",
-   "description": "Cyber crime cases fall 43%, with ₹60 crore refunded to victims, while child sexual abuse material cases rise sharply",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/news/cities/Hyderabad/fw22up/article71826816.ece/alternates/LANDSCAPE_1200/Image%20-%202026-12-17T162510.014.jpeg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/cyberabad-sees-87-dip-in-crime-but-drug-seizures-nearly-double-493-killed-in-road-accidents/article71826770.ece",
-   "published_at": "2026-12-17T14:59:12+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "dd1a31a087e7": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "44455d4d6d5f": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "14f39e384920": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 1,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "e72c23738088": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/in7rsw/article71827734.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_18_19_27_1_IMG_20261217_WA0023.JPG",
-  "video_url": null,
-  "word_count": 496,
-  "format": "article",
-  "summary": {
-   "headline": "Union Minister announces green molecule supply from Kakinada to Japan by 2029",
-   "summary": "Union Minister of New and Renewable Energy Pralhad V. Joshi announced that green molecule exports from AM Green's Kakinada facility to Japan will launch by 2029. Speaking at a summit in Andhra Pradesh, he also detailed a new green hydrogen refuelling station in Bayyavaram and significant central funding for regional renewable energy projects aimed at industrial decarbonization.",
-   "words": 57,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:32+00:00"
-  },
-  "card": {
-   "id": "e72c23738088",
-   "kind": "summary",
-   "headline": "Union Minister announces green molecule supply from Kakinada to Japan by 2029",
-   "title": "Green molecule supply from Kakinada to Japan will begin in 2029, says Union Minister",
-   "summary": "Union Minister of New and Renewable Energy Pralhad V. Joshi announced that green molecule exports from AM Green's Kakinada facility to Japan will launch by 2029. Speaking at a summit in Andhra Pradesh, he also detailed a new green hydrogen refuelling station in Bayyavaram and significant central funding for regional renewable energy projects aimed at industrial decarbonization.",
-   "description": "Development of India’s first green hydrogen hub at Pudimadaka in Anakapalli district is progressing at a brisk pace, says Union Minister of New & Renewable Energy Pralhad V. Joshi and offers to provide a fleet of 20 to 25 hydrogen-powered buses to Andhra Pradesh; Chief Minister N. Chandrababu Naidu seeks Centre’s support for establishment of Indian School of Energy in Amaravati",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/in7rsw/article71827734.ece/alternates/LANDSCAPE_1200/10745_17_12_2026_18_19_27_1_IMG_20261217_WA0023.JPG",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "Business",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/green-molecule-supply-from-kakinada-to-japan-will-begin-in-2029-says-union-minister/article71827358.ece",
-   "published_at": "2026-12-17T14:53:47+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "9e2602cc3e2c": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/xnm7be/article71827873.ece/alternates/LANDSCAPE_1200/Team-UDF-has-GNVGQPUGF.3.jpg.jpg",
-  "video_url": null,
-  "word_count": 270,
-  "format": "article",
-  "summary": {
-   "headline": "Pinarayi Vijayan calls re-examination of Chintha Jerome thesis political vendetta",
-   "summary": "Leader of Opposition Pinarayi Vijayan condemned the Kerala University Syndicate's decision to investigate and re-examine the PhD thesis of Democratic Youth Federation of India state president Chintha Jerome, calling it pure political vendetta. Mr. Vijayan stated on Thursday, December 17, 2026, that reviewing a doctorate awarded in August 2021 over minor reference errors violates academic precedents and rules set by the University Grants Commission.",
-   "words": 64,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:30+00:00"
-  },
-  "card": {
-   "id": "9e2602cc3e2c",
-   "kind": "summary",
-   "headline": "Pinarayi Vijayan calls re-examination of Chintha Jerome thesis political vendetta",
-   "title": "Decision to re-examine Chintha Jerome’s PhD thesis ‘pure political vendetta,’ says Pinarayi",
-   "summary": "Leader of Opposition Pinarayi Vijayan condemned the Kerala University Syndicate's decision to investigate and re-examine the PhD thesis of Democratic Youth Federation of India state president Chintha Jerome, calling it pure political vendetta. Mr. Vijayan stated on Thursday, December 17, 2026, that reviewing a doctorate awarded in August 2021 over minor reference errors violates academic precedents and rules set by the University Grants Commission.",
-   "description": "Chintha Jerome was awarded a doctorate in English by the Kerala University in August 2021 for her PhD thesis, ‘Ideological Underpinnings in Select Malayalam Commercial Films of the Post-Liberation Era.’ Recently, a Kerala varsity Syndicate subcommittee had found irregularities and errors in it",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/xnm7be/article71827873.ece/alternates/LANDSCAPE_1200/Team-UDF-has-GNVGQPUGF.3.jpg.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/kerala/decision-to-re-examine-chintha-jeromes-phd-thesis-pure-political-vendetta-says-pinarayi/article71827244.ece",
-   "published_at": "2026-12-17T14:52:23+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "7e7f69ff4b06": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.thehindu.com/theme/images/og-image.png",
-  "video_url": null,
-  "word_count": 199,
-  "format": "article",
-  "summary": {
-   "headline": "Cyberabad commissioner reports drop in overall cybercrime cases alongside rising financial fraud",
-   "summary": "Cyberabad police reported a 43% decline in overall cybercrime cases to 3,971 for the year 2026, with total victim financial losses dropping by 37.4% to ₹249.62 crore. Presenting the annual report on Thursday, December 17, 2026, Police Commissioner M. Ramesh noted that trading fraud generated the largest losses, while social media fraud and child sexual abuse material cases experienced sharp increases.",
-   "words": 61,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:30+00:00"
-  },
-  "card": {
-   "id": "7e7f69ff4b06",
-   "kind": "summary",
-   "headline": "Cyberabad commissioner reports drop in overall cybercrime cases alongside rising financial fraud",
-   "title": "Cybercrime cases fall by 43% in Cyberabad, but social media fraud rises sharply",
-   "summary": "Cyberabad police reported a 43% decline in overall cybercrime cases to 3,971 for the year 2026, with total victim financial losses dropping by 37.4% to ₹249.62 crore. Presenting the annual report on Thursday, December 17, 2026, Police Commissioner M. Ramesh noted that trading fraud generated the largest losses, while social media fraud and child sexual abuse material cases experienced sharp increases.",
-   "description": "Victims lose a total of ₹249.62 crore in 2026, with trading scams accounting for more than half the losses; police facilitate refunds of ₹60 crore",
-   "long": false,
-   "image": null,
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/telangana/cybercrime-cases-fall-by-43-in-cyberabad-but-social-media-fraud-rises-sharply/article71826926.ece",
-   "published_at": "2026-12-17T14:51:26+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "d89de7935e6a": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "deeb471ce76f": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "03e3308725b0": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "5b00bdef8f3b": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://www.thehindu.com/theme/images/og-image.png",
-  "video_url": null,
-  "word_count": 251,
-  "format": "article",
-  "summary": {
-   "headline": "Telangana official links opposition leader's family to human egg collection racket",
-   "summary": "Telangana Mineral Development Corporation Chairman Eeravathri Anil questioned Bharat Rashtra Samithi working president K.T. Rama Rao over his family's past business associations with Oasis Fertility promoters. Citing Ministry of Corporate Affairs records and election affidavits, Anil alleged financial links to Sadguru Healthcare Services, raising questions about a 2015 stake acquisition and subsequent company growth.",
-   "words": 54,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:57+00:00"
-  },
-  "card": {
-   "id": "5b00bdef8f3b",
-   "kind": "summary",
-   "headline": "Telangana official links opposition leader's family to human egg collection racket",
-   "title": "KTR’s family business interests linked to oocyte racket, alleges former Congress MLA",
-   "summary": "Telangana Mineral Development Corporation Chairman Eeravathri Anil questioned Bharat Rashtra Samithi working president K.T. Rama Rao over his family's past business associations with Oasis Fertility promoters. Citing Ministry of Corporate Affairs records and election affidavits, Anil alleged financial links to Sadguru Healthcare Services, raising questions about a 2015 stake acquisition and subsequent company growth.",
-   "description": "",
-   "long": false,
-   "image": null,
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/telangana/ktrs-family-business-interests-linked-to-oocyte-racket-alleges-former-congress-mla/article71827465.ece",
-   "published_at": "2026-12-17T14:47:39+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "926017195ad8": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 5,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-18T07:04:03+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/w8itsy/article71827832.ece/alternates/LANDSCAPE_1200/20261217516L.jpg",
-  "video_url": null,
-  "word_count": 514,
-  "format": "article",
-  "summary": {
-   "headline": "Indian Prime Minister concludes four-nation tour after finalizing multiple trade deals",
-   "summary": "Prime Minister Narendra Modi returned home on December 17, 2026, after completing a four-nation tour that included stops in Belgium, the United States, Canada, and the Czech Republic. During the visit, India and the European Union signed a major trade pact and a maritime security agreement. Additionally, Modi advanced economic partnerships and discussed regional stability with global leaders to double bilateral trade.",
-   "words": 62,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:32+00:00"
-  },
-  "card": {
-   "id": "926017195ad8",
-   "kind": "summary",
-   "headline": "Indian Prime Minister concludes four-nation tour after finalizing multiple trade deals",
-   "title": "PM Modi departs for Delhi after concluding four-nation tour",
-   "summary": "Prime Minister Narendra Modi returned home on December 17, 2026, after completing a four-nation tour that included stops in Belgium, the United States, Canada, and the Czech Republic. During the visit, India and the European Union signed a major trade pact and a maritime security agreement. Additionally, Modi advanced economic partnerships and discussed regional stability with global leaders to double bilateral trade.",
-   "description": "During PM Modi's tour to Belgium, India and the European Union signed a landmark trade pact, which is set to slash tariffs on 99% of Indian exports to the EU and over 96% of EU shipments to India, according to officials",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/w8itsy/article71827832.ece/alternates/LANDSCAPE_1200/20261217516L.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "India",
-   "type": "news",
-   "significance": 5,
-   "url": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece",
-   "published_at": "2026-12-17T14:46:26+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "c581a7296798": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "593aaeea195b": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "c54624ca84dc": {
-  "first_seen": "2026-12-17T15:03:44+00:00",
-  "triage": {
-   "type": "analysis",
-   "significance": 2,
-   "category": "Other",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:03:44+00:00"
-  },
-  "updated_at": "2026-12-17T15:03:44+00:00"
- },
- "6fc71729e33e": {
-  "first_seen": "2026-12-17T15:04:11+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:11+00:00"
-  },
-  "updated_at": "2026-12-17T15:04:11+00:00"
- },
- "300de35484cb": {
-  "first_seen": "2026-12-17T15:04:11+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:11+00:00"
-  },
-  "updated_at": "2026-12-17T15:04:11+00:00"
- },
- "542179c46f95": {
-  "first_seen": "2026-12-17T15:04:11+00:00",
-  "triage": {
-   "type": "analysis",
-   "significance": 3,
-   "category": "India",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:11+00:00"
-  },
-  "updated_at": "2026-12-17T15:06:10+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/zeqche/article71827787.ece/alternates/LANDSCAPE_1200/PTI12_11_2026_000354A.jpg",
-  "video_url": null,
-  "word_count": 466,
-  "format": "article",
-  "summary": {
-   "headline": "Rural employment drops in majority of drought-hit Maharashtra gram panchayats",
-   "summary": "Employment under government schemes declined in over 70% of gram panchayats across drought-affected areas of Maharashtra from July to November 2026, according to a LibTech India report. The downturn resulted in 2.25 crore fewer person-days and ₹713.6 crore in lost wages. Researchers urged government intervention, including invoking Section 7 of the Viksit Bharat Guarantee for Rozgar and Ajeevika Mission Act.",
-   "words": 60,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:57+00:00"
-  },
-  "card": {
-   "id": "542179c46f95",
-   "kind": "summary",
-   "headline": "Rural employment drops in majority of drought-hit Maharashtra gram panchayats",
-   "title": "In post-MGNREGA era, rural employment drops in 70% of drought-hit Maharashtra gram panchayats: LibTech",
-   "summary": "Employment under government schemes declined in over 70% of gram panchayats across drought-affected areas of Maharashtra from July to November 2026, according to a LibTech India report. The downturn resulted in 2.25 crore fewer person-days and ₹713.6 crore in lost wages. Researchers urged government intervention, including invoking Section 7 of the Viksit Bharat Guarantee for Rozgar and Ajeevika Mission Act.",
-   "description": "An analysis of 51,395 drought-hit gram panchayats in six States compared work generated under MGNREGA in 2025 with that recorded under VB-G-RAM-G in 2026; A.P., Telangana saw a big jump in job generation",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/zeqche/article71827787.ece/alternates/LANDSCAPE_1200/PTI12_11_2026_000354A.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "National",
-   "category": "India",
-   "type": "analysis",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/in-post-mgnrega-era-rural-employment-drops-in-70-of-drought-hit-maharashtra-gram-panchayats-libtech/article71827024.ece",
-   "published_at": "2026-12-17T14:38:54+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "5742686e9230": {
-  "first_seen": "2026-12-17T15:04:11+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 3,
-   "category": "Business",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:11+00:00"
-  },
-  "updated_at": "2026-12-18T13:04:50+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/9tmfuk/article71827771.ece/alternates/LANDSCAPE_1200/20261215114L.jpg",
-  "video_url": null,
-  "word_count": 492,
-  "format": "article",
-  "summary": {
-   "headline": "India and European Union conclude advanced negotiations on investment protection agreement",
-   "summary": "Commerce and Industry Minister Piyush Goyal announced in Brussels that an India-European Union investment protection agreement is in its final negotiation stages following a Free Trade Agreement signing. Goyal addressed business visa facilitation, spousal work permissions, and dispute resolution mechanisms under the trade deal's framework, while commenting on competing basmati rice Geographical Indicator claims.",
-   "words": 54,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:05:57+00:00"
-  },
-  "card": {
-   "id": "5742686e9230",
-   "kind": "summary",
-   "headline": "India and European Union conclude advanced negotiations on investment protection agreement",
-   "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
-   "summary": "Commerce and Industry Minister Piyush Goyal announced in Brussels that an India-European Union investment protection agreement is in its final negotiation stages following a Free Trade Agreement signing. Goyal addressed business visa facilitation, spousal work permissions, and dispute resolution mechanisms under the trade deal's framework, while commenting on competing basmati rice Geographical Indicator claims.",
-   "description": "On the movement of people to deliver services, under the liberalised service trade between India and the E.U., Mr. Goyal said business visas would be facilitated for professionals to temporarily move across borders",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/9tmfuk/article71827771.ece/alternates/LANDSCAPE_1200/20261215114L.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "Business",
-   "category": "Business",
-   "type": "news",
-   "significance": 3,
-   "url": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
-   "published_at": "2026-12-17T17:52:05+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "bc8bbe4c195b": {
-  "first_seen": "2026-12-17T15:04:11+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 4,
-   "category": "World",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:11+00:00"
-  },
-  "updated_at": "2026-12-18T05:03:50+00:00",
-  "fetch_status": "ok",
-  "fetch_attempts": 0,
-  "image": "https://th-i.thgim.com/public/incoming/riddjj/article71827163.ece/alternates/LANDSCAPE_1200/AFP_E2TL79Y.jpg",
-  "video_url": null,
-  "word_count": 165,
-  "format": "article",
-  "summary": {
-   "headline": "UK Prime Minister Andy Burnham announces plans to abolish House of Lords",
-   "summary": "British Prime Minister Andy Burnham announced on December 17, 2026, that the United Kingdom will eliminate the 700-year-old House of Lords. The historic reform replaces the unelected upper chamber with an elected Senate of the Nations and Regions by 2029, as part of a wider ten-year strategy to decentralize governance away from London.",
-   "words": 53,
-   "long": false,
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:32+00:00"
-  },
-  "card": {
-   "id": "bc8bbe4c195b",
-   "kind": "summary",
-   "headline": "UK Prime Minister Andy Burnham announces plans to abolish House of Lords",
-   "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
-   "summary": "British Prime Minister Andy Burnham announced on December 17, 2026, that the United Kingdom will eliminate the 700-year-old House of Lords. The historic reform replaces the unelected upper chamber with an elected Senate of the Nations and Regions by 2029, as part of a wider ten-year strategy to decentralize governance away from London.",
-   "description": "The move was announced as part of a 10-year government plan that includes changes to Britain's democracy and economy",
-   "long": false,
-   "image": "https://th-i.thgim.com/public/incoming/riddjj/article71827163.ece/alternates/LANDSCAPE_1200/AFP_E2TL79Y.jpg",
-   "video_url": null,
-   "source": "The Hindu",
-   "section": "International",
-   "category": "World",
-   "type": "news",
-   "significance": 4,
-   "url": "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
-   "published_at": "2026-12-17T13:34:03+00:00",
-   "fetch_status": "ok",
-   "cluster_id": null,
-   "cluster_size": 1
-  }
- },
- "e01deeea2d51": {
-  "first_seen": "2026-12-17T15:04:11+00:00",
-  "triage": {
-   "type": "news",
-   "significance": 2,
-   "category": "Sports",
-   "model": "gemini-3.5-flash-lite",
-   "at": "2026-12-17T15:04:11+00:00"
-  },
-  "updated_at": "2026-12-17T15:04:11+00:00"
- },
  "2ed60d49219b": {
   "first_seen": "2026-12-17T15:04:11+00:00",
   "triage": {
@@ -17489,7 +16691,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-19T01:03:29+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
@@ -30696,7 +29898,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-20T12:06:38+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/8h3emu/article71799180.ece/alternates/LANDSCAPE_1200/20istb%20EBR1%20four%20bulbs.jpg",
@@ -36027,7 +35229,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T05:55:44+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07a8/live/589a6980-f9fe-11f1-83aa-1be806eb3ef7.jpg",
@@ -37732,7 +36934,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T08:50:10+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dca/live/f341d270-fd0f-11f1-857b-116d6e26972c.jpg",
@@ -43804,7 +43006,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-21T19:48:15+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
@@ -44726,7 +43928,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T01:03:32+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
@@ -50361,7 +49563,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-22T11:03:40+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600",
@@ -57554,7 +56756,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T05:03:33+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0eee/live/d42af7f0-f313-11f1-a094-5fdc692f3e33.jpg",
@@ -58080,7 +57282,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T05:55:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/k53llj/article71847770.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGNGGJ4P52.3.jpg.jpg",
@@ -65014,7 +64216,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T19:03:40+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
@@ -66112,7 +65314,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-23T23:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
@@ -67262,7 +66464,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T03:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/trud6i/article71851280.ece/alternates/LANDSCAPE_1200/rupixen-Q59HmzK38eQ-unsplash.jpg",
@@ -70577,7 +69779,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-24T11:03:55+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/HR-thumb.jpg?resize=1200,600",
@@ -77127,7 +76329,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-25T03:03:32+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg",
@@ -103235,7 +102437,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-28T03:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
@@ -103733,7 +102935,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-28T03:03:34+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/p2q185/article71861493.ece/alternates/LANDSCAPE_1200/Valhalla_crater_on_Callisto.jpg",
@@ -107589,7 +106791,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-28T13:03:32+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3778/live/f7066630-028e-11f2-857b-116d6e26972c.jpg",
@@ -112573,7 +111775,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T01:03:47+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
@@ -113120,7 +112322,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T02:56:34+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
@@ -113372,7 +112574,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T02:56:34+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/yqoflk/article71866088.ece/alternates/LANDSCAPE_1200/iStock-1296359207.jpg",
@@ -113521,7 +112723,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T02:56:34+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/wpmqs8/article71636100.ece/alternates/LANDSCAPE_1200/20261028225L.jpg",
@@ -114301,7 +113503,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T05:03:33+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/g1pteb/article71867283.ece/alternates/LANDSCAPE_1200/dibakar-roy--8-qIgNi67A-unsplash.jpg",
@@ -118329,7 +117531,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T15:04:08+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -119195,7 +118397,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T17:03:41+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
@@ -122447,7 +121649,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29T23:03:40+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.723165084465%2C100%2C78.55366983107&amp;w=1200",
@@ -124142,7 +123344,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T02:40:36+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/5v4ama/article71867264.ece/alternates/LANDSCAPE_1200/AFP_69YQ3W7.jpg",
@@ -124245,7 +123447,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T03:03:23+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c258/live/b5c11ad0-f703-11f1-8356-f92457f632dc.jpg",
@@ -124725,7 +123927,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T05:03:32+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
@@ -127592,7 +126794,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T11:50:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/bdr3fm/article71872360.ece/alternates/LANDSCAPE_1200/20261230127L.jpg",
@@ -128949,7 +128151,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T13:03:39+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da79/live/aab24870-0442-11f2-b2f2-99ab563de293.jpg",
@@ -129375,7 +128577,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T13:03:39+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -129421,7 +128623,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T13:03:39+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -129719,7 +128921,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T15:03:56+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2350/live/0666f9b0-f875-11f1-a177-cdd300155b36.jpg",
@@ -130156,7 +129358,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T15:04:03+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -131173,7 +130375,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T17:03:51+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
@@ -131219,7 +130421,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T17:03:51+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg",
@@ -132084,7 +131286,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T19:03:44+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
@@ -133541,7 +132743,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-30T23:03:33+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
@@ -134903,7 +134105,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T03:03:40+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
@@ -135577,7 +134779,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T05:03:37+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3vaw7s/article71875301.ece/alternates/LANDSCAPE_1200/iStock-2172126887%204.jpg",
@@ -135875,7 +135077,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T05:03:37+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
@@ -136062,7 +135264,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T05:03:37+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/sci-tech/science/90zev/article71867309.ece/alternates/LANDSCAPE_1200/Navy%20teal%20pain%20relief%20spray.png",
@@ -136908,7 +136110,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T07:03:57+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/f128f0a0-f845-11f1-ac72-554f3b5b645a.jpg",
@@ -136954,7 +136156,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T07:03:57+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
@@ -137337,7 +136539,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T09:03:29+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gdfjno/article71875756.ece/alternates/LANDSCAPE_1200/9864_16-7-2018_17-11-24_1_NEUTRINO-4.JPG",
@@ -138534,7 +137736,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T09:21:48+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e88/live/842b0ae0-e39d-11f1-a094-5fdc692f3e33.jpg",
@@ -138618,7 +137820,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T09:21:48+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
@@ -139061,7 +138263,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T11:03:33+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
@@ -139718,7 +138920,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T13:03:22+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
@@ -139764,7 +138966,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T13:03:22+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg",
@@ -140122,7 +139324,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T13:03:24+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -140887,7 +140089,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T15:03:35+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/idou3f/article71876758.ece/alternates/LANDSCAPE_1200/PTI05_19_2026_000289B.jpg",
@@ -141915,7 +141117,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T17:03:30+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/qvsm1m/article71877555.ece/alternates/LANDSCAPE_1200/NCDEX-relauncheG9QGUF5CP.4.jpg.jpg",
@@ -142221,7 +141423,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T17:03:30+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
@@ -143071,7 +142273,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T19:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/5rg1qn/article71877803.ece/alternates/LANDSCAPE_1200/TH01%20CARLSEN.jpg",
@@ -143117,7 +142319,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T19:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/b261ik/article71877802.ece/alternates/LANDSCAPE_1200/Bodhana.jpg",
@@ -143651,7 +142853,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T21:03:27+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/3fn8yq/article71877758.ece/alternates/LANDSCAPE_1200/IMG_TH08SMRITI_2_1_N9GKOOD1.jpg",
@@ -144124,7 +143326,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T23:03:26+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/14fu29/article71877765.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000414A.jpg",
@@ -144170,7 +143372,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T23:03:26+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
@@ -144216,7 +143418,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T23:03:26+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600",
@@ -144354,7 +143556,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-31T23:31:54+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
@@ -144503,7 +143705,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T01:03:47+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ekv15i/article71878828.ece/alternates/LANDSCAPE_1200/2026-12-14T200720Z_846270779_RC2V7PASR8F4_RTRMADP_3_G20-SUMMIT.JPG",
@@ -144733,7 +143935,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T01:03:47+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/644e8d/article71878021.ece/alternates/LANDSCAPE_1200/Lebanon_France_87128.jpg",
@@ -144779,7 +143981,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T01:03:47+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/zfusli/article71877869.ece/alternates/LANDSCAPE_1200/2026-10-13T041541Z_773111364_RC242OA7V668_RTRMADP_3_INDIA-CENBANK-RUPEE.JPG",
@@ -144825,7 +144027,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T01:03:47+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6bb3k5/article71876170.ece/alternates/LANDSCAPE_1200/Indias-Oct.-crGKAGQLI9G.3.jpg.jpg",
@@ -145066,7 +144268,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T01:03:47+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/toj7gm/article71875503.ece/alternates/LANDSCAPE_1200/IMG_iStock-1298315191_2_1_7HBG0CEV.jpg",
@@ -145502,7 +144704,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T03:03:30+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/sbxa35/article71877675.ece/alternates/LANDSCAPE_1200/iStock-172928168.jpg",
@@ -145548,7 +144750,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T03:03:30+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gvqlnz/article71878916.ece/alternates/LANDSCAPE_1200/IMG_AVIATION_TURBINE_FUE_2_1_BSA292VG.jpg",
@@ -145594,7 +144796,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T03:03:30+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/6p33cr/article71876685.ece/alternates/LANDSCAPE_1200/IRDAI-forms-expG95GRAI04.4.jpg.jpg",
@@ -145686,7 +144888,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T03:03:30+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
@@ -145705,7 +144907,7 @@
    "id": "a7749593784f",
    "kind": "summary",
    "headline": "Avalanche kills at least sixty people in Indian-administered Kashmir",
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "title": "Kashmir avalanches kill at least 72 people",
    "summary": "An avalanche struck GG Sheikh village in the Gurez valley of Indian-administered Kashmir, leaving at least sixty people dead. Federal minister Jitendra Singh stated that extreme weather conditions are hindering recovery efforts. Rescue operations involving the military and the National Disaster Response Force are underway, while stranded tourists have been evacuated from nearby resort towns.",
    "description": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
    "long": false,
@@ -145717,7 +144919,7 @@
    "type": "news",
    "significance": 5,
    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-01T11:53:42+00:00",
+   "published_at": "2027-01-01T18:29:39+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -145732,7 +144934,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T03:03:30+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
@@ -146206,7 +145408,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T05:03:25+00:00"
   },
-  "updated_at": "2027-01-01T05:03:35+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/bhcpjk/article71879031.ece/alternates/LANDSCAPE_1200/20261231646L.jpg",
@@ -146225,9 +145427,9 @@
    "id": "695db5464d2d",
    "kind": "summary",
    "headline": "Army teams reach avalanche-hit Gurez village after 10-hour trek",
-   "title": "Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; death toll 31, 25 missing",
+   "title": "Gurez avalanche toll touches 72; rescue operations stepped up",
    "summary": "Eight army teams reached Gund Gul Sheikh in Jammu and Kashmir on January 1, 2027, following a ten-hour trek through heavy snow. Thirty-one people died and twenty-five remain missing after an avalanche struck the area on December 27, 2026. Rescuers established a medical camp and search operations are ongoing alongside local residents to locate survivors trapped beneath the debris.",
-   "description": "The teams have set up a medical camp at the site and are conducting search and rescue operations alongside locals from surrounding villages to look for survivors under the debris",
+   "description": "Call from a villager who hiked past hamlets to access mobile network alerted government; network connectivity in Tulail restored as IAF sets up helipads to shift survivors; 120 civilians evacuated",
    "long": false,
    "image": "https://th-i.thgim.com/public/incoming/bhcpjk/article71879031.ece/alternates/LANDSCAPE_1200/20261231646L.jpg",
    "video_url": null,
@@ -146237,7 +145439,7 @@
    "type": "news",
    "significance": 5,
    "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece",
-   "published_at": "2027-01-01T04:43:01+00:00",
+   "published_at": "2027-01-01T17:25:52+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -146445,7 +145647,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T05:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/z2fqn7/article71878930.ece/alternates/LANDSCAPE_1200/2026-12-22T133202Z_208548005_RC2G8PAZ2R65_RTRMADP_3_UKRAINE-CRISIS-ZELENSKIY-AMBASSADORS.JPG",
@@ -146491,7 +145693,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T05:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/8428uj/article71877529.ece/alternates/LANDSCAPE_1200/IMG_FILE_PHOTO__Worker_w_2_1_OICL5778.jpg",
@@ -146537,7 +145739,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T05:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/1d8tqp/article71878936.ece/alternates/LANDSCAPE_1200/iStock-1340467031.jpg",
@@ -146629,7 +145831,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T05:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/hindi/editorial/ylbtec/article71879072.ece/alternates/LANDSCAPE_1200/Stockmarkets.jpg",
@@ -146675,7 +145877,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T05:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/photos/s108qr/article71879010.ece/alternates/LANDSCAPE_1200/Boxing-Golf.jpg",
@@ -146765,7 +145967,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T06:46:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/bzgyqf/article71879222.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2011.18.48.jpeg",
@@ -146980,7 +146182,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T06:46:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/national/9ylry2/article71879173.ece/alternates/LANDSCAPE_1200/iStock-1124728743.jpg",
@@ -147026,7 +146228,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T06:46:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/fenv0o/article71879165.ece/alternates/LANDSCAPE_1200/2027-01-01T012843Z_1213507520_RC2CJPAOUI63_RTRMADP_3_NEW-YEAR-TAIWAN.JPG",
@@ -147072,7 +146274,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T06:46:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/i9cqil/article71878976.ece/alternates/LANDSCAPE_1200/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP.JPG",
@@ -147118,7 +146320,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T06:46:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/wbrknv/article71879305.ece/alternates/LANDSCAPE_1200/DSC_6821.JPG",
@@ -147164,7 +146366,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T06:46:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/on38us/article71879110.ece/alternates/LANDSCAPE_1200/2026-12-29T141156Z_1178848897_RC2X0PA6K18L_RTRMADP_3_SPICEJET-INDIA.JPG",
@@ -147210,7 +146412,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T06:46:52+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/hindi/editorial/u9j6ah/article71879095.ece/alternates/LANDSCAPE_1200/IndianRupee.jpg",
@@ -147460,7 +146662,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T07:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f4/live/d956aca0-f91d-11f1-82c0-4df17a7fd7e0.jpg",
@@ -147506,7 +146708,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T07:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca81/live/4659b100-ed91-11f1-99a1-253766e7ad8b.jpg",
@@ -147713,7 +146915,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T09:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/g9a7pc/article71879561.ece/alternates/LANDSCAPE_1200/2026-12-24T080213Z_200498195_RC26GOAR79NF_RTRMADP_3_AIR-INDIA-EXPANSION.JPG",
@@ -147987,7 +147189,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T09:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/dhxz24/article71879630.ece/alternates/LANDSCAPE_1200/2027-01-01T084333Z_617856854_RC2JJPAFH1UP_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG",
@@ -148033,7 +147235,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T09:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/7qiic2/article71879550.ece/alternates/LANDSCAPE_1200/Washington_Cuba_US__8383.jpg",
@@ -148079,7 +147281,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T09:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/n7tvdi/article71879463.ece/alternates/LANDSCAPE_1200/iStock-2256615351.jpg",
@@ -148125,7 +147327,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T09:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
@@ -148918,7 +148120,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T11:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/9r7lfz/article71879755.ece/alternates/LANDSCAPE_1200/2026-04-05T170243Z_57325735_RC23JKAM7M34_RTRMADP_3_IRAN-CRISIS.JPG",
@@ -148964,7 +148166,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T11:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gxdhcx/article71879644.ece/alternates/LANDSCAPE_1200/Indonesia_Flash_Flood_51537.jpg",
@@ -149162,7 +148364,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T11:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/lexi8x/article71824260.ece/alternates/LANDSCAPE_1200/iStock-2273647770.jpg",
@@ -149732,7 +148934,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:25+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/b0f2te/article71880238.ece/alternates/LANDSCAPE_1200/Lieutenant_General_Ahmed_Sharif_Chaudhry.jpg",
@@ -149778,7 +148980,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/5fdtwn/article71871471.ece/alternates/LANDSCAPE_1200/2026-09-24T223258Z_1451524112_RC2YPNA24WM6_RTRMADP_3_UN-ASSEMBLY.JPG",
@@ -149797,9 +148999,9 @@
    "id": "9d77921b9f80",
    "kind": "summary",
    "headline": "Bangladesh Prime Minister Tarique Rahman calls for resetting bilateral ties",
-   "title": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return",
+   "title": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
    "summary": "Bangladesh Prime Minister Tarique Rahman publicly advocated for a diplomatic reset in relations with India in a New Year message sent to Prime Minister Narendra Modi on Friday. This outreach follows diplomatic strains caused by former Prime Minister Sheikh Hasina attempting to cross the border on December 28, 2026. Dhaka subsequently claimed New Delhi facilitated the homecoming attempt, which sparked unrest resulting in at least 17 deaths. Meanwhile, bilateral channels continue examining formal extradition requests under legal frameworks.",
-   "description": "The message came amid fresh strains in bilateral ties following ousted Bangladesh PM Sheikh Hasina's attempt to return to her country through the Benapole border crossing on December 28",
+   "description": "Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country",
    "long": true,
    "image": "https://th-i.thgim.com/public/incoming/5fdtwn/article71871471.ece/alternates/LANDSCAPE_1200/2026-09-24T223258Z_1451524112_RC2YPNA24WM6_RTRMADP_3_UN-ASSEMBLY.JPG",
    "video_url": null,
@@ -149809,7 +149011,7 @@
    "type": "news",
    "significance": 4,
    "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
-   "published_at": "2027-01-01T13:38:56+00:00",
+   "published_at": "2027-01-01T16:53:02+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -149824,7 +149026,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/fdwoub/article71879975.ece/alternates/LANDSCAPE_1200/2026-12-31T182517Z_723332585_RC2XIPAYO8RY_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE.JPG",
@@ -149870,7 +149072,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/lvzj7p/article71116509.ece/alternates/LANDSCAPE_1200/2025-11-07T065921Z_1148292179_RC2USDAMZK08_RTRMADP_3_INDIA-STOCKS-FLOWS.JPG",
@@ -149916,7 +149118,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/iku333/article71880026.ece/alternates/LANDSCAPE_1200/iStock-2260029287%207.jpg",
@@ -149973,7 +149175,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
@@ -150019,7 +149221,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
@@ -150412,7 +149614,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T13:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -150695,7 +149897,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:28+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/rxlsml/article71880245.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000293B.jpg",
@@ -150726,7 +149928,7 @@
    "type": "analysis",
    "significance": 4,
    "url": "https://www.thehindu.com/news/national/rahul-gandhis-tough-line-on-allies-raises-ekla-chalo-question-but-the-partys-poll-performance-calls-for-caution/article71880175.ece",
-   "published_at": "2027-01-01T16:45:34+00:00",
+   "published_at": "2027-01-01T17:58:12+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -150923,7 +150125,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ym5jtq/article71880783.ece/alternates/LANDSCAPE_1200/iStock-823514072.jpg",
@@ -150969,7 +150171,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/news/rrro85/article71880423.ece/alternates/LANDSCAPE_1200/Ambassador%20Jimoh%20Ibrahim.jpg",
@@ -151015,7 +150217,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/gj6qhq/article71880883.ece/alternates/LANDSCAPE_1200/Discounts-hit-GCKGU6FJF.4.jpg.jpg",
@@ -151061,7 +150263,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -151107,7 +150309,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.thehindu.com/theme/images/og-image.png",
@@ -151153,7 +150355,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/z9gtg1/article71878928.ece/alternates/LANDSCAPE_1200/2027-01-01T030310Z_567237854_RC2V80AHE8SO_RTRMADP_3_INDIA-CENBANK-RATES.JPG",
@@ -151199,7 +150401,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
@@ -151230,7 +150432,7 @@
    "type": "news",
    "significance": 3,
    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2027-01-01T13:10:09+00:00",
+   "published_at": "2027-01-01T17:37:50+00:00",
    "fetch_status": "ok",
    "cluster_id": null,
    "cluster_size": 1
@@ -151245,7 +150447,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b37736b0550-1798796139_bb62a8-1798808937.jpg?resize=1200%2C630&amp;quality=80",
@@ -151291,7 +150493,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-13.49.40-1798811484.png?resize=1200%2C675",
@@ -151329,7 +150531,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1920%2C1440",
@@ -151386,7 +150588,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-01T170257Z_299585730_RC22DJA16M48_RTRMADP_3_USA-TRUMP-IRS-LAWSUIT-1798643963.jpg?resize=1920%2C1440",
@@ -151443,7 +150645,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b371a17d5af-1798773271.jpg?resize=1920%2C1440",
@@ -151489,7 +150691,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T15:03:31+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/wide-thumb-gaza-0101-1798807995.png?resize=1920%2C1080&amp;quality=80",
@@ -152152,7 +151354,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/44plky/article71881299.ece/alternates/LANDSCAPE_1200/20270101449L.jpg",
@@ -152178,7 +151380,7 @@
    "image": "https://th-i.thgim.com/public/incoming/44plky/article71881299.ece/alternates/LANDSCAPE_1200/20270101449L.jpg",
    "video_url": null,
    "source": "The Hindu",
-   "section": "National",
+   "section": "International",
    "category": "World",
    "type": "news",
    "significance": 3,
@@ -152209,7 +151411,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
@@ -152255,7 +151457,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/89M-19870E-1798476622.jpg?resize=1920%2C1440",
@@ -152301,7 +151503,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36e272aac7f-1798759026.jpg?resize=1920%2C1440",
@@ -152347,7 +151549,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798818121.jpg?resize=1920%2C1080&amp;quality=80",
@@ -152385,7 +151587,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b379bb5478e-1798806453.jpg?resize=1920%2C1440",
@@ -152431,7 +151633,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270101__E3RP89G__v1__HighRes__TurkeyIsraelPalestinianConflictDemo-1798813447.jpg?resize=1920%2C1440",
@@ -152488,7 +151690,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/wide-thumb-msf-0101-1798815059.png?resize=1920%2C1080&amp;quality=80",
@@ -152526,7 +151728,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37b0d9e451-1798811866.jpg?resize=1920%2C1440",
@@ -152594,7 +151796,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T16:39:16+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
@@ -152651,7 +151853,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T17:03:24+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/xip6qw/article71881335.ece/alternates/LANDSCAPE_1200/iStock-1289221226.jpg",
@@ -152754,7 +151956,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T17:03:24+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://th-i.thgim.com/public/incoming/ux2n07/article71881337.ece/alternates/LANDSCAPE_1200/IMG_bl30_Adanipic2_2_1_FCGS6PI7.jpg",
@@ -152800,7 +152002,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T17:03:24+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "video_only",
   "fetch_attempts": 0,
   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798822055.jpg?resize=1920%2C1080&amp;quality=80",
@@ -152871,7 +152073,7 @@
    "model": "gemini-3.5-flash-lite",
    "at": "2027-01-01T17:03:24+00:00"
   },
-  "updated_at": "2027-01-01T17:03:31+00:00",
+  "updated_at": "2027-01-01T19:03:40+00:00",
   "fetch_status": "ok",
   "fetch_attempts": 0,
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
@@ -152907,5 +152109,787 @@
    "cluster_id": null,
    "cluster_size": 1
   }
+ },
+ "e5a76c8b2e7a": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/s3971l/article71880445.ece/alternates/LANDSCAPE_1200/IMG_BJP_President_L_Muru_2_1_V7CQOU83.jpg",
+  "video_url": null,
+  "word_count": 368,
+  "format": "article",
+  "summary": {
+   "headline": "BJP leader L. Murugan criticises Tamil Nadu government over governance and water issues",
+   "summary": "Bharatiya Janata Party leader and former Union Minister of State L. Murugan criticised the Tamil Nadu government on Friday over governance issues, water scarcity in Chennai, and rising commodity prices. Addressing a press conference, he condemned the divesting of the water supply portfolio from Chief Minister C. Joseph Vijay and highlighted canceled tenders, safety concerns at Madurai Central Prison, and unfulfilled electoral assurances, while urging financial assistance for farmers.",
+   "words": 69,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:35+00:00"
+  },
+  "card": {
+   "id": "e5a76c8b2e7a",
+   "kind": "summary",
+   "headline": "BJP leader L. Murugan criticises Tamil Nadu government over governance and water issues",
+   "title": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
+   "summary": "Bharatiya Janata Party leader and former Union Minister of State L. Murugan criticised the Tamil Nadu government on Friday over governance issues, water scarcity in Chennai, and rising commodity prices. Addressing a press conference, he condemned the divesting of the water supply portfolio from Chief Minister C. Joseph Vijay and highlighted canceled tenders, safety concerns at Madurai Central Prison, and unfulfilled electoral assurances, while urging financial assistance for farmers.",
+   "description": "He charges that Chief Minister C. Joseph Vijay is ‘dodging his responsibility’ by divesting the water supply portfolio to another Minister",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/s3971l/article71880445.ece/alternates/LANDSCAPE_1200/IMG_BJP_President_L_Muru_2_1_V7CQOU83.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-governance-issues-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
+   "published_at": "2027-01-01T18:59:49+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "1ed0b01c7e5d": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "84fbd25bba0a": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "b7a967d5cb8d": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "d03d4663216d": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "23da7f0fbf58": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "9a0f870b51cf": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "295e8e7857f2": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "e205901a7d89": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/r2sihq/article71881421.ece/alternates/LANDSCAPE_1200/20270101668L.jpg",
+  "video_url": null,
+  "word_count": 571,
+  "format": "article",
+  "summary": {
+   "headline": "Survivors fear further snow slides following deadly Kashmir avalanches",
+   "summary": "Residents in Jammu and Kashmir expressed profound fear and distress after multiple avalanches killed seventy-two people and left ten missing. Evacuated survivors at a makeshift facility in Srinagar reported severe electricity shortages and ongoing trauma. Lieutenant Governor Manoj Sinha visited the site as health officials deployed medical teams to assist displaced families coping with the disaster's aftermath.",
+   "words": 57,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:32+00:00"
+  },
+  "card": {
+   "id": "e205901a7d89",
+   "kind": "summary",
+   "headline": "Survivors fear further snow slides following deadly Kashmir avalanches",
+   "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+   "summary": "Residents in Jammu and Kashmir expressed profound fear and distress after multiple avalanches killed seventy-two people and left ten missing. Evacuated survivors at a makeshift facility in Srinagar reported severe electricity shortages and ongoing trauma. Lieutenant Governor Manoj Sinha visited the site as health officials deployed medical teams to assist displaced families coping with the disaster's aftermath.",
+   "description": "Relatives recount the horror faced by survivors after multiple avalanches hit the region; people working outside Gurez learn of deaths in their families through official lists; villagers flag shortage of medicines as J&K Health Minister Sakeena Itoo says doctors have been deployed to treat evacuated survivors",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/r2sihq/article71881421.ece/alternates/LANDSCAPE_1200/20270101668L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/no-candles-to-light-gurez-avalanche-survivors-fear-nights-and-more-snow-slides-say-kin/article71881372.ece",
+   "published_at": "2027-01-01T17:30:41+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "6b23c9cfbffb": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 1,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "c8bc7b234e47": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/tjd1jw/article71881417.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000207B.jpg",
+  "video_url": null,
+  "word_count": 730,
+  "format": "article",
+  "summary": {
+   "headline": "Rival Trinamool Congress factions observe separate foundation day celebrations in Kolkata",
+   "summary": "Rival factions of the Trinamool Congress, the Mamata All India Trinamool Congress and the Democratic Trinamool Congress, held separate foundation day events in Kolkata on Friday amid disruptions, altercations, and mutual allegations of financial irregularities. The Election Commission of India froze the original party name and symbol in September 2026 following a split after the 2026 assembly polls.",
+   "words": 58,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:35+00:00"
+  },
+  "card": {
+   "id": "c8bc7b234e47",
+   "kind": "summary",
+   "headline": "Rival Trinamool Congress factions observe separate foundation day celebrations in Kolkata",
+   "title": "Row over Trinamool Congress’ foundation day, rival factions observe celebration at different venues",
+   "summary": "Rival factions of the Trinamool Congress, the Mamata All India Trinamool Congress and the Democratic Trinamool Congress, held separate foundation day events in Kolkata on Friday amid disruptions, altercations, and mutual allegations of financial irregularities. The Election Commission of India froze the original party name and symbol in September 2026 following a split after the 2026 assembly polls.",
+   "description": "The police administration did not allow Mamata loyalist and Beleghata MLA Kunal Ghosh to hold an event on the foundation day at Rammohan Hall in the city. The MLA approached the Calcutta High Court, which allowed the MLA to hold the event the next day",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/tjd1jw/article71881417.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000207B.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/west-bengal/row-over-trinamool-congress-foundation-day-rival-factions-observe-celebration-at-different-venues/article71881085.ece",
+   "published_at": "2027-01-01T17:25:40+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "b41d771e166b": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "fc062ff3cf5a": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "Business",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "c0062c210da6": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/ux66rk/article71870204.ece/alternates/LANDSCAPE_1200/20260820478L.jpg",
+  "video_url": null,
+  "word_count": 403,
+  "format": "article",
+  "summary": {
+   "headline": "Amit Shah launches digital dashboard to track state compliance with central directives",
+   "summary": "Union Home Minister Amit Shah introduced the e-Samanvay portal in New Delhi on January 1, 2027, to oversee state implementation of Ministry of Home Affairs instructions. According to the ministry, this platform enhances federal coordination and integrates multiple operational portals. The initiative aims to streamline governance, track major departmental schemes, and monitor specialized geographic projects across the country.",
+   "words": 58,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:39+00:00"
+  },
+  "card": {
+   "id": "c0062c210da6",
+   "kind": "summary",
+   "headline": "Amit Shah launches digital dashboard to track state compliance with central directives",
+   "title": "Amit Shah launches ‘e-Samanvay’ portal to monitor States’ compliance with Centre’s directions",
+   "summary": "Union Home Minister Amit Shah introduced the e-Samanvay portal in New Delhi on January 1, 2027, to oversee state implementation of Ministry of Home Affairs instructions. According to the ministry, this platform enhances federal coordination and integrates multiple operational portals. The initiative aims to streamline governance, track major departmental schemes, and monitor specialized geographic projects across the country.",
+   "description": "It will enable regular monitoring and the review of directions issued during meetings between the Union Home Minister and State governments",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/ux66rk/article71870204.ece/alternates/LANDSCAPE_1200/20260820478L.jpg",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "National",
+   "category": "India",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.thehindu.com/news/national/amit-shah-launches-e-samanvay-portal-to-monitor-states-compliance-with-centres-directions/article71881282.ece",
+   "published_at": "2027-01-01T17:11:59+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "b647d91a0db1": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "b2882f6e9490": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "d7579fe6d406": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://th-i.thgim.com/public/incoming/ky8o5n/article71881426.ece/alternates/LANDSCAPE_1200/2026-12-22T135251Z_95836050_RC2Y8PAIQKAI_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING.JPG",
+  "video_url": null,
+  "word_count": 316,
+  "format": "article",
+  "summary": {
+   "headline": "United Nations peacekeeping force begins orderly withdrawal from southern Lebanon",
+   "summary": "The United Nations Interim Force in Lebanon began a phased drawdown from the south of the country, scheduled for completion by the end of 2027. Peacekeepers will maintain limited operations until then to prevent security risks. The withdrawal follows a United Nations Security Council decision approved in December, concluding a mission deployed since 1978 to act as a buffer between Israel and Lebanon.",
+   "words": 63,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:32+00:00"
+  },
+  "card": {
+   "id": "d7579fe6d406",
+   "kind": "summary",
+   "headline": "United Nations peacekeeping force begins orderly withdrawal from southern Lebanon",
+   "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+   "summary": "The United Nations Interim Force in Lebanon began a phased drawdown from the south of the country, scheduled for completion by the end of 2027. Peacekeepers will maintain limited operations until then to prevent security risks. The withdrawal follows a United Nations Security Council decision approved in December, concluding a mission deployed since 1978 to act as a buffer between Israel and Lebanon.",
+   "description": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council",
+   "long": false,
+   "image": "https://th-i.thgim.com/public/incoming/ky8o5n/article71881426.ece/alternates/LANDSCAPE_1200/2026-12-22T135251Z_95836050_RC2Y8PAIQKAI_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING.JPG",
+   "video_url": null,
+   "source": "The Hindu",
+   "section": "International",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+   "published_at": "2027-01-01T17:34:40+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "2ebad4862804": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 2,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:24+00:00"
+ },
+ "721eca1f7a1b": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "feature",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+  "video_url": null,
+  "word_count": 55,
+  "format": "video",
+  "card": {
+   "id": "721eca1f7a1b",
+   "kind": "video",
+   "headline": "Inside Havana shipyard targeted by US strikes",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": null,
+   "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "feature",
+   "significance": 4,
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T17:12:38+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "3e31e14a9a75": {
+  "first_seen": "2027-01-01T19:03:24+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:24+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+  "video_url": null,
+  "word_count": 548,
+  "format": "article",
+  "summary": {
+   "headline": "Cuba defends drone program as defensive after United States strikes",
+   "summary": "Cuban officials defended their military drone program during a media tour in Havana, stating that aerial and naval units were strictly for defense. The remarks followed United States airstrikes ordered by President Donald Trump against a military complex. Meanwhile, newly declassified United States intelligence documents warned that Havana had been developing unmanned systems since 2019 and could threaten regional stability.",
+   "words": 60,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:32+00:00"
+  },
+  "card": {
+   "id": "3e31e14a9a75",
+   "kind": "summary",
+   "headline": "Cuba defends drone program as defensive after United States strikes",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "Cuban officials defended their military drone program during a media tour in Havana, stating that aerial and naval units were strictly for defense. The remarks followed United States airstrikes ordered by President Donald Trump against a military complex. Meanwhile, newly declassified United States intelligence documents warned that Havana had been developing unmanned systems since 2019 and could threaten regional stability.",
+   "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T18:18:02+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "916ac3fdaf0e": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+  "video_url": null,
+  "word_count": 311,
+  "format": "article",
+  "summary": {
+   "headline": "Truck explosion in New York City's East Village leaves at least three injured",
+   "summary": "A white box truck exploded in New York City's East Village neighbourhood on Friday shortly before 12:00 local time, injuring at least three people. The blast blew off the vehicle's top and windshield, shattering nearby apartment windows and shaking residents blocks away. Emergency crews and extra police officers responded to the scene to secure the area and treat the victims.",
+   "words": 60,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:35+00:00"
+  },
+  "card": {
+   "id": "916ac3fdaf0e",
+   "kind": "summary",
+   "headline": "Truck explosion in New York City's East Village leaves at least three injured",
+   "title": "Truck explosion in New York City injures at least three",
+   "summary": "A white box truck exploded in New York City's East Village neighbourhood on Friday shortly before 12:00 local time, injuring at least three people. The blast blew off the vehicle's top and windshield, shattering nearby apartment windows and shaking residents blocks away. Emergency crews and extra police officers responded to the scene to secure the area and treat the victims.",
+   "description": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+   "long": false,
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+   "video_url": null,
+   "source": "BBC",
+   "section": "World",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "published_at": "2027-01-01T17:52:19+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "31584e1736ff": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "explainer",
+   "significance": 3,
+   "category": "Business",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798826714.jpg?resize=1920%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 132,
+  "format": "article",
+  "summary": {
+   "headline": "Experts discuss consequences of global cost of living crisis",
+   "summary": "International conflicts, high energy prices, and disruptions in the Gulf have combined to make basic needs difficult for millions worldwide. In a moderated discussion, presenter Mohammed Jamjoom and guest experts including Paolo von Schirach, Jayati Ghosh, and Ben Aris examine potential consequences and whether solutions can be found to address ongoing international economic challenges and domestic impacts.",
+   "words": 57,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:35+00:00"
+  },
+  "card": {
+   "id": "31584e1736ff",
+   "kind": "summary",
+   "headline": "Experts discuss consequences of global cost of living crisis",
+   "title": "What might happen if the global cost of living crisis continues?",
+   "summary": "International conflicts, high energy prices, and disruptions in the Gulf have combined to make basic needs difficult for millions worldwide. In a moderated discussion, presenter Mohammed Jamjoom and guest experts including Paolo von Schirach, Jayati Ghosh, and Ben Aris examine potential consequences and whether solutions can be found to address ongoing international economic challenges and domestic impacts.",
+   "description": "Governments grapple with domestic impact of international crises.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798826714.jpg?resize=1920%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "Business",
+   "type": "explainer",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+   "published_at": "2027-01-01T18:37:02+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "3b3cb7ea9737": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37d09f-1798819999.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 841,
+  "format": "article",
+  "summary": {
+   "headline": "Shelling hits mosque in Taiz as fighting intensifies between government and Houthis",
+   "summary": "Shelling struck the Uqba Ibn Nafi Mosque in Taiz on Friday, wounding three civilians and prompting mutual accusations between local authorities and the Houthis. Government forces launched counterattacks on Jabal Sabr to break the siege on the city. The violence has displaced hundreds of families, severely restricted medical supplies, and caused numerous casualties amidst heavy fighting across the region.",
+   "words": 59,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:35+00:00"
+  },
+  "card": {
+   "id": "3b3cb7ea9737",
+   "kind": "summary",
+   "headline": "Shelling hits mosque in Taiz as fighting intensifies between government and Houthis",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "summary": "Shelling struck the Uqba Ibn Nafi Mosque in Taiz on Friday, wounding three civilians and prompting mutual accusations between local authorities and the Houthis. Government forces launched counterattacks on Jabal Sabr to break the siege on the city. The violence has displaced hundreds of families, severely restricted medical supplies, and caused numerous casualties amidst heavy fighting across the region.",
+   "description": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37d09f-1798819999.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "published_at": "2027-01-01T18:19:04+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "d4c02e81fa25": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 359,
+  "format": "article",
+  "summary": {
+   "headline": "United States intelligence assessment claims Cuba relies on China for drones",
+   "summary": "According to a declassified United States intelligence assessment sent to Congress, Cuba is heavily reliant on China to develop uncrewed drone systems. The report emerged following military strikes ordered by President Donald Trump on a Havana shipyard. Cuban officials rejected allegations of aggressive intent, while Washington severed diplomatic ties with Havana in the wake of the escalation.",
+   "words": 57,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:32+00:00"
+  },
+  "card": {
+   "id": "d4c02e81fa25",
+   "kind": "summary",
+   "headline": "United States intelligence assessment claims Cuba relies on China for drones",
+   "title": "Cuba relying on China to develop drones, US intel assessment claims",
+   "summary": "According to a declassified United States intelligence assessment sent to Congress, Cuba is heavily reliant on China to develop uncrewed drone systems. The report emerged following military strikes ordered by President Donald Trump on a Havana shipyard. Cuban officials rejected allegations of aggressive intent, while Washington severed diplomatic ties with Havana in the wake of the escalation.",
+   "description": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b34e36e0681-1798628206.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+   "published_at": "2027-01-01T17:42:13+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "44b43f6bc97a": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 4,
+   "category": "India",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26365355706067-1798818687.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 499,
+  "format": "article",
+  "summary": {
+   "headline": "Avalanches in Indian-administered Kashmir kill 72 people this week",
+   "summary": "Search teams continued rescue operations after two separate avalanches in the Gurez valley of Indian-administered Kashmir resulted in seventy-two deaths. Officials confirmed that thirteen people died in Abdulahan village, following a larger disaster in Gund Gul Sheikh. Chief Minister Omar Abdullah reported that the region experienced its heaviest snowfall since 1990, trapping residents and prompting coordinated emergency evacuations.",
+   "words": 58,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:32+00:00"
+  },
+  "card": {
+   "id": "44b43f6bc97a",
+   "kind": "summary",
+   "headline": "Avalanches in Indian-administered Kashmir kill 72 people this week",
+   "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+   "summary": "Search teams continued rescue operations after two separate avalanches in the Gurez valley of Indian-administered Kashmir resulted in seventy-two deaths. Officials confirmed that thirteen people died in Abdulahan village, following a larger disaster in Gund Gul Sheikh. Chief Minister Omar Abdullah reported that the region experienced its heaviest snowfall since 1990, trapping residents and prompting coordinated emergency evacuations.",
+   "description": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26365355706067-1798818687.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "India",
+   "type": "news",
+   "significance": 4,
+   "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+   "published_at": "2027-01-01T17:33:51+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "628d0c63c95a": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "video_only",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798823464.jpg?resize=1901%2C1080&amp;quality=80",
+  "video_url": null,
+  "word_count": 40,
+  "format": "video",
+  "card": {
+   "id": "628d0c63c95a",
+   "kind": "video",
+   "headline": "New Year floods and landslides hit Indonesia",
+   "title": "New Year floods and landslides hit Indonesia",
+   "summary": null,
+   "description": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798823464.jpg?resize=1901%2C1080&amp;quality=80",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+   "published_at": "2027-01-01T17:11:11+00:00",
+   "fetch_status": "video_only",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "6877528c9f25": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "news",
+   "significance": 3,
+   "category": "World",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:40+00:00",
+  "fetch_status": "ok",
+  "fetch_attempts": 0,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37c82fef17-1798817839.jpg?resize=1920%2C1440",
+  "video_url": null,
+  "word_count": 375,
+  "format": "article",
+  "summary": {
+   "headline": "Israeli settlers injure two Palestinian children during West Bank attacks",
+   "summary": "Two young children sustained facial injuries after being pepper-sprayed by Israeli settlers near Nablus in the occupied West Bank on January 1, 2027. The Palestine Red Crescent Society reported that the victims received hospital treatment following the vehicle assaults. Concurrently, security forces conducted raids and detentions across multiple areas, while international monitors documented ongoing violence and property destruction.",
+   "words": 58,
+   "long": false,
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:39+00:00"
+  },
+  "card": {
+   "id": "6877528c9f25",
+   "kind": "summary",
+   "headline": "Israeli settlers injure two Palestinian children during West Bank attacks",
+   "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "summary": "Two young children sustained facial injuries after being pepper-sprayed by Israeli settlers near Nablus in the occupied West Bank on January 1, 2027. The Palestine Red Crescent Society reported that the victims received hospital treatment following the vehicle assaults. Concurrently, security forces conducted raids and detentions across multiple areas, while international monitors documented ongoing violence and property destruction.",
+   "description": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+   "long": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37c82fef17-1798817839.jpg?resize=1920%2C1440",
+   "video_url": null,
+   "source": "Al Jazeera",
+   "section": "All",
+   "category": "World",
+   "type": "news",
+   "significance": 3,
+   "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "published_at": "2027-01-01T17:06:40+00:00",
+   "fetch_status": "ok",
+   "cluster_id": null,
+   "cluster_size": 1
+  }
+ },
+ "123141162c1a": {
+  "first_seen": "2027-01-01T19:03:26+00:00",
+  "triage": {
+   "type": "feature",
+   "significance": 2,
+   "category": "Sports",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2027-01-01T19:03:26+00:00"
+  },
+  "updated_at": "2027-01-01T19:03:26+00:00"
  }
 }
